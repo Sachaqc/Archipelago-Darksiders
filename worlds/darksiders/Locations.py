@@ -39,6 +39,7 @@ create_location_table_from_json("Menu.json")
 create_location_table_from_json("Scalding Gallow.json")
 create_location_table_from_json("Serpent Holes.json")
 create_location_table_from_json("Twilight Cathedral.json")
+create_location_table_from_json("Ennemies.json")
 
 ABYSSAL_ARMOR_PIECES_LOCATIONS = {}
 ARTIFACTS_LOCATIONS = {}
@@ -91,12 +92,13 @@ def create_regular_locations(world: DSWorld) -> None:
     create_locations_from_json(world, "Scalding Gallow.json")
     create_locations_from_json(world, "Serpent Holes.json")
     create_locations_from_json(world, "Twilight Cathedral.json")
+    #create_locations_from_json(world, "Ennemies.json")
 
     if world.options.hearts == "remove" :
-        world.get_region("Scalding Gallow").locations.remove(world.get_location("Scalding Gallow Trade first Heart of the Chosen"))
-        world.get_region("Scalding Gallow").locations.remove(world.get_location("Scalding Gallow Trade second Heart of the Chosen"))
-        world.get_region("Scalding Gallow").locations.remove(world.get_location("Scalding Gallow Trade third Heart of the Chosen"))
-        world.get_region("Scalding Gallow").locations.remove(world.get_location("Scalding Gallow Trade fourth Heart of the Chosen"))
+        world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade First Heart of the Chosen"))
+        world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade Second Heart of the Chosen"))
+        world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade Third Heart of the Chosen"))
+        world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade Fourth Heart of the Chosen"))
 
     if world.options.sword == "remove" or world.options.sword == "progressive" :
         world.get_region("Anvil's Ford").locations.remove(world.get_location("Anvil's Ford Reforge the Blade"))

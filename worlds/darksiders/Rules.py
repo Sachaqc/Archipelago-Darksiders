@@ -43,6 +43,9 @@ HAS_VOIDWALKER = Has("Voidwalker")
 def set_entrance_rule(world: DSWorld, entrance_name: str, rule: Rule[Any]):
     world.set_rule(world.get_entrance(entrance_name), rule)
 
+def set_location_rule(world: DSWorld, location_name: str, rule: Rule[Any]):
+    world.set_rule(world.get_location(location_name), rule)
+
 def set_all_rules(world: DSWorld) -> None:
 
     set_all_entrance_rules(world)
@@ -229,12 +232,11 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Scalding Gallow Main Area to East Platform", HAS_SHADOWFLIGHT)
     set_entrance_rule(world, "Scalding East Platform Combat", CAN_FIGHT)
     set_entrance_rule(world, "Scalding Gallow Main Area to Above Vulgrim", CAN_CLIMB_DEMONIC_GROWTH)
-    set_entrance_rule(world, "Scalding Gallow Main Area to Under Samael's Prison", HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Under Samael's Prison", CAN_DOUBLE_JUMP & HAS_SHADOWFLIGHT)
     set_entrance_rule(world, "Scalding Gallow Main Area to Drowned Pass", HAS_CROSSBLADE)
     set_entrance_rule(world, "Scalding Gallow Main Area to Dry Road", HAS_GAUNTLET)
     set_entrance_rule(world, "Scalding Gallow to Serpent Holes", HAS_SERPENT_HOLES)
-    if world.options.hearts != "vanilla" :
-        set_entrance_rule(world, "Scalding Gallow Main Area to Black Throne", Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
+    set_entrance_rule(world, "Scalding Gallow Main Area to Black Throne", Has("Guardian defeated", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "ne")], filtered_resolution = True) & Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "eq")], filtered_resolution = True))
 
     serpent_hole_to_ashlands = world.get_entrance("Serpent Holes to Ashlands")
     world.set_rule(serpent_hole_to_ashlands, HAS_SHADOWFLIGHT)
@@ -495,15 +497,11 @@ def set_all_location_rules(world: DSWorld) -> None:
         leviathan_drift_stygian_defeated = world.get_location("Stygian defeated")
         world.set_rule(leviathan_drift_stygian_defeated, HAS_MERCY & HAS_RUIN)
 
-    if world.options.hearts == "heartsanity" :
-        scalding_gallow_trade_first_heart = world.get_location("Scalding Gallow Trade first Heart of the Chosen")
-        world.set_rule(scalding_gallow_trade_first_heart, Has("Heart of the Chosen", count = 1, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
-        scalding_gallow_trade_second_heart = world.get_location("Scalding Gallow Trade second Heart of the Chosen")
-        world.set_rule(scalding_gallow_trade_second_heart, Has("Heart of the Chosen", count = 2, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
-        scalding_gallow_trade_third_heart = world.get_location("Scalding Gallow Trade third Heart of the Chosen")
-        world.set_rule(scalding_gallow_trade_third_heart, Has("Heart of the Chosen", count = 3, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
-        scalding_gallow_trade_fourth_heart = world.get_location("Scalding Gallow Trade fourth Heart of the Chosen")
-        world.set_rule(scalding_gallow_trade_fourth_heart, Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
+    if world.options.hearts != "remove":
+        set_location_rule(world, "Scalding Gallow Trade First Heart of the Chosen", Has("Guardian defeated", count = 1))
+        set_location_rule(world, "Scalding Gallow Trade Second Heart of the Chosen", Has("Guardian defeated", count = 2))
+        set_location_rule(world, "Scalding Gallow Trade Third Heart of the Chosen", Has("Guardian defeated", count = 3))
+        set_location_rule(world, "Scalding Gallow Trade Fourth Heart of the Chosen", Has("Guardian defeated", count = 4))
 
     serpent_hole_to_anvil_ford_chest = world.get_location("Serpent Hole to Anvil's Ford Chest")
     world.set_rule(serpent_hole_to_anvil_ford_chest, HAS_ABYSSAL_CHAIN)

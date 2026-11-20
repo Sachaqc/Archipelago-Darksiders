@@ -12,6 +12,11 @@
                 "vanilla target": "Vulgrim's Shop"
             }
         },
+        "events": {
+            "Stygian Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Leviathan's Drift Chest before Boss Fight": {
                 "ID": 1200,

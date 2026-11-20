@@ -283,6 +283,11 @@
     },
     {
         "name": "Twilight Cathedral Boss Room",
+        "events": {
+            "Tiamat Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Tiamat defeated": {
                 "ID": 1735,

@@ -263,6 +263,11 @@
     },
     {
         "name": "Hollows Boss Room",
+        "events": {
+            "Griever Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Griever defeated": {
                 "ID": 1033,

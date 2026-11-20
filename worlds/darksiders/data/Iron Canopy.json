@@ -235,6 +235,11 @@
     },
     {
         "name": "Iron Canopy Silitha's Loom",
+        "events": {
+            "Silitha Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Iron Canopy Silitha's Loom Chest before Boss Fight": {
                 "ID": 1128,
