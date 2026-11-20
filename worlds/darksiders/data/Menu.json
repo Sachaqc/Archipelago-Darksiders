@@ -3,7 +3,7 @@
         "name": "Menu",
         "entrances": {
             "Menu to Crossroads": {
-                "vanilla target": "Crossroads"
+                "vanilla target": "Crossroads Main Area"
             }
         }
     }

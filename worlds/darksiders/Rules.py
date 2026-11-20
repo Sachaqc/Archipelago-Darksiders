@@ -128,10 +128,17 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     choking_grounds_access_tunnel_1_to_2 = world.get_entrance("Choking Grounds Access Tunnel 1 to 2")
     world.set_rule(choking_grounds_access_tunnel_1_to_2, HAS_SHADOWFLIGHT)
 
-    crossroads_to_library = world.get_entrance("Crossroads to Library")
-    world.set_rule(crossroads_to_library, HAS_EARTHCALLER)
-    crossroads_to_sh = world.get_entrance("Crossroads to Serpent Holes")
-    world.set_rule(crossroads_to_sh, HAS_SERPENT_HOLES)
+    set_entrance_rule(world, "Crossroads Main Area Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Crossroads to Library", HAS_EARTHCALLER)
+    set_entrance_rule(world, "Crossroads South Crater to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Crossroads Subway Station to Demonic Growth", CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Crossroads Demonic Growth Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Crossroads Subway Station to Underground Lake", CAN_SWIM)
+    set_entrance_rule(world, "Crossroads Subway Station's End to Underground Lake", CAN_SWIM)
+    set_entrance_rule(world, "Crossroads Main Area to Behind Crystal Wall", HAS_GAUNTLET)
+    set_entrance_rule(world, "Crossroads East Crater to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Crossroads Main Area to Seraphim Hotel Canopy", HAS_ABYSSAL_CHAIN & HAS_MASK & HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Crossroads to Serpent Holes", HAS_SERPENT_HOLES)
 
     drowned_pass_to_anvil_ford_access_tunnel = world.get_entrance("Drowned Pass to Anvil's Ford Access Tunnel")
     world.set_rule(drowned_pass_to_anvil_ford_access_tunnel, HAS_EARTHCALLER)
@@ -346,8 +353,6 @@ def set_all_location_rules(world: DSWorld) -> None:
         choking_grounds_blade_shard = world.get_location("Choking Grounds North Building Armageddon Blade Shard")
         world.set_rule(choking_grounds_blade_shard, HAS_CROSSBLADE & HAS_GAUNTLET & HAS_MASK & HAS_SHADOWFLIGHT)
 
-    crossroads_chest_blocked_by_ice = world.get_location("Crossroads Chest Blocked by Ice")
-    world.set_rule(crossroads_chest_blocked_by_ice, HAS_GAUNTLET)
     crossroads_wicked_k = world.get_location("Crossroads Wicked K defeated")
     world.set_rule(crossroads_wicked_k, CanReachRegion("Drowned Pass"))
     if world.options.sword != "vanilla" :

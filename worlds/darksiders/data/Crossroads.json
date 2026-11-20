@@ -1,65 +1,207 @@
 [
     {
-        "name": "Crossroads",
+        "name": "Crossroads Main Area",
         "entrances": {
+            "Crossroads Main Area Combat": {
+                "vanilla target": "Crossroads Main Area Combat",
+                "entrance type": 1
+            },
             "Crossroads to Library": {
-                "vanilla target": "Library"
+                "vanilla target": "Library",
+                "entrance type": 1
+            },
+            "Crossroads Main Area to South Crater": {
+                "vanilla target": "Crossroads South Crater",
+                "entrance type": 1
+            },
+            "Crossroads Main Area to Subway Station": {
+                "vanilla target": "Crossroads Subway Station",
+                "entrance type": 2
+            },
+            "Crossroads Main Area to Behind Crystal Wall": {
+                "vanilla target": "Crossroads Behind Crystal Wall",
+                "entrance type": 2
+            },
+            "Crossroads Main Area to East Crater": {
+                "vanilla target": "Crossroads East Crater",
+                "entrance type": 1
+            },
+            "Crossroads Main Area to Seraphim Hotel Canopy": {
+                "vanilla target": "Crossroads Seraphim Hotel Canopy",
+                "entrance type": 2
             },
             "Crossroads to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
+                "vanilla target": "Serpent Holes",
+                "entrance type": 1
             },
             "Crossroads to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+                "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Crossroads West of Library Chest": {
+                "ID": 6000,
+                "vanilla item": "Health"
+            },
+            "Crossroads North Building Chest": {
+                "ID": 6001,
+                "vanilla item": "Currency"
+            },
+            "Crossroads Back Alley Chest": {
+                "ID": 6002,
+                "vanilla item": "Health"
+            },
+            "Crossroads Back Alley Downstairs Chest": {
+                "ID": 6003,
+                "vanilla item": "Currency"
+            },
+            "Crossroads Secret Chest Destroy Fire Hydrants": {
+                "ID": 6004,
+                "vanilla item": "Currency"
+            },
+            "Crossroads Wicked K defeated": {
+                "ID": 6005,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Crossroads Main Area Combat",
+        "entrances": {
+            "Crossroads to Crow": {
+                "vanilla target": "Crow",
+                "entrance type": 1
+            },
+            "Crossroads to Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Crossroads to Phantom Guard": {
+                "vanilla target": "Phantom Guard",
+                "entrance type": 1
+            },
+            "Crossroads to Gholen": {
+                "vanilla target": "Gholen",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Crossroads South Crater",
+        "entrances": {
+            "Crossroads South Crater to Main Area": {
+                "vanilla target": "Crossroads Main Area",
+                "entrance type": 1
             }
         },
         "locations": {
             "Crossroads South Crater Chest": {
-                "ID": 600,
+                "ID": 6006,
                 "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Crossroads Subway Station",
+        "entrances": {
+            "Crossroads Subway Station to Demonic Growth": {
+                "vanilla target": "Crossroads Demonic Growth",
+                "entrance type": 1
             },
-            "Crossroads West of Library Chest": {
-                "ID": 601,
-                "vanilla item": "Health"
+            "Crossroads Subway Station to Underground Lake": {
+                "vanilla target": "Crossroads Underground Lake",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Crossroads Demonic Growth",
+        "entrances": {
+            "Crossroads Demonic Growth to Subway Station's End": {
+                "vanilla target": "Crossroads Subway Station's End",
+                "entrance type": 1
             },
-            "Crossroads Chest Blocked by Ice": {
-                "ID": 602,
-                "vanilla item": "Hellfire"
-            },
-            "Crossroads Subway Station Artifact": {
-                "ID": 603,
-                "vanilla item": "Soldier Artifact"
-            },
+            "Crossroads Demonic Growth Combat": {
+                "vanilla target": "Crossroads Demonic Growth Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Crossroads Demonic Growth Combat",
+        "entrances": {
+            "Crossroads Demonic Growth Serpent": {
+                "vanilla target": "Demonic Growth Serpent",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Crossroads Subway Station's End",
+        "entrances": {
+            "Crossroads Subway Station's End to Underground Lake": {
+                "vanilla target": "Crossroads Underground Lake",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Crossroads Subway Station Chest": {
-                "ID": 604,
+                "ID": 6007,
                 "vanilla item": "Currency"
-            },
-            "Crossroads North Building Chest": {
-                "ID": 605,
-                "vanilla item": "Currency"
-            },
-            "Crossroads Back Alley Chest": {
-                "ID": 606,
-                "vanilla item": "Health"
-            },
-            "Crossroads Back Alley Downstairs Chest": {
-                "ID": 607,
-                "vanilla item": "Currency"
-            },
+            }
+        }
+    },
+    {
+        "name": "Crossroads Underground Lake",
+        "entrances": {
+            "Crossroads Underground Lake to Subway Station": {
+                "vanilla target": "Crossroads Subway Station",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Crossroads Subway Station Artifact": {
+                "ID": 6008,
+                "vanilla item": "Soldier Artifact"
+            }
+        }
+    },
+    {
+        "name": "Crossroads Behind Crystal Wall",
+        "locations": {
+            "Crossroads Chest Behind Crystall Wall": {
+                "ID": 6009,
+                "vanilla item": "Hellfire"
+            }
+        }
+    },
+    {
+        "name": "Crossroads East Crater",
+        "entrances": {
+            "Crossroads East Crater to Main Area": {
+                "vanilla target": "Crossroads Main Area",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Crossroads East Crater Chest": {
-                "ID": 608,
+                "ID": 6010,
                 "vanilla item": "Health"
-            },
-            "Crossroads Secret Chest Destroy Fire Hydrants": {
-                "ID": 609,
-                "vanilla item": "Currency"
-            },
+            }
+        }
+    },
+    {
+        "name": "Crossroads Seraphim Hotel Canopy",
+        "events": {
+            "Crossroads Armageddon Anvil": {
+                "item": "Armageddon Anvil"
+            }
+        },
+        "locations": {
             "Crossroads Armageddon Blade Shard": {
-                "ID": 610,
+                "ID": 6011,
                 "vanilla item": "Armageddon Blade Shard"
-            },
-            "Crossroads Wicked K defeated": {
-                "ID": 611,
-                "vanilla item": "Currency"
             }
         }
     }
