@@ -210,6 +210,17 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     #leviathan_drift_to_eden = world.get_entrance("Leviathan's Drift to Eden")
     #world.set_rule(leviathan_drift_to_eden, HAS_RUIN & HAS_MASK & HAS_SHADOWFLIGHT)
 
+    set_entrance_rule(world, "Library South of Collapsed Floor to Entrance", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Library South of Collapsed Floor Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Library Collapsed Floor to South of Collapsed Floor", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Library Collapsed Floor to North of Collapsed Floor", CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Library Collapsed Floor to Submarine Cave", CAN_SWIM)
+    set_entrance_rule(world, "Library Collapsed Floor Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Library North of Collapsed Floor Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Library Submarine Cave to Collapsed Floor", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Library Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Library Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
+
     scalding_gallow_to_choking_grounds = world.get_entrance("Scalding Gallow to Choking Grounds")
     world.set_rule(scalding_gallow_to_choking_grounds, HAS_SHADOWFLIGHT)
     scalding_gallow_to_drowned_pass = world.get_entrance("Scalding Gallow to Drowned Pass")

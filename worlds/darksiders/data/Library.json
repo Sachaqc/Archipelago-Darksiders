@@ -1,35 +1,166 @@
 [
     {
-        "name": "Library",
+        "name": "Library Entrance",
         "entrances": {
-            "Library to Scalding Gallow": {
-                "vanilla target": "Scalding Gallow"
+            "Library Entrance to South of Collapsed Floor": {
+                "vanilla target": "Library South of Collapsed Floor",
+                "entrance type": 1
             }
         },
         "locations": {
             "Library Entrance Chest": {
                 "ID": 1300,
                 "vanilla item": "Health"
+            }
+        }
+    },
+    {
+        "name": "Library South of Collapsed Floor",
+        "entrances": {
+            "Library South of Collapsed Floor to Entrance": {
+                "vanilla target": "Library Entrance",
+                "entrance type": 1
             },
-            "Library South of Fleshburners Chest": {
+            "Library South of Collapsed Floor to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            },
+            "Library South of Collapsed Floor Combat": {
+                "vanilla target": "Library Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Library South of Fleshburster Chest": {
                 "ID": 1301,
                 "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Library Collapsed Floor",
+        "entrances": {
+            "Library Collapsed Floor to South of Collapsed Floor": {
+                "vanilla target": "Library Entrance",
+                "entrance type": 1
             },
-            "Library Submarine Cave Chest": {
-                "ID": 1302,
-                "vanilla item": "Lifestone Shard"
+            "Library Collapsed Floor to North of Collapsed Floor": {
+                "vanilla target": "Library North of Collapsed Floor",
+                "entrance type": 1
             },
-            "Library West Side Artifact": {
-                "ID": 1303,
-                "vanilla item": "Soldier Artifact"
+            "Library Collapsed Floor to Submarine Cave": {
+                "vanilla target": "Library Submarine Cave",
+                "entrance type": 1
             },
+            "Library Collapsed Floor Combat": {
+                "vanilla target": "Library Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Library North of Collapsed Floor",
+        "entrances": {
+            "Library North of Collapsed Floor to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            },
+            "Library to Scalding Gallow": {
+                "vanilla target": "Scalding Gallow",
+                "entrance type": 1
+            },
+            "Library North of Collapsed Floor Combat": {
+                "vanilla target": "Library Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Library North Chest": {
                 "ID": 1304,
                 "vanilla item": "Health"
+            }
+        }
+    },
+    {
+        "name": "Library Submarine Cave",
+        "entrances": {
+            "Library Submarine Cave to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Library Submarine Cave Chest": {
+                "ID": 1302,
+                "vanilla item": "Lifestone Shard"
+            }
+        }
+    },
+    {
+        "name": "Library East Elevated Walkway",
+        "entrances": {
+            "Library Elevated Walkway to South of Collapsed Floor": {
+                "vanilla target": "Library South of Collapsed Floor",
+                "entrance type": 1
             },
+            "Library Elevated Walkway to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            },
+            "Library Elevated Walkway to West Elevated Walkway": {
+                "vanilla target": "Library West Elevated Walkway",
+                "entrance type": 1
+            },
+            "Library Elevated Walkway to North Elevated Walkway": {
+                "vanilla target": "Library North Elevated Walkway",
+                "entrance type": 2
+            }
+        }
+    },
+    {
+        "name": "Library West Elevated Walkway",
+        "entrances": {
+            "Library West Elevated Walkway to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Library West Side Artifact": {
+                "ID": 1303,
+                "vanilla item": "Soldier Artifact"
+            }
+        }
+    },
+    {
+        "name": "Library North Elevated Walkway",
+        "entrances": {
+            "Library West Elevated Walkway to Collapsed Floor": {
+                "vanilla target": "Library Collapsed Floor",
+                "entrance type": 1
+            },
+            "Library West Elevated Walkway to North of Collapsed Floor": {
+                "vanilla target": "Library North of Collapsed Floor",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Library North Chest after Hook": {
                 "ID": 1305,
                 "vanilla item": "Wrath Shard"
+            }
+        }
+    },
+    {
+        "name": "Library Combat",
+        "entrances": {
+            "Crossroads to Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Crossroads to Fleshburster": {
+                "vanilla target": "Fleshburster",
+                "entrance type": 1
             }
         }
     }
