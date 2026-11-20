@@ -1,6 +1,20 @@
 [
     {
         "name": "Vulgrim's Shop",
+        "entrances": {
+            "Vulgrim's Shop to Item Shop": {
+                "vanilla target": "Vulgrim's Item Shop"
+            },
+            "Vulgrim's Shop to Sword Shop": {
+                "vanilla target": "Vulgrim's Sword Shop"
+            },
+            "Vulgrim's Shop to Weapon Shop": {
+                "vanilla target": "Vulgrim's Weapon Shop"
+            },
+            "Vulgrim's Shop to Wrath Shop": {
+                "vanilla target": "Vulgrim's Wrath Shop"
+            }
+        },
         "locations": {
             "Trade All Soldier Artifacts": {
                 "ID": 1600,
@@ -13,8 +27,13 @@
             "Trade Overlord Artifact": {
                 "ID": 1602,
                 "vanilla reward": "Wrath Core"
-            },
-            "Items1": {
+            }
+        }
+    },
+    {
+        "name": "Vulgrim's Item Shop",
+        "locations": {
+            "Item1": {
                 "ID": 1603,
                 "vanilla item": "Weapon Master",
                 "vanilla cost": 1000
@@ -88,7 +107,12 @@
                 "ID": 1617,
                 "vanilla item": "Empty Vessel",
                 "vanilla cost": 2000
-            },
+            }
+        }
+    },
+    {
+        "name": "Vulgrim's Sword Shop",
+        "locations": {
             "Sword1.1": {
                 "ID": 1618,
                 "vanilla item": "Demon Edge",
@@ -183,16 +207,21 @@
                 "ID": 1636,
                 "vanilla item": "Devil's Cross",
                 "vanilla cost": 1800
-            },
+            }
+        }
+    },
+    {
+        "name": "Vulgrim's Weapon Shop",
+        "locations": {
             "Weapons1": {
                 "ID": 1637,
                 "vanilla item": "Hellraiser",
-                "vanilla cost": 0
+                "vanilla cost": 1000
             },
             "Weapons2": {
                 "ID": 1638,
                 "vanilla item": "Harvester",
-                "vanilla cost": 0
+                "vanilla cost": 5000
             },
             "Weapons3": {
                 "ID": 1639,
@@ -293,7 +322,12 @@
                 "ID": 1658,
                 "vanilla item": "Tremor Punch",
                 "vanilla cost": 1600
-            },
+            }
+        }
+    },
+    {
+        "name": "Vulgrim's Wrath Shop",
+        "locations": {
             "Wrath1.1": {
                 "ID": 1659,
                 "vanilla item": "Blade Geyser",
