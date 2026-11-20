@@ -50,7 +50,7 @@ class ShuffleArmor(Choice):
 class ShuffleArmorPieces(Range):
     """
     Determines how many Abyssal Armor Pieces are required to unlock the Abyssal Armor.
-    This option is ignored unless the Abyssal Armor option is set to "Own (Pieces)" or "Armorsanity (Pieces)"
+    This option is ignored unless the Abyssal Armor option is set to "Armorsanity (Pieces)"
     """
 
     display_name = "Abyssal Armor Pieces"
@@ -78,7 +78,7 @@ class ShuffleArtifacts(Choice):
 class ShuffleSoldierArtifacts(Range):
     """
     Determines how many Soldier Artifacts are required to unlock Vulgrim's reward.
-    This option is ignored unless the Artifacts option is set to Own or Artisanity.
+    This option is ignored unless the Artifacts option is set to Artisanity.
     """
 
     display_name = "Soldier Artifacts"
@@ -91,7 +91,7 @@ class ShuffleSoldierArtifacts(Range):
 class ShuffleChampionArtifacts(Range):
     """
     Determines how many Champion Artifacts are required to unlock Vulgrim's reward.
-    This option is ignored unless the Artifacts option is set to Own or Artisanity.
+    This option is ignored unless the Artifacts option is set to Artisanity.
     """
 
     display_name = "Champion Artifacts"
@@ -147,7 +147,7 @@ class ShuffleHearts(Choice):
 class BlackThroneAccess(Range):
     """
     Determines how many Hearts of the Chosen are required to unlock access to the Black Throne.
-    This option is ignored unless the Hearts of the Chosen option is set to Own or Heartsanity.
+    This option is ignored unless the Hearts of the Chosen option is set to Heartsanity.
     """
 
     display_name = "Hearts of the Chosen required to access The Black Throne"
