@@ -1,0 +1,408 @@
+[
+    {
+        "name": "Light Angel",
+        "locations": {
+            "Light Angel defeated": {
+                "ID": 18000
+            },
+            "Light Angel executed": {
+                "ID": 18001
+            }
+        }
+    },
+    {
+        "name": "Angel Champion",
+        "locations": {
+            "Angel Champion defeated": {
+                "ID": 18002
+            },
+            "Angel Champion executed": {
+                "ID": 18003
+            }
+        }
+    },
+    {
+        "name": "Storm Warden",
+        "locations": {
+            "Storm Warden defeated": {
+                "ID": 18004
+            },
+            "Storm Warden executed": {
+                "ID": 18005
+            }
+        }
+    },
+    {
+        "name": "Fallen Angel",
+        "locations": {
+            "Fallen Angel defeated": {
+                "ID": 18006
+            },
+            "Fallen Angel executed": {
+                "ID": 18007
+            }
+        }
+    },
+    {
+        "name": "Forsaken",
+        "locations": {
+            "Forsaken defeated": {
+                "ID": 18008
+            },
+            "Forsaken executed": {
+                "ID": 18009
+            }
+        }
+    },
+    {
+        "name": "Ashworm",
+        "locations": {
+            "Ashworm defeated": {
+                "ID": 18010
+            },
+            "Ashworm executed": {
+                "ID": 18011
+            }
+        }
+    },
+    {
+        "name": "Abyssal Rider",
+        "locations": {
+            "Abyssal Rider defeated": {
+                "ID": 18012
+            },
+            "Abyssal Rider executed": {
+                "ID": 18013
+            }
+        }
+    },
+    {
+        "name": "Broodling",
+        "locations": {
+            "Broodling defeated": {
+                "ID": 18014
+            },
+            "Broodling executed": {
+                "ID": 18015
+            }
+        }
+    },
+    {
+        "name": "Loom Warden",
+        "locations": {
+            "Loom Warden defeated": {
+                "ID": 18016
+            },
+            "Loom Warden executed": {
+                "ID": 18017
+            }
+        }
+    },
+    {
+        "name": "Shadowcaster",
+        "locations": {
+            "Shadowcaster defeated": {
+                "ID": 18018
+            },
+            "Shadowcaster executed": {
+                "ID": 18019
+            }
+        }
+    },
+    {
+        "name": "Hellfire Duskwing",
+        "locations": {
+            "Hellfire Duskwing defeated": {
+                "ID": 18020
+            },
+            "Hellfire Duskwing executed": {
+                "ID": 18021
+            }
+        }
+    },
+    {
+        "name": "Fallen Duskwing",
+        "locations": {
+            "Fallen Duskwing defeated": {
+                "ID": 18022
+            },
+            "Fallen Duskwing executed": {
+                "ID": 18023
+            }
+        }
+    },
+    {
+        "name": "Fallen",
+        "locations": {
+            "Fallen defeated": {
+                "ID": 18024
+            },
+            "Fallen executed": {
+                "ID": 18025
+            }
+        }
+    },
+    {
+        "name": "Gholen",
+        "locations": {
+            "Gholen defeated": {
+                "ID": 18026
+            },
+            "Gholen executed": {
+                "ID": 18027
+            }
+        }
+    },
+    {
+        "name": "Earthcracker",
+        "locations": {
+            "Earthcracker defeated": {
+                "ID": 18028
+            },
+            "Earthcracker executed": {
+                "ID": 18029
+            }
+        }
+    },
+    {
+        "name": "Minion",
+        "locations": {
+            "Minion defeated": {
+                "ID": 18030
+            },
+            "Minion executed": {
+                "ID": 18031
+            }
+        }
+    },
+    {
+        "name": "Minion Flamecaller",
+        "locations": {
+            "Minion Flamecaller defeated": {
+                "ID": 18032
+            },
+            "Minion Flamecaller executed": {
+                "ID": 18033
+            }
+        }
+    },
+    {
+        "name": "Minion Goreclaw",
+        "locations": {
+            "Minion Goreclaw defeated": {
+                "ID": 18034
+            },
+            "Minion Goreclaw executed": {
+                "ID": 18035
+            }
+        }
+    },
+    {
+        "name": "Phantom Guard",
+        "locations": {
+            "Phantom Guard defeated": {
+                "ID": 18036
+            },
+            "Phantom Guard executed": {
+                "ID": 18037
+            }
+        }
+    },
+    {
+        "name": "Trauma",
+        "locations": {
+            "Trauma defeated": {
+                "ID": 18038
+            },
+            "Trauma executed": {
+                "ID": 18039
+            }
+        }
+    },
+    {
+        "name": "Azure Grappleclaw",
+        "locations": {
+            "Azure Grappleclaw defeated": {
+                "ID": 18040
+            },
+            "Azure Grappleclaw executed": {
+                "ID": 18041
+            }
+        }
+    },
+    {
+        "name": "Rage Grappleclaw",
+        "locations": {
+            "Rage Grappleclaw defeated": {
+                "ID": 18042
+            },
+            "Rage Grappleclaw executed": {
+                "ID": 18043
+            }
+        }
+    },
+    {
+        "name": "Locust",
+        "locations": {
+            "Locust defeated": {
+                "ID": 18044
+            },
+            "Locust executed": {
+                "ID": 18045
+            }
+        }
+    },
+    {
+        "name": "Stinger",
+        "locations": {
+            "Stinger defeated": {
+                "ID": 18046
+            },
+            "Stinger executed": {
+                "ID": 18047
+            }
+        }
+    },
+    {
+        "name": "Redtip",
+        "locations": {
+            "Redtip defeated": {
+                "ID": 18048
+            },
+            "Redtip executed": {
+                "ID": 18049
+            }
+        }
+    },
+    {
+        "name": "Undead",
+        "locations": {
+            "Undead defeated": {
+                "ID": 18050
+            },
+            "Undead executed": {
+                "ID": 18051
+            }
+        }
+    },
+    {
+        "name": "Undead Lord",
+        "locations": {
+            "Undead Lord defeated": {
+                "ID": 18052
+            },
+            "Undead Lord executed": {
+                "ID": 18053
+            }
+        }
+    },
+    {
+        "name": "Jailer",
+        "locations": {
+            "Jailer defeated": {
+                "ID": 18054
+            },
+            "Jailer executed": {
+                "ID": 18055
+            }
+        }
+    },
+    {
+        "name": "Wicked",
+        "locations": {
+            "Wicked defeated": {
+                "ID": 18056
+            },
+            "Wicked executed": {
+                "ID": 18057
+            }
+        }
+    },
+    {
+        "name": "Fleshburster",
+        "locations": {
+            "Fleshburster defeated": {
+                "ID": 18058
+            }
+        }
+    },
+    {
+        "name": "Ravenous",
+        "locations": {
+            "Ravenous defeated": {
+                "ID": 18059
+            }
+        }
+    },
+    {
+        "name": "Rot Mauler",
+        "locations": {
+            "Rot Mauler defeated": {
+                "ID": 18060
+            },
+            "Rot Mauler executed": {
+                "ID": 18061
+            }
+        }
+    },
+    {
+        "name": "Wraith",
+        "locations": {
+            "Wraith defeated": {
+                "ID": 18062
+            },
+            "Wraith executed": {
+                "ID": 18063
+            }
+        }
+    },
+    {
+        "name": "Crow",
+        "locations": {
+            "Crow defeated": {
+                "ID": 18064
+            }
+        }
+    },
+    {
+        "name": "Deep Lurker",
+        "locations": {
+            "Deep Lurker defeated": {
+                "ID": 18066
+            },
+            "Deep Lurker executed": {
+                "ID": 18067
+            }
+        }
+    },
+    {
+        "name": "Demonic Growth Serpent",
+        "locations": {
+            "Demonic Growth Serpent defeated": {
+                "ID": 18068
+            }
+        }
+    },
+    {
+        "name": "Phantom Champion",
+        "locations": {
+            "Phantom Champion defeated": {
+                "ID": 18070
+            },
+            "Phantom Champion executed": {
+                "ID": 18071
+            }
+        }
+    },
+    {
+        "name": "Phantom Grenadier",
+        "locations": {
+            "Phantom Grenadier defeated": {
+                "ID": 18072
+            },
+            "Phantom Grenadier executed": {
+                "ID": 18073
+            }
+        }
+    }
+]
