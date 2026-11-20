@@ -9,7 +9,7 @@
         },
         "locations": {
             "Library Entrance Chest": {
-                "ID": 1300,
+                "ID": 13000,
                 "vanilla item": "Health"
             }
         }
@@ -25,6 +25,10 @@
                 "vanilla target": "Library Collapsed Floor",
                 "entrance type": 1
             },
+            "Library South of Collapsed Floor to East Elevated Walkway": {
+                "vanilla target": "Library East Elevated Walkway",
+                "entrance type": 1
+            },
             "Library South of Collapsed Floor Combat": {
                 "vanilla target": "Library Combat",
                 "entrance type": 1
@@ -32,7 +36,7 @@
         },
         "locations": {
             "Library South of Fleshburster Chest": {
-                "ID": 1301,
+                "ID": 13001,
                 "vanilla item": "Currency"
             }
         }
@@ -76,7 +80,7 @@
         },
         "locations": {
             "Library North Chest": {
-                "ID": 1304,
+                "ID": 13002,
                 "vanilla item": "Health"
             }
         }
@@ -91,7 +95,7 @@
         },
         "locations": {
             "Library Submarine Cave Chest": {
-                "ID": 1302,
+                "ID": 13003,
                 "vanilla item": "Lifestone Shard"
             }
         }
@@ -99,19 +103,19 @@
     {
         "name": "Library East Elevated Walkway",
         "entrances": {
-            "Library Elevated Walkway to South of Collapsed Floor": {
+            "Library East Elevated Walkway to South of Collapsed Floor": {
                 "vanilla target": "Library South of Collapsed Floor",
                 "entrance type": 1
             },
-            "Library Elevated Walkway to Collapsed Floor": {
+            "Library East Elevated Walkway to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
                 "entrance type": 1
             },
-            "Library Elevated Walkway to West Elevated Walkway": {
+            "Library East Elevated Walkway to West Elevated Walkway": {
                 "vanilla target": "Library West Elevated Walkway",
                 "entrance type": 1
             },
-            "Library Elevated Walkway to North Elevated Walkway": {
+            "Library East Elevated Walkway to North Elevated Walkway": {
                 "vanilla target": "Library North Elevated Walkway",
                 "entrance type": 2
             }
@@ -127,7 +131,7 @@
         },
         "locations": {
             "Library West Side Artifact": {
-                "ID": 1303,
+                "ID": 13004,
                 "vanilla item": "Soldier Artifact"
             }
         }
@@ -135,18 +139,18 @@
     {
         "name": "Library North Elevated Walkway",
         "entrances": {
-            "Library West Elevated Walkway to Collapsed Floor": {
+            "Library North Elevated Walkway to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
                 "entrance type": 1
             },
-            "Library West Elevated Walkway to North of Collapsed Floor": {
+            "Library North Elevated Walkway to North of Collapsed Floor": {
                 "vanilla target": "Library North of Collapsed Floor",
                 "entrance type": 1
             }
         },
         "locations": {
             "Library North Chest after Hook": {
-                "ID": 1305,
+                "ID": 13005,
                 "vanilla item": "Wrath Shard"
             }
         }
@@ -154,11 +158,11 @@
     {
         "name": "Library Combat",
         "entrances": {
-            "Crossroads to Wicked": {
+            "Library to Wicked": {
                 "vanilla target": "Wicked",
                 "entrance type": 1
             },
-            "Crossroads to Fleshburster": {
+            "Library to Fleshburster": {
                 "vanilla target": "Fleshburster",
                 "entrance type": 1
             }

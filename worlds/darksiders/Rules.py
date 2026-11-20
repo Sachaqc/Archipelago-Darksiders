@@ -211,6 +211,7 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     #world.set_rule(leviathan_drift_to_eden, HAS_RUIN & HAS_MASK & HAS_SHADOWFLIGHT)
 
     set_entrance_rule(world, "Library South of Collapsed Floor to Entrance", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Library South of Collapsed Floor to East Elevated Walkway", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Library South of Collapsed Floor Combat", CAN_FIGHT)
     set_entrance_rule(world, "Library Collapsed Floor to South of Collapsed Floor", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Library Collapsed Floor to North of Collapsed Floor", CAN_CLIMB_DEMONIC_GROWTH)
@@ -218,8 +219,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Library Collapsed Floor Combat", CAN_FIGHT)
     set_entrance_rule(world, "Library North of Collapsed Floor Combat", CAN_FIGHT)
     set_entrance_rule(world, "Library Submarine Cave to Collapsed Floor", CAN_DOUBLE_JUMP)
-    set_entrance_rule(world, "Library Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & HAS_SHADOWFLIGHT)
-    set_entrance_rule(world, "Library Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
+    set_entrance_rule(world, "Library East Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Library East Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
 
     scalding_gallow_to_choking_grounds = world.get_entrance("Scalding Gallow to Choking Grounds")
     world.set_rule(scalding_gallow_to_choking_grounds, HAS_SHADOWFLIGHT)
@@ -491,12 +492,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     if world.options.hearts != "vanilla" :
         leviathan_drift_stygian_defeated = world.get_location("Stygian defeated")
         world.set_rule(leviathan_drift_stygian_defeated, HAS_MERCY & HAS_RUIN)
-
-    library_north_chest = world.get_location("Library North Chest after Hook")
-    world.set_rule(library_north_chest, HAS_ABYSSAL_CHAIN)
-    if world.options.artifacts != "vanilla" :
-        library_artifact = world.get_location("Library West Side Artifact")
-        world.set_rule(library_artifact, HAS_SHADOWFLIGHT)
 
     if world.options.armor != "vanilla" :
         scalding_gallow_pillar_chest = world.get_location("Scalding Gallow Bombable Pillar Chest Near Library")
