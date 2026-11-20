@@ -2,20 +2,30 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from rule_builder.rules import CanReachRegion, Has, HasAll, HasAny, HasAnyCount, OptionFilter
+from rule_builder.rules import CanReachRegion, Has, HasAll, HasAny, HasAnyCount, OptionFilter, Rule, False_, True_
+from typing import Any
 
 from .Options import ShuffleKeys, ShuffleHearts, ShuffleSword
 
 if TYPE_CHECKING:
     from .World import DSWorld
 
-CAN_BEAT_ABADDON = HasAll("Mask of Shadows", "Ruin") & HasAnyCount({"Armageddon Blade" : 1, "Progressive Sword" : 2}, options = [OptionFilter(ShuffleSword, "vanilla", "ne")], filtered_resolution = True)
-CAN_BREAK_CHAINED_CUBES = HasAny("Armageddon Blade", "Chaoseater", "Progressive Sword", "Tremor Gauntlet", "Progressive Scythe")
+CAN_BEAT_ABADDON = HasAll("Mask of Shadows", "Ruin") & HasAnyCount({"Armageddon Blade" : 1, "Progressive Sword" : 2}, options = [OptionFilter(ShuffleSword, "vanilla", "ne")], filtered_resolution = True) & HasAll("Abyssal Chain", "Crossblade", "Shadowflight", "Tremor Gauntlet", options = [OptionFilter(ShuffleSword, "vanilla", "eq")], filtered_resolution = True)
+CAN_BLOCK = True_()
+CAN_BREAK_CHAINED_CUBES = HasAny("Armageddon Blade", "Chaoseater", "Progressive Sword", "Tremor Gauntlet", "Hellraiser", "Harvester", "Progressive Scythe")
+CAN_CLIMB_DEMONIC_GROWTH = True_()
 CAN_DETONATE_BOMBS = HasAny("Crossblade", "Mercy")
+CAN_DOUBLE_JUMP = True_()
+CAN_DRAG = True_()
+CAN_FIGHT = HasAny("Armageddon Blade", "Chaoseater", "Progressive Sword", "Tremor Gauntlet", "Hellraiser", "Harvester", "Progressive Scythe")
+CAN_GRAB = True_()
 CAN_HIT_CRYSTAL_BLADES = HasAny("Crossblade", "Mercy")
 CAN_HURT_GOREMAW = HasAny("Crossblade", "Mercy")
+CAN_LEDGE_GRAB = True_()
 CAN_SLOW_TIME_FROM_AFAR = HasAll("Crossblade", "Chronomancer")
+CAN_SWIM = True_()
 CAN_SOUL_BRIDGE = HasAll("Ruin", "Soul Bridge")
+CAN_THROW = True_()
 HAS_ABYSSAL_CHAIN = Has("Abyssal Chain")
 HAS_BLOCK_COUNTER = Has("Block Counter")
 HAS_CHAOS_FORM = Has("Chaos Form")
@@ -29,6 +39,9 @@ HAS_RUIN = Has("Ruin")
 HAS_SERPENT_HOLES = Has("Serpent Holes")
 HAS_SHADOWFLIGHT = Has("Shadowflight")
 HAS_VOIDWALKER = Has("Voidwalker")
+
+def set_entrance_rule(world: DSWorld, entrance_name: str, rule: Rule[Any]):
+    world.set_rule(world.get_entrance(entrance_name), rule)
 
 def set_all_rules(world: DSWorld) -> None:
 
@@ -182,7 +195,6 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(iron_canopy_above_to_top_floor, Has("Beholder Key", count = 8, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Beholder Key", count = 9, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
     iron_canopy_top_floor_to_above = world.get_entrance("Iron Canopy Webbed Floor Building Top Floors to above Chained Cube Area")
     world.set_rule(iron_canopy_top_floor_to_above, Has("Beholder Key", count = 8, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Beholder Key", count = 9, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
-
 
     leviathan_drift_to_upper = world.get_entrance("Leviathan's Drift to Upper Area")
     world.set_rule(leviathan_drift_to_upper, HAS_MASK & HAS_SHADOWFLIGHT)
