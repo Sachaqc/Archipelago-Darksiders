@@ -63,6 +63,10 @@
             "Crossroads Wicked K defeated": {
                 "ID": 6005,
                 "vanilla item": "Currency"
+            },
+            "Crossroads Visit Vulgrim": {
+                "ID": 6006,
+                "vanilla item": "Serpent Holes to Crossroads"
             }
         }
     },
@@ -97,7 +101,7 @@
         },
         "locations": {
             "Crossroads South Crater Chest": {
-                "ID": 6006,
+                "ID": 6007,
                 "vanilla item": "Currency"
             }
         }
@@ -147,7 +151,7 @@
         },
         "locations": {
             "Crossroads Subway Station Chest": {
-                "ID": 6007,
+                "ID": 6008,
                 "vanilla item": "Currency"
             }
         }
@@ -162,7 +166,7 @@
         },
         "locations": {
             "Crossroads Subway Station Artifact": {
-                "ID": 6008,
+                "ID": 6009,
                 "vanilla item": "Soldier Artifact"
             }
         }
@@ -171,7 +175,7 @@
         "name": "Crossroads Behind Crystal Wall",
         "locations": {
             "Crossroads Chest Behind Crystall Wall": {
-                "ID": 6009,
+                "ID": 6010,
                 "vanilla item": "Hellfire"
             }
         }
@@ -186,7 +190,7 @@
         },
         "locations": {
             "Crossroads East Crater Chest": {
-                "ID": 6010,
+                "ID": 6011,
                 "vanilla item": "Health"
             }
         }
@@ -200,7 +204,7 @@
         },
         "locations": {
             "Crossroads Armageddon Blade Shard": {
-                "ID": 6011,
+                "ID": 6012,
                 "vanilla item": "Armageddon Blade Shard"
             }
         }
