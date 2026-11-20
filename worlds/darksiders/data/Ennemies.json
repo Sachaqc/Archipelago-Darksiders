@@ -368,10 +368,10 @@
         "name": "Deep Lurker",
         "locations": {
             "Deep Lurker defeated": {
-                "ID": 18066
+                "ID": 18065
             },
             "Deep Lurker executed": {
-                "ID": 18067
+                "ID": 18066
             }
         }
     },
@@ -379,7 +379,7 @@
         "name": "Demonic Growth Serpent",
         "locations": {
             "Demonic Growth Serpent defeated": {
-                "ID": 18068
+                "ID": 18067
             }
         }
     },
@@ -387,10 +387,10 @@
         "name": "Phantom Champion",
         "locations": {
             "Phantom Champion defeated": {
-                "ID": 18070
+                "ID": 18068
             },
             "Phantom Champion executed": {
-                "ID": 18071
+                "ID": 18069
             }
         }
     },
@@ -398,9 +398,20 @@
         "name": "Phantom Grenadier",
         "locations": {
             "Phantom Grenadier defeated": {
-                "ID": 18072
+                "ID": 18070
             },
             "Phantom Grenadier executed": {
+                "ID": 18071
+            }
+        }
+    },
+    {
+        "name": "Phantom General",
+        "locations": {
+            "Phantom General defeated": {
+                "ID": 18072
+            },
+            "Phantom General executed": {
                 "ID": 18073
             }
         }

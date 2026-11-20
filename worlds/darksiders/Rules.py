@@ -222,17 +222,19 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Library East Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & HAS_SHADOWFLIGHT)
     set_entrance_rule(world, "Library East Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
 
-    scalding_gallow_to_choking_grounds = world.get_entrance("Scalding Gallow to Choking Grounds")
-    world.set_rule(scalding_gallow_to_choking_grounds, HAS_SHADOWFLIGHT)
-    scalding_gallow_to_drowned_pass = world.get_entrance("Scalding Gallow to Drowned Pass")
-    world.set_rule(scalding_gallow_to_drowned_pass, HAS_CROSSBLADE)
-    scalding_gallow_to_dry_road_access_tunnel_1 = world.get_entrance("Scalding Gallow to Dry Road")
-    world.set_rule(scalding_gallow_to_dry_road_access_tunnel_1, HAS_GAUNTLET)
-    scalding_gallow_to_sh = world.get_entrance("Scalding Gallow to Serpent Holes")
-    world.set_rule(scalding_gallow_to_sh, HAS_SERPENT_HOLES)
-    scalding_gallow_to_black_throne = world.get_entrance("Scalding Gallow to Black Throne")
+    set_entrance_rule(world, "Scalding Gallow Main Area to 2nd Floor Near Library", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Up the Bombable Pillar", CAN_DETONATE_BOMBS)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Mini Boss", CAN_FIGHT)
+    set_entrance_rule(world, "Scalding Gallow Mini Boss to Samael's Prison", CAN_DRAG)
+    set_entrance_rule(world, "Scalding Gallow Main Area to East Platform", HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Scalding East Platform Combat", CAN_FIGHT)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Above Vulgrim", CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Under Samael's Prison", HAS_SHADOWFLIGHT)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Drowned Pass", HAS_CROSSBLADE)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Dry Road", HAS_GAUNTLET)
+    set_entrance_rule(world, "Scalding Gallow to Serpent Holes", HAS_SERPENT_HOLES)
     if world.options.hearts != "vanilla" :
-        world.set_rule(scalding_gallow_to_black_throne, Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
+        set_entrance_rule(world, "Scalding Gallow Main Area to Black Throne", Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))
 
     serpent_hole_to_ashlands = world.get_entrance("Serpent Holes to Ashlands")
     world.set_rule(serpent_hole_to_ashlands, HAS_SHADOWFLIGHT)
@@ -493,11 +495,6 @@ def set_all_location_rules(world: DSWorld) -> None:
         leviathan_drift_stygian_defeated = world.get_location("Stygian defeated")
         world.set_rule(leviathan_drift_stygian_defeated, HAS_MERCY & HAS_RUIN)
 
-    if world.options.armor != "vanilla" :
-        scalding_gallow_pillar_chest = world.get_location("Scalding Gallow Bombable Pillar Chest Near Library")
-        world.set_rule(scalding_gallow_pillar_chest, CAN_DETONATE_BOMBS)
-        scalding_gallow_under_central_platform = world.get_location("Scalding Gallow Under Central Platform Chest")
-        world.set_rule(scalding_gallow_under_central_platform, HAS_SHADOWFLIGHT)
     if world.options.hearts == "heartsanity" :
         scalding_gallow_trade_first_heart = world.get_location("Scalding Gallow Trade first Heart of the Chosen")
         world.set_rule(scalding_gallow_trade_first_heart, Has("Heart of the Chosen", count = 1, options = [OptionFilter(ShuffleHearts, "remove", "ne")], filtered_resolution = True))

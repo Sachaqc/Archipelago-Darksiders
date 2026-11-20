@@ -1,68 +1,208 @@
 [
     {
-        "name": "Scalding Gallow",
+        "name": "Scalding Gallow Main Area",
         "entrances": {
-            "Scalding Gallow to Black Throne": {
-                "vanilla target": "Black Throne Central Hub"
+            "Scalding Gallow Main Area to 2nd Floor Near Library": {
+                "vanilla target": "Scalding Gallow 2nd Floor Near Library",
+                "entrance type": 1
             },
-            "Scalding Gallow to Choking Grounds": {
-                "vanilla target": "Choking Grounds Access Tunnel 1"
+            "Scalding Gallow Main Area to Up the Bombable Pillar": {
+                "vanilla target": "Scalding Gallow Up the Bombable Pillar",
+                "entrance type": 1
             },
-            "Scalding Gallow to Drowned Pass": {
-                "vanilla target": "Drowned Pass Access Tunnel"
+            "Scalding Gallow Main Area to Mini Boss": {
+                "vanilla target": "Scalding Gallow Mini Boss",
+                "entrance type": 1
             },
-            "Scalding Gallow to Dry Road": {
-                "vanilla target": "Dry Road Access Tunnel 1"
+            "Scalding Gallow Main Area to East Platform": {
+                "vanilla target": "Scalding Gallow East Platform",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area to Above Vulgrim": {
+                "vanilla target": "Scalding Gallow Above Vulgrim",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area to Under Samael's Prison": {
+                "vanilla target": "Scalding Gallow Under Samael's Prison",
+                "entrance type": 2
+            },
+            "Scalding Gallow Main Area to Black Throne": {
+                "vanilla target": "Black Throne Central Hub",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area to Drowned Pass": {
+                "vanilla target": "Drowned Pass Access Tunnel",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area to Dry Road": {
+                "vanilla target": "Dry Road Access Tunnel 1",
+                "entrance type": 1
             },
             "Scalding Gallow to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
+                "vanilla target": "Serpent Holes",
+                "entrance type": 1
             },
             "Scalding Gallow to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+                "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area Combat": {
+                "vanilla target": "Scalding Gallow Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Scalding Gallow Chest Near Vulgrim": {
+                "ID": 15000,
+                "vanilla item": "Currency"
+            },
+            "Scalding Gallow Visit Vulgrim": {
+                "ID": 15001,
+                "vanilla item": "Serpent Holes to Scalding Gallow"
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow 2nd Floor Near Library",
+        "entrances": {
+            "Scalding Gallow 2nd Floor Near Library to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area",
+                "entrance type": 1
             }
         },
         "locations": {
             "Scalding Gallow Chest 2nd Floor Near Library": {
-                "ID": 1500,
+                "ID": 15002,
                 "vanilla item": "Currency"
-            },
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Up the Bombable Pillar",
+        "entrances": {
+            "Scalding Gallow Up the Bombable Pillar to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Scalding Gallow Bombable Pillar Chest Near Library": {
-                "ID": 1501,
+                "ID": 15003,
                 "vanilla item": "Abyssal Armor Piece"
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Mini Boss",
+        "entrances": {
+            "Scalding Gallow Mini Boss to Phantom Guard": {
+                "vanilla target": "Phantom Guard",
+                "entrance type": 1
             },
-            "Scalding Gallow Chest Near Vulgrim": {
-                "ID": 1502,
-                "vanilla item": "Currency"
+            "Scalding Gallow Mini Boss to Phantom General": {
+                "vanilla target": "Phantom General",
+                "entrance type": 1
             },
-            "Scalding Gallow Chest Above Vulgrim": {
-                "ID": 1503,
-                "vanilla item": "Wrath Shard"
+            "Scalding Gallow Mini Boss to Samael's Prison": {
+                "vanilla target": "Scalding Gallow Samael's Prison",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Samael's Prison",
+        "entrances": {
+            "Scalding Gallow Samael's Prison to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Scalding Gallow Samael's First Reward": {
+                "ID": 15004,
+                "vanilla item": "Shadowflight"
             },
-            "Scalding Gallow Under Central Platform Chest": {
-                "ID": 1504,
-                "vanilla item": "Abyssal Armor Piece"
-            },
-            "Scalding Gallow Phantom General Defeated": {
-                "ID": 1505
-            },
-            "Scalding Gallow Trade first Heart of the Chosen": {
-                "ID": 1506,
+            "Scalding Gallow Trade First Heart of the Chosen": {
+                "ID": 15005,
                 "vanilla item": "Chaos Form"
             },
-            "Scalding Gallow Trade second Heart of the Chosen": {
-                "ID": 1507,
+            "Scalding Gallow Trade Second Heart of the Chosen": {
+                "ID": 15006,
                 "vanilla item": "Chronomancer"
             },
-            "Scalding Gallow Trade third Heart of the Chosen": {
-                "ID": 1508,
+            "Scalding Gallow Trade Third Heart of the Chosen": {
+                "ID": 15007,
                 "vanilla item": "Soul Bridge"
             },
-            "Scalding Gallow Trade fourth Heart of the Chosen": {
-                "ID": 1509
+            "Scalding Gallow Trade Fourth Heart of the Chosen": {
+                "ID": 15008
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow East Platform",
+        "entrances": {
+            "Scalding East Platform to Choking Grounds": {
+                "vanilla target": "Choking Grounds Access Tunnel 1",
+                "entrance type": 1
             },
-            "Scalding Gallow Samael's first Reward": {
-                "ID": 1510,
-                "vanilla item": "Shadowflight"
+            "Scalding East Platform Combat": {
+                "vanilla target": "Scalding Gallow East Platform Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Above Vulgrim",
+        "entrances": {
+            "Scalding Gallow Above Vulgrim to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Scalding Gallow Chest Above Vulgrim": {
+                "ID": 15009,
+                "vanilla item": "Wrath Shard"
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Under Samael's Prison",
+        "locations": {
+            "Scalding Gallow Under Central Platform Chest": {
+                "ID": 15010,
+                "vanilla item": "Abyssal Armor Piece"
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow Combat",
+        "entrances": {
+            "Scalding Gallow to Crow": {
+                "vanilla target": "Crow",
+                "entrance type": 1
+            },
+            "Scalding Gallow to Minion": {
+                "vanilla target": "Minion",
+                "entrance type": 1
+            },
+            "Scalding Gallow to Phantom Guard": {
+                "vanilla target": "Phantom Guard",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Scalding Gallow East Platform Combat",
+        "entrances": {
+            "Scalding Gallow to Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Scalding Gallow to Fleshburster": {
+                "vanilla target": "Fleshburster",
+                "entrance type": 1
             }
         }
     }

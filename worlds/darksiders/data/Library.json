@@ -70,8 +70,8 @@
                 "entrance type": 1
             },
             "Library to Scalding Gallow": {
-                "vanilla target": "Scalding Gallow",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area",
+                "entrance type": 2
             },
             "Library North of Collapsed Floor Combat": {
                 "vanilla target": "Library Combat",
