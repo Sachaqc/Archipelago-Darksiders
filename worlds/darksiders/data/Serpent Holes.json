@@ -3,16 +3,20 @@
         "name": "Vulgrim's Shop",
         "entrances": {
             "Vulgrim's Shop to Item Shop": {
-                "vanilla target": "Vulgrim's Item Shop"
+                "vanilla target": "Vulgrim's Item Shop",
+                "entrance type": 1
             },
             "Vulgrim's Shop to Sword Shop": {
-                "vanilla target": "Vulgrim's Sword Shop"
+                "vanilla target": "Vulgrim's Sword Shop",
+                "entrance type": 1
             },
             "Vulgrim's Shop to Weapon Shop": {
-                "vanilla target": "Vulgrim's Weapon Shop"
+                "vanilla target": "Vulgrim's Weapon Shop",
+                "entrance type": 1
             },
             "Vulgrim's Shop to Wrath Shop": {
-                "vanilla target": "Vulgrim's Wrath Shop"
+                "vanilla target": "Vulgrim's Wrath Shop",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -409,31 +413,40 @@
         "name": "Serpent Holes",
         "entrances": {
             "Serpent Holes to Ashlands": {
-                "vanilla target": "Ashlands Access Tunnel 1"
+                "vanilla target": "Ashlands Access Tunnel 1",
+                "entrance type": 1
             },
             "Serpent Holes to Broken Stair": {
-                "vanilla target": "Broken Stair 1"
+                "vanilla target": "Broken Stair 1",
+                "entrance type": 1
             },
             "Serpent Holes to Choking Grounds": {
-                "vanilla target": "Choking Grounds"
+                "vanilla target": "Choking Grounds",
+                "entrance type": 1
             },
             "Serpent Holes to Crossroads": {
-                "vanilla target": "Crossroads Main Area"
+                "vanilla target": "Crossroads Main Area",
+                "entrance type": 1
             },
             "Serpent Holes to Drowned Pass": {
-                "vanilla target": "Drowned Pass"
+                "vanilla target": "Drowned Pass",
+                "entrance type": 1
             },
             "Serpent Holes to Scalding Gallow": {
-                "vanilla target": "Scalding Gallow"
+                "vanilla target": "Scalding Gallow",
+                "entrance type": 1
             },
             "Serpent Holes to Serpent Holes to Anvil's Ford": {
-                "vanilla target": "Serpent Holes to Anvil's Ford"
+                "vanilla target": "Serpent Holes to Anvil's Ford",
+                "entrance type": 1
             },
             "Serpent Holes to Serpent Holes to Dry Road": {
-                "vanilla target": "Serpent Holes to Dry Road"
+                "vanilla target": "Serpent Holes to Dry Road",
+                "entrance type": 1
             },
             "Serpent Holes to Serpent Holes to Twilight Cathedral": {
-                "vanilla target": "Serpent Holes to Twilight Cathedral"
+                "vanilla target": "Serpent Holes to Twilight Cathedral",
+                "entrance type": 1
             }
         }
     },
@@ -441,7 +454,8 @@
         "name": "Serpent Holes to Anvil's Ford",
         "entrances": {
             "Serpent Holes to Anvil's Ford to Anvil's Ford Access Tunnel": {
-                "vanilla target": "Anvil's Ford Access Tunnel"
+                "vanilla target": "Anvil's Ford Access Tunnel",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -455,7 +469,8 @@
         "name": "Serpent Holes to Dry Road",
         "entrances": {
             "Serpent Holes to Dry Road to Dry Road": {
-                "vanilla target": "Dry Road"
+                "vanilla target": "Dry Road",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -469,7 +484,8 @@
         "name": "Serpent Holes to Twilight Cathedral",
         "entrances": {
             "Serpent Holes to Twilight Cathedral to Twilight Cathedral": {
-                "vanilla target": "Twilight Cathedral Exterior Main Area"
+                "vanilla target": "Twilight Cathedral Exterior Main Area",
+                "entrance type": 1
             }
         },
         "locations": {
