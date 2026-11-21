@@ -1,16 +1,78 @@
 [
     {
-        "name": "Choking Grounds Access Tunnel 1",
+        "name": "Choking Grounds Access Tunnel Lower Area",
         "entrances": {
-            "Choking Grounds Access Tunnel 1 to 2": {
-                "vanilla target": "Choking Grounds Access Tunnel 2"
+            "Choking Grounds Access Tunnel Lower Area to Lava River Bed": {
+                "vanilla target": "Choking Grounds Access Tunnel Lava River Bed",
+                "entrance type": 1
+            },
+            "Choking Grounds Access Tunnel Lower Area to Demonic Growth": {
+                "vanilla target": "Choking Grounds Access Tunnel Demonic Growth",
+                "entrance type": 1
+            },
+            "Choking Grounds Access Tunnel Lower Area Combat": {
+                "vanilla target": "Choking Grounds Access Tunnel Lower Area Combat",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Choking Grounds Portal Above Chest": {
+                "item": "Choking Grounds Portal Above Chest"
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Lava River Bed",
+        "entrances": {
+            "Choking Grounds Access Tunnel Lava River Bed to Lower Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Lower Area",
+                "entrance type": 1
             }
         },
         "locations": {
             "Choking Grounds Access Tunnel Lava River Chest": {
                 "ID": 500,
-                "vanilla item": "Currency"
+                "vanilla item": "Currency",
+                "RegionID": 11,
+                "layer": 2,
+                "ObjectID": 223
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Demonic Growth",
+        "entrances": {
+            "Choking Grounds Access Tunnel Demonic Growth to Lower Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Lower Area",
+                "entrance type": 1
             },
+            "Choking Grounds Access Tunnel Demonic Growth Combat": {
+                "vanilla target": "Choking Grounds Access Tunnel Demonic Growth Combat",
+                "entrance type": 2
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Middle Area",
+        "entrances": {
+            "Choking Grounds Access Tunnel Middle Area to Upper Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Upper Area",
+                "entrance type": 1
+            },
+            "Choking Grounds Access Tunnel Middle Area to Portal Chest Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Portal Chest Area",
+                "entrance type": 2
+            }
+        },
+        "events": {
+            "Choking Grounds Portal After Demonic Growth": {
+                "item": "Choking Grounds Portal After Demonic Growth"
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Portal Chest Area",
+        "locations": {
             "Choking Grounds Access Tunnel Chest behind Portals": {
                 "ID": 501,
                 "vanilla item": "Empty Vessel"
@@ -18,34 +80,62 @@
         }
     },
     {
-        "name": "Choking Grounds Access Tunnel 2",
+        "name": "Choking Grounds Access Tunnel Upper Area",
         "entrances": {
-            "Choking Grounds Access Tunnel 2 to Choking Grounds": {
-                "vanilla target": "Choking Grounds"
+            "Choking Grounds Access Tunnel Upper Area to Middle Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Middle Area",
+                "entrance type": 1
+            },
+            "Choking Grounds Access Tunnel Upper Area to Choking Grounds": {
+                "vanilla target": "Choking Grounds",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Combat",
+        "entrances": {
+            "Choking Grounds Access Tunnel Minion": {
+                "vanilla target": "Minion",
+                "entrance type": 1
             }
         }
     },
     {
         "name": "Choking Grounds",
         "entrances": {
+            "Choking Grounds to Under Sarcophagus": {
+                "vanilla target": "Choking Grounds Under Sarcophagus",
+                "entrance type": 1
+            },
+            "Choking Grounds to North Building": {
+                "vanilla target": "Choking Grounds North Building Bottom Floor",
+                "entrance type": 1
+            },
             "Choking Grounds to Broken Stair": {
-                "vanilla target": "Broken Stair Access Tunnel"
+                "vanilla target": "Broken Stair Access Tunnel",
+                "entrance type": 1
             },
             "Choking Grounds to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
+                "vanilla target": "Serpent Holes",
+                "entrance type": 1
             },
             "Choking Grounds to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+                "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
+            },
+            "Choking Grounds Combat": {
+                "vanilla target": "Choking Grounds Combat",
+                "entrance type": 1
             }
         },
         "locations": {
-            "Choking Grounds South in Sarcophagus Artifact": {
-                "ID": 502,
-                "vanilla item": "Soldier Artifact"
-            },
             "Choking Grounds South Down the Stairs Chest": {
                 "ID": 503,
-                "vanilla item": "Currency"
+                "vanilla item": "Currency",
+                "RegionID": 4,
+                "layer": 1,
+                "ObjectID": 788529422
             },
             "Choking Grounds North of Vulgrim Artifact": {
                 "ID": 504,
@@ -53,39 +143,24 @@
             },
             "Choking Grounds North of Cemetery Chest": {
                 "ID": 505,
-                "vanilla item": "Health"
+                "vanilla item": "Health",
+                "RegionID": 4,
+                "layer": 1,
+                "ObjectID": 788529451
             },
             "Choking Grounds NE South of the Ramp Chest": {
                 "ID": 506,
-                "vanilla item": "Currency"
-            },
-            "Choking Grounds Bottom Floor of North Building Chest": {
-                "ID": 507,
-                "vanilla item": "Currency"
-            },
-            "Choking Grounds 2nd Floor of North Building Chest": {
-                "ID": 508,
-                "vanilla item": "Wrath Shard"
-            },
-            "Choking Grounds Top Floor of North Building Chest Blocked by Ice": {
-                "ID": 509,
-                "vanilla item": "Lifestone Shard"
-            },
-            "Choking Grounds Top Floor of North Building Chest": {
-                "ID": 510,
-                "vanilla item": "Currency"
-            },
-            "Choking Grounds North Building Rare Chest": {
-                "ID": 511,
-                "vanilla item": "Empty Vessel"
-            },
-            "Choking Grounds North Building Armageddon Blade Shard": {
-                "ID": 512,
-                "vanilla item": "Armageddon Blade Shard"
+                "vanilla item": "Currency",
+                "RegionID": 4,
+                "layer": 1,
+                "ObjectID": 788529418
             },
             "Choking Grounds Destroy Gravestones with Crosses Secret Chest": {
                 "ID": 513,
-                "vanilla item": "Lifestone Shard"
+                "vanilla item": "Lifestone Shard",
+                "RegionID": 4,
+                "layer": 1,
+                "ObjectID": 788529472
             },
             "Choking Grounds Aerial Brawl Reward": {
                 "ID": 514
@@ -102,6 +177,250 @@
             "Choking Grounds Free the Tormented Warden": {
                 "ID": 518,
                 "vanilla item": "Ravager"
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Under Sarcophagus",
+        "entrances": {
+            "Choking Grounds Sarcophagus Combat": {
+                "vanilla target": "Choking Grounds Sarcophagus Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds South in Sarcophagus Artifact": {
+                "ID": 502,
+                "vanilla item": "Soldier Artifact"
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building Bottom Floor",
+        "entrances": {
+            "Choking Grounds North Building Bottom Floor to Main Area": {
+                "vanilla target": "Choking Grounds",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building Bottom Floor to 2nd Floor": {
+                "vanilla target": "Choking Grounds North Building 2nd Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building Bottom Floor Combat": {
+                "vanilla target": "Choking Grounds North Building Bottom Floor Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds Bottom Floor of North Building Chest": {
+                "ID": 507,
+                "vanilla item": "Currency",
+                "RegionID": 306,
+                "layer": 1,
+                "ObjectID": 37
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building 2nd Floor",
+        "entrances": {
+            "Choking Grounds North Building 2nd Floor to Bottom Floor": {
+                "vanilla target": "Choking Grounds North Building Bottom Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 2nd Floor to 3rd Floor": {
+                "vanilla target": "Choking Grounds North Building 3rd Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 2nd Floor Combat": {
+                "vanilla target": "Choking Grounds North Building 2nd Floor Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds 2nd Floor of North Building Chest": {
+                "ID": 508,
+                "vanilla item": "Wrath Shard",
+                "RegionID": 306,
+                "layer": 1,
+                "ObjectID": 36
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building 3rd Floor",
+        "entrances": {
+            "Choking Grounds North Building 3rd Floor to 2nd Floor": {
+                "vanilla target": "Choking Grounds North Building Bottom Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 3rd Floor to 4th Floor": {
+                "vanilla target": "Choking Grounds North Building 4th Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 3rd Floor Combat": {
+                "vanilla target": "Choking Grounds North Building 3rd Floor Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds Top Floor of North Building Chest": {
+                "ID": 510,
+                "vanilla item": "Currency",
+                "RegionID": 306,
+                "layer": 1,
+                "ObjectID": 16
+            },
+            "Choking Grounds Top Floor of North Building Chest Blocked by Ice": {
+                "ID": 509,
+                "vanilla item": "Lifestone Shard",
+                "RegionID": 306,
+                "layer": 1,
+                "ObjectID": 15
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building 4th Floor",
+        "entrances": {
+            "Choking Grounds North Building 4th Floor to 3rd Floor": {
+                "vanilla target": "Choking Grounds North Building 3rd Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 4th Floor to Top Floor": {
+                "vanilla target": "Choking Grounds North Building Top Floor",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds North Building Rare Chest": {
+                "ID": 511,
+                "vanilla item": "Empty Vessel",
+                "RegionID": 4,
+                "layer": 1,
+                "ObjectID": 788529407
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building Top Floor",
+        "entrances": {
+            "Choking Grounds North Building Top Floor to 4th Floor": {
+                "vanilla target": "Choking Grounds North Building 4th Floor",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building Top Floor to Main Area": {
+                "vanilla target": "Choking Grounds",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Choking Grounds North Building Armageddon Blade Shard": {
+                "ID": 512,
+                "vanilla item": "Armageddon Blade Shard"
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Lower Area Combat",
+        "entrances": {
+            "Choking Grounds Sarcophagus Minion": {
+                "vanilla target": "Minion",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Access Tunnel Demonic Growth Combat",
+        "entrances": {
+            "Choking Grounds Access Tunnel Demonic Growth Combat to Middle Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Middle Area",
+                "entrance type": 2
+            },
+            "Choking Grounds Access Tunnel Demonic Growth Serpent": {
+                "vanilla target": "Demonic Growth Serpent",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Combat",
+        "entrances": {
+            "Choking Grounds Crow": {
+                "vanilla target": "Crow",
+                "entrance type": 1
+            },
+            "Choking Grounds Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            },
+            "Choking Grounds Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Choking Grounds Fleshburster": {
+                "vanilla target": "Fleshburster",
+                "entrance type": 1
+            },
+            "Choking Grounds Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Sarcophagus Combat",
+        "entrances": {
+            "Choking Grounds Sarcophagus Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Choking Grounds Sarcophagus Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Choking Grounds Wicked K": {
+                "vanilla target": "Wicked K",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building Bottom Floor Combat",
+        "entrances": {
+            "Choking Grounds North Building Bottom Floor Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building Bottom Floor Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building 2nd Floor Combat",
+        "entrances": {
+            "Choking Grounds North Building 2nd Floor Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 2nd Floor Fleshburster": {
+                "vanilla target": "Fleshburster",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds North Building 3rd Floor Combat",
+        "entrances": {
+            "Choking Grounds North Building 3rd Floor Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Choking Grounds North Building 3rd Floor Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
             }
         }
     }

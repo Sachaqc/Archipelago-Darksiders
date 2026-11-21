@@ -47,7 +47,7 @@
                 "entrance type": 1
             },
             "Scalding Gallow Main Area Combat": {
-                "vanilla target": "Scalding Gallow Combat",
+                "vanilla target": "Scalding Gallow Main Area Combat",
                 "entrance type": 1
             }
         },
@@ -143,7 +143,7 @@
         "name": "Scalding Gallow East Platform",
         "entrances": {
             "Scalding East Platform to Choking Grounds": {
-                "vanilla target": "Choking Grounds Access Tunnel 1",
+                "vanilla target": "Choking Grounds Access Tunnel Lower Area",
                 "entrance type": 1
             },
             "Scalding East Platform Combat": {
@@ -177,10 +177,14 @@
         }
     },
     {
-        "name": "Scalding Gallow Combat",
+        "name": "Scalding Gallow Main Area Combat",
         "entrances": {
             "Scalding Gallow to Crow": {
                 "vanilla target": "Crow",
+                "entrance type": 1
+            },
+            "Scalding Gallow Main Area to Wicked": {
+                "vanilla target": "Wicked",
                 "entrance type": 1
             },
             "Scalding Gallow to Minion": {
@@ -196,7 +200,7 @@
     {
         "name": "Scalding Gallow East Platform Combat",
         "entrances": {
-            "Scalding Gallow to Wicked": {
+            "Scalding Gallow East Platform to Wicked": {
                 "vanilla target": "Wicked",
                 "entrance type": 1
             },

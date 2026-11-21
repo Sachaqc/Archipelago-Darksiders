@@ -415,5 +415,58 @@
                 "ID": 18073
             }
         }
+    },
+    {
+        "name": "Wicked K",
+        "entrances": {
+            "Anvil's Ford Wicked K": {
+                "vanilla target": "Anvil's Ford Wicked K",
+                "entrance type": 1
+            },
+            "Choking Grounds Wicked K": {
+                "vanilla target": "Choking Grounds Wicked K",
+                "entrance type": 1
+            },
+            "Drowned Pass Wicked K": {
+                "vanilla target": "Drowned Pass Wicked K",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Wicked K": {
+                "vanilla target": "Twilight Cathedral Wicked K",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Anvil's Ford Wicked K",
+        "locations": {
+            "Anvil's Ford Wicked K defeated": {
+                "ID": 18074
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Wicked K",
+        "locations": {
+            "Choking Grounds Wicked K defeated": {
+                "ID": 18075
+            }
+        }
+    },
+    {
+        "name": "Drowned Pass Wicked K",
+        "locations": {
+            "Drowned Pass Wicked K defeated": {
+                "ID": 18076
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Wicked K",
+        "locations": {
+            "Twilight Cathedral Wicked K defeated": {
+                "ID": 18077
+            }
+        }
     }
 ]
