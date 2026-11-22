@@ -1,19 +1,55 @@
 [
     {
-        "name": "Broken Stair Access Tunnel",
+        "name": "Broken Stair Access Tunnel 1",
         "entrances": {
-            "Broken Stair Access Tunnel to Broken Stair": {
-                "vanilla target": "Broken Stair 1"
+            "Broken Stair Access Tunnel 1 to Lower Level": {
+                "vanilla target": "Broken Stair Access Tunnel Lower Level",
+                "entrance type": 1
+            },
+            "Broken Stair Access Tunnel 1 to 2": {
+                "vanilla target": "Broken Stair Access Tunnel 2",
+                "entrance type": 1
+            },
+            "Broken Stair Access Tunnel 1 Combat": {
+                "vanilla target": "Broken Stair Access Tunnel 1 Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Broken Stair Access Tunnel Chest": {
+                "ID": 4000,
+                "vanilla item": "Currency",
+                "RegionID": 16,
+                "layer": 2,
+                "ObjectID": 204
+            }
+        }
+    },
+    {
+        "name": "Broken Stair Access Tunnel Lower Level",
+        "entrances": {
+            "Broken Stair Access Tunnel Lower Level to 1": {
+                "vanilla target": "Broken Stair Access Tunnel 1",
+                "entrance type": 1
+            },
+            "Broken Stair Access Tunnel Lower Level Combat": {
+                "vanilla target": "Broken Stair Access Tunnel Lower Level Combat",
+                "entrance type": 1
             }
         },
         "locations": {
             "Broken Stair Artifact Blocked by Ice": {
-                "ID": 400,
+                "ID": 4001,
                 "vanilla item": "Champion Artifact"
-            },
-            "Broken Stair Access Tunnel Chest": {
-                "ID": 401,
-                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Broken Stair Access Tunnel 2",
+        "entrances": {
+            "Broken Stair Access Tunnel 2 Combat": {
+                "vanilla target": "Broken Stair Access Tunnel 2 Combat",
+                "entrance type": 1
             }
         }
     },
@@ -21,30 +57,33 @@
         "name": "Broken Stair 1",
         "entrances": {
             "Broken Stair 1 to 2": {
-                "vanilla target": "Broken Stair 2"
+                "vanilla target": "Broken Stair 2",
+                "entrance type": 1
             },
             "Broken Stair to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
+                "vanilla target": "Serpent Holes",
+                "entrance type": 1
             },
             "Broken Stair to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+                "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
             }
         },
         "locations": {
             "Broken Stair Chest after Waterway": {
-                "ID": 402,
+                "ID": 4002,
                 "vanilla item": "Lifestone Shard"
             },
             "Broken Stair Chest near Vulgrim": {
-                "ID": 403,
+                "ID": 4003,
                 "vanilla item": "Currency"
             },
             "Broken Stair Chest inside Building": {
-                "ID": 404,
+                "ID": 4004,
                 "vanilla item": "Currency"
             },
             "Broken Stair Artifact": {
-                "ID": 405,
+                "ID": 4005,
                 "vanilla item": "Soldier Artifact"
             }
         }
@@ -53,29 +92,61 @@
         "name": "Broken Stair 2",
         "entrances": {
             "Broken Stair 2 to Twilight Cathedral": {
-                "vanilla target": "Twilight Cathedral Exterior Main Area"
+                "vanilla target": "Twilight Cathedral Exterior Main Area",
+                "entrance type": 1
             }
         },
         "locations": {
             "Broken Stair Chest at Highway's end": {
-                "ID": 406,
+                "ID": 4006,
                 "vanilla item": "Lifestone Shard"
             },
             "Broken Stair under Billboard Chest": {
-                "ID": 407,
+                "ID": 4007,
                 "vanilla item": "Currency"
             },
             "Broken Stair Bottom Floor of Last Building Chest": {
-                "ID": 408,
+                "ID": 4008,
                 "vanilla item": "Beholder Key"
             },
             "Broken Stair Middle Floor of Last Building Chest": {
-                "ID": 409,
+                "ID": 4009,
                 "vanilla item": "Currency"
             },
             "Broken Stair Armageddon Blade Shard": {
-                "ID": 410,
+                "ID": 4010,
                 "vanilla item": "Armageddon Blade Shard"
+            }
+        }
+    },
+    {
+        "name": "Broken Stair Access Tunnel 1 Combat",
+        "entrances": {
+            "Broken Stair Access Tunnel 1 Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stair Access Tunnel Lower Level Combat",
+        "entrances": {
+            "Broken Stair Access Tunnel Lower Level Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stair Access Tunnel 2 Combat",
+        "entrances": {
+            "Broken Stair Access Tunnel 2 Combat to Broken Stair": {
+                "vanilla target": "Broken Stair 1",
+                "entrance type": 2
+            },
+            "Broken Stair Access Tunnel 2 Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
             }
         }
     }
