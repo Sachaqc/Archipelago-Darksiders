@@ -40,6 +40,7 @@ create_location_table_from_json("Scalding Gallow.json")
 create_location_table_from_json("Serpent Holes.json")
 create_location_table_from_json("Twilight Cathedral.json")
 create_location_table_from_json("Ennemies.json")
+create_location_table_from_json("Bosses.json")
 
 ABYSSAL_ARMOR_PIECES_LOCATIONS = {}
 ARTIFACTS_LOCATIONS = {}
@@ -93,6 +94,7 @@ def create_regular_locations(world: DSWorld) -> None:
     create_locations_from_json(world, "Serpent Holes.json")
     create_locations_from_json(world, "Twilight Cathedral.json")
     #create_locations_from_json(world, "Ennemies.json")
+    #create_locations_from_json(world, "Bosses.json")
 
     if world.options.hearts == "remove" :
         world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade First Heart of the Chosen"))
