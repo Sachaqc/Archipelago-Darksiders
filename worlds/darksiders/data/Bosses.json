@@ -1,0 +1,168 @@
+[
+    {
+        "name": "Phantom General",
+        "locations": {
+            "Phantom General defeated": {
+                "ID": 19000
+            }
+        }
+    },
+    {
+        "name": "Jailer",
+        "locations": {
+            "Jailer defeated": {
+                "ID": 19001
+            }
+        }
+    },
+    {
+        "name": "Tiamat",
+        "locations": {
+            "Tiamat defeated": {
+                "ID": 19002,
+                "vanilla item": "Lifestone"
+            },
+            "Tiamat's Heart of the Chosen": {
+                "ID": 19003,
+                "vanilla item": "Heart of the Chosen"
+            }
+        }
+    },
+    {
+        "name": "Anvil's Ford Uriel",
+        "locations": {
+            "Anvil's Ford Uriel defeated": {
+                "ID": 19004
+            }
+        }
+    },
+    {
+        "name": "Dry Road Uriel",
+        "locations": {
+            "Dry Road Uriel defeated": {
+                "ID": 19005
+            }
+        }
+    },
+    {
+        "name": "Griever",
+        "locations": {
+            "Griever defeated": {
+                "ID": 19006,
+                "vanilla item": "Lifestone"
+            },
+            "Griever's Heart of the Chosen": {
+                "ID": 19007,
+                "vanilla item": "Heart of the Chosen"
+            }
+        }
+    },
+    {
+        "name": "Abyssal Gladiator",
+        "locations": {
+            "Abyssal Gladiator defeated": {
+                "ID": 19008
+            }
+        }
+    },
+    {
+        "name": "Stygian",
+        "locations": {
+            "Stygian defeated": {
+                "ID": 19009,
+                "vanilla item": "Lifestone"
+            },
+            "Stygian's Heart of the Chosen": {
+                "ID": 19010,
+                "vanilla item": "Heart of the Chosen"
+            }
+        }
+    },
+    {
+        "name": "Broodmother",
+        "locations": {
+            "Broodmother defeated": {
+                "ID": 19011
+            }
+        }
+    },
+    {
+        "name": "Silitha",
+        "locations": {
+            "Silitha defeated": {
+                "ID": 19012,
+                "vanilla item": "Lifestone"
+            },
+            "Silitha's Heart of the Chosen": {
+                "ID": 19013,
+                "vanilla item": "Heart of the Chosen"
+            }
+        }
+    },
+    {
+        "name": "Guardian",
+        "locations": {
+            "Guardian defeated": {
+                "ID": 19014
+            }
+        }
+    },
+    {
+        "name": "Straga",
+        "locations": {
+            "Straga defeated": {
+                "ID": 19015,
+                "vanilla item": "Lifestone"
+            }
+        }
+    },
+    {
+        "name": "Shadow War",
+        "locations": {
+            "Shadow War defeated": {
+                "ID": 19016
+            }
+        }
+    },
+    {
+        "name": "Abaddon The Destroyer",
+        "locations": {
+            "Abaddon The Destroyer defeated": {
+                "ID": 19017,
+                "vanilla item": "Victory"
+            }
+        }
+    },
+    {
+        "name": "Anvil's Ford Wicked K",
+        "locations": {
+            "Anvil's Ford Wicked K defeated": {
+                "ID": 19018
+            }
+        }
+    },
+    {
+        "name": "Choking Grounds Wicked K",
+        "locations": {
+            "Choking Grounds Wicked K defeated": {
+                "ID": 19019
+            }
+        }
+    },
+    {
+        "name": "Drowned Pass Wicked K",
+        "locations": {
+            "Drowned Pass Wicked K defeated": {
+                "ID": 19020
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Wicked K",
+        "locations": {
+            "Twilight Cathedral Wicked K defeated": {
+                "ID": 19021
+            }
+        }
+    }
+]
