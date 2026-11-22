@@ -46,8 +46,8 @@
                 "vanilla target": "Choking Grounds Access Tunnel Lower Area",
                 "entrance type": 1
             },
-            "Choking Grounds Access Tunnel Demonic Growth Combat": {
-                "vanilla target": "Choking Grounds Access Tunnel Demonic Growth Combat",
+            "Choking Grounds Access Tunnel Demonic Growth to Middle Area": {
+                "vanilla target": "Choking Grounds Access Tunnel Middle Area",
                 "entrance type": 2
             }
         }
@@ -93,7 +93,7 @@
         }
     },
     {
-        "name": "Choking Grounds Access Tunnel Combat",
+        "name": "Choking Grounds Access Tunnel Lower Area Combat",
         "entrances": {
             "Choking Grounds Access Tunnel Minion": {
                 "vanilla target": "Minion",
@@ -113,7 +113,7 @@
                 "entrance type": 1
             },
             "Choking Grounds to Broken Stair": {
-                "vanilla target": "Broken Stair Access Tunnel",
+                "vanilla target": "Broken Stair Access Tunnel 1",
                 "entrance type": 1
             },
             "Choking Grounds to Serpent Holes": {
@@ -163,7 +163,8 @@
                 "ObjectID": 788529472
             },
             "Choking Grounds Aerial Brawl Reward": {
-                "ID": 514
+                "ID": 514,
+                "vanilla item": "Block Counter"
             },
             "Choking Grounds Speed Brawl Reward": {
                 "ID": 515
@@ -322,28 +323,6 @@
         }
     },
     {
-        "name": "Choking Grounds Access Tunnel Lower Area Combat",
-        "entrances": {
-            "Choking Grounds Sarcophagus Minion": {
-                "vanilla target": "Minion",
-                "entrance type": 1
-            }
-        }
-    },
-    {
-        "name": "Choking Grounds Access Tunnel Demonic Growth Combat",
-        "entrances": {
-            "Choking Grounds Access Tunnel Demonic Growth Combat to Middle Area": {
-                "vanilla target": "Choking Grounds Access Tunnel Middle Area",
-                "entrance type": 2
-            },
-            "Choking Grounds Access Tunnel Demonic Growth Serpent": {
-                "vanilla target": "Demonic Growth Serpent",
-                "entrance type": 1
-            }
-        }
-    },
-    {
         "name": "Choking Grounds Combat",
         "entrances": {
             "Choking Grounds Crow": {
@@ -380,7 +359,7 @@
                 "entrance type": 1
             },
             "Choking Grounds Wicked K": {
-                "vanilla target": "Wicked K",
+                "vanilla target": "Choking Grounds Wicked K",
                 "entrance type": 1
             }
         }

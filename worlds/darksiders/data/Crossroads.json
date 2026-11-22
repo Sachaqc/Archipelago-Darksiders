@@ -128,19 +128,6 @@
             "Crossroads Demonic Growth to Subway Station's End": {
                 "vanilla target": "Crossroads Subway Station's End",
                 "entrance type": 1
-            },
-            "Crossroads Demonic Growth Combat": {
-                "vanilla target": "Crossroads Demonic Growth Combat",
-                "entrance type": 1
-            }
-        }
-    },
-    {
-        "name": "Crossroads Demonic Growth Combat",
-        "entrances": {
-            "Crossroads Demonic Growth Serpent": {
-                "vanilla target": "Demonic Growth Serpent",
-                "entrance type": 1
             }
         }
     },
