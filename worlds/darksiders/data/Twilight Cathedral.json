@@ -32,13 +32,14 @@
     },
     {
         "name": "Twilight Cathedral Exterior North Edge",
+        "entrances": {
+            "Twilight Cathedral Wicked K": {
+                "vanilla target": "Twilight Cathedral Wicked K"
+            }
+        },
         "locations": {
             "Twilight Cathedral Exterior North Edge Chest": {
                 "ID": 1703,
-                "vanilla item": "Currency"
-            },
-            "Twilight Cathedral Exterior Wicked K defeated": {
-                "ID": 1704,
                 "vanilla item": "Currency"
             }
         }
@@ -91,7 +92,7 @@
             },
             "Twilight Cathedral South Wing Beholder Key Chest": {
                 "ID": 1711,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Twilight Cathedral Beholder Key"
             }
         }
     },
@@ -236,7 +237,7 @@
         "locations": {
             "Twilight Cathedral Three Blades East Path East Chest": {
                 "ID": 1726,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Twilight Cathedral Beholder Key"
             },
             "Twilight Cathedral Three Blades East Path North Chest": {
                 "ID": 1727,
@@ -246,15 +247,17 @@
     },
     {
         "name": "Twilight Cathedral South Blade Path",
+        "entrances": {
+            "Twilight Cathedral Jailer": {
+                "vanilla target": "Jailer"
+            }
+        },
         "events": {
             "Twilight Cathedral South Crystal Blade": {
                 "item": "South Crystal Blade"
             }
         },
         "locations": {
-            "Twilight Cathedral The Jailer defeated": {
-                "ID": 1728
-            },
             "Twilight Cathedral Jailer Room Chest": {
                 "ID": 1729,
                 "vanilla item": "Health"
@@ -283,19 +286,10 @@
     },
     {
         "name": "Twilight Cathedral Boss Room",
-        "events": {
-            "Tiamat Guardian defeated": {
-                "item": "Guardian defeated"
-            }
-        },
-        "locations": {
-            "Tiamat defeated": {
-                "ID": 1735,
-                "vanilla item": "Heart of the Chosen"
-            },
-            "Tiamat Item Reward": {
-                "ID": 1736,
-                "vanilla item": "Lifestone"
+        "entrances": {
+            "Twilight Cathedral Tiamat": {
+                "vanilla target": "Tiamat",
+                "entrance type": 1
             }
         }
     }

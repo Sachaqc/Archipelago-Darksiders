@@ -120,6 +120,12 @@
     },
     {
         "name": "Black Throne East Guardian Fifth Floor",
+        "entrances": {
+            "Black Throne East Guardian": {
+                "vanilla target": "Black Throne Guardian",
+                "entrance type": 1
+            }
+        },
         "events": {
             "Black Throne East Beam": {
                 "item": "East Beam"
@@ -156,7 +162,7 @@
             },
             "Black Throne North Guardian Collapsible Pit Chest": {
                 "ID": 216,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Black Throne Beholder Key"
             },
             "Black Throne North Guardian Left of Beholder Chest": {
                 "ID": 217,
@@ -170,6 +176,12 @@
     },
     {
         "name": "Black Throne North Guardian",
+        "entrances": {
+            "Black Throne North Guardian": {
+                "vanilla target": "Black Throne Guardian",
+                "entrance type": 1
+            }
+        },
         "events": {
             "Black Throne North Beam": {
                 "item": "North Beam"
@@ -212,7 +224,7 @@
             },
             "Black Throne SW Loop High above Chest": {
                 "ID": 225,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Black Throne Beholder Key"
             },
             "Black Throne SW Loop West Alcove Chest": {
                 "ID": 226,
@@ -256,6 +268,12 @@
     },
     {
         "name": "Black Throne Last Guardian",
+        "entrances": {
+            "Black Throne Last Guardian": {
+                "vanilla target": "Black Throne Guardian",
+                "entrance type": 1
+            }
+        },
         "events": {
             "Black Throne Last Beam": {
                 "item": "Last Beam"
@@ -282,14 +300,25 @@
     },
     {
         "name": "Black Throne Boss Room",
+        "entrances": {
+            "Black Throne Straga": {
+                "vanilla target": "Straga",
+                "entrance type": 1
+            }
+        },
         "locations": {
             "Black Throne Below Central Hub Chest": {
                 "ID": 237,
                 "vanilla item": "Health"
-            },
-            "Straga defeated Item reward": {
-                "ID": 238,
-                "vanilla item": "Lifestone"
+            }
+        }
+    },
+    {
+        "name": "Black Throne Guardian",
+        "entrances": {
+            "Black Throne Guardian": {
+                "vanilla target": "Guardian",
+                "entrance type": 1
             }
         }
     }

@@ -32,6 +32,10 @@
         "entrances": {
             "Drowned Pass to Anvil's Ford Access Tunnel": {
                 "vanilla target": "Anvil's Ford Access Tunnel"
+            },
+            "Drowned Pass Wicked K": {
+                "vanilla target": "Drowned Pass Wicked K",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -90,10 +94,6 @@
             "Drowned Pass Free the Tormented Warden": {
                 "ID": 717,
                 "vanilla item": "Abyssal Armor Piece"
-            },
-            "Drowned Pass Wicked K defeated": {
-                "ID": 718,
-                "vanilla item": "Currency"
             }
         }
     }

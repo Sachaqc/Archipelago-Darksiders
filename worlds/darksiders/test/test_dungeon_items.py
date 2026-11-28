@@ -44,11 +44,11 @@ class TestDungeonItemsRegion(DSTestBase):
         HOLLOWS_LOCATIONS = get_location_list_from_json(self.world, "Hollows.json")
         IRON_CANOPY_LOCATIONS = get_location_list_from_json(self.world, "Iron Canopy.json")
         TWILIGHT_CATHEDRAL_LOCATIONS = get_location_list_from_json(self.world, "Twilight Cathedral.json")
-
-        regions = [BLACK_THRONE_LOCATIONS, HOLLOWS_LOCATIONS, IRON_CANOPY_LOCATIONS, TWILIGHT_CATHEDRAL_LOCATIONS]
-        counts = [1, 1, 1, 1]
         
-        self.shuffled_item_regions("Hoardseeker", regions, counts)
+        self.shuffled_item_regions("Hoardseeker", BLACK_THRONE_LOCATIONS, 1)
+        self.shuffled_item_regions("Hoardseeker", HOLLOWS_LOCATIONS, 1)
+        self.shuffled_item_regions("Hoardseeker", IRON_CANOPY_LOCATIONS, 1)
+        self.shuffled_item_regions("Hoardseeker", TWILIGHT_CATHEDRAL_LOCATIONS, 1)
 
     def test_map_region(self) -> None:
         BLACK_THRONE_LOCATIONS = get_location_list_from_json(self.world, "Black Throne.json")
@@ -56,10 +56,10 @@ class TestDungeonItemsRegion(DSTestBase):
         IRON_CANOPY_LOCATIONS = get_location_list_from_json(self.world, "Iron Canopy.json")
         TWILIGHT_CATHEDRAL_LOCATIONS = get_location_list_from_json(self.world, "Twilight Cathedral.json")
 
-        regions = [BLACK_THRONE_LOCATIONS, HOLLOWS_LOCATIONS, IRON_CANOPY_LOCATIONS, TWILIGHT_CATHEDRAL_LOCATIONS]
-        counts = [1, 1, 1, 1]
-        
-        self.shuffled_item_regions("Map", regions, counts)
+        self.shuffled_item_regions("Map", BLACK_THRONE_LOCATIONS, 1)
+        self.shuffled_item_regions("Map", HOLLOWS_LOCATIONS, 1)
+        self.shuffled_item_regions("Map", IRON_CANOPY_LOCATIONS, 1)
+        self.shuffled_item_regions("Map", TWILIGHT_CATHEDRAL_LOCATIONS, 1)
 
 class TestDungeonItemsSanity(DSTestBase):
     options = {

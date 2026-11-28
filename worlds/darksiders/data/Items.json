@@ -181,25 +181,49 @@
         }
     },
     "Keys": {
-        "Beholder Key": {
+        "Black Throne Beholder Key": {
             "ID": 60,
             "progressive": false,
-            "number": 10,
+            "number": 2,
+            "console": "/pickup_item items/item_dungeonkey"
+        },
+        "Broken Stairs Beholder Key": {
+            "ID": 61,
+            "progressive": false,
+            "number": 1,
+            "console": "/pickup_item items/item_dungeonkey"
+        },
+        "Hollows Beholder Key": {
+            "ID": 62,
+            "progressive": false,
+            "number": 3,
+            "console": "/pickup_item items/item_dungeonkey"
+        },
+        "Iron Canopy Beholder Key": {
+            "ID": 63,
+            "progressive": false,
+            "number": 2,
+            "console": "/pickup_item items/item_dungeonkey"
+        },
+        "Twilight Cathedral Beholder Key": {
+            "ID": 64,
+            "progressive": false,
+            "number": 2,
             "console": "/pickup_item items/item_dungeonkey"
         },
         "Heart of the Chosen": {
-            "ID": 61,
+            "ID": 65,
             "progressive": false,
             "number": 4,
             "console": "/pickup_item items/item_demonheart"
         },
         "Map": {
-            "ID": 62,
+            "ID": 66,
             "progressive": false,
             "number": 4
         },
         "Hoardseeker": {
-            "ID": 63,
+            "ID": 67,
             "progressive": false,
             "number": 4
         }

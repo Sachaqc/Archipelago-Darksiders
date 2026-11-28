@@ -147,6 +147,10 @@
         "entrances": {
             "Ashlands Northern Edge to Leviathan's Drift": {
                 "vanilla target": "Leviathan's Drift"
+            },
+            "Ashlands Abyssal Gadiator": {
+                "vanilla target": "Abyssal Gladiator",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -193,10 +197,6 @@
             "Ashlands Gladiator Arena West Chest": {
                 "ID": 122,
                 "vanilla item": "Health"
-            },
-            "Ashlands Gladiator Champion defeated": {
-                "ID": 123,
-                "vanilla item": "Ruin"
             },
             "Ashlands Gladiator Arena Exit Chest": {
                 "ID": 124,

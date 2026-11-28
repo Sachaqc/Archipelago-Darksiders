@@ -4,6 +4,10 @@
         "entrances": {
             "Eden to Tree of Knowledge": {
                 "vanilla target": "Tree of Knowledge"
+            },
+            "Eden Shadow War": {
+                "vanilla target": "Shadow War",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -17,10 +21,6 @@
             },
             "Eden before Shadow War Right Chest": {
                 "ID": 902,
-                "vanilla item": "Health"
-            },
-            "Eden Shadow War defeated": {
-                "ID": 903,
                 "vanilla item": "Health"
             }
         }

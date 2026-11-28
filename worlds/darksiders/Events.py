@@ -28,6 +28,7 @@ def create_all_events(world: DSWorld) -> None:
     create_events_from_json(world, "Scalding Gallow.json")
     create_events_from_json(world, "Serpent Holes.json")
     create_events_from_json(world, "Twilight Cathedral.json")
+    create_events_from_json(world, "Bosses.json")
 
 def create_events_from_json(world: DSWorld, filename) -> None:
 

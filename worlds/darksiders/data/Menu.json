@@ -4,6 +4,9 @@
         "entrances": {
             "Menu to Crossroads": {
                 "vanilla target": "Crossroads Main Area"
+            },
+            "Menu to Temp Region": {
+                "vanilla target": "Temp Region"
             }
         }
     }

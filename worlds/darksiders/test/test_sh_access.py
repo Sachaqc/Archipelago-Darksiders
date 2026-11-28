@@ -17,8 +17,8 @@ class TestSerpentHoles(DSTestBase):
             self.check_entrance_dependency(item_name = "Serpent Holes", entrance_name = "Ashlands Access Tunnel to Serpent Holes")
 
     def test_broken_stairs_sh(self) -> None:
-        with self.subTest("Test that Serpent Holes access in Broken Stair depend on the Serpent Holes item"):
-            self.check_entrance_dependency(item_name = "Serpent Holes", entrance_name = "Broken Stair to Serpent Holes")
+        with self.subTest("Test that Serpent Holes access in Broken Stairs depend on the Serpent Holes item"):
+            self.check_entrance_dependency(item_name = "Serpent Holes", entrance_name = "Broken Stairs to Serpent Holes")
 
     def test_choking_grounds_sh(self) -> None:
         with self.subTest("Test that Serpent Holes access in Choking Grounds depend on the Serpent Holes item"):

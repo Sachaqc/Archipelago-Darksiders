@@ -17,6 +17,11 @@
     },
     {
         "name": "Tiamat",
+        "events": {
+            "Tiamat Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Tiamat defeated": {
                 "ID": 19002,
@@ -45,14 +50,27 @@
         }
     },
     {
+        "name": "Ulthane",
+        "locations": {
+            "Ulthane defeated": {
+                "ID": 19006
+            }
+        }
+    },
+    {
         "name": "Griever",
+        "events": {
+            "Griever Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Griever defeated": {
-                "ID": 19006,
+                "ID": 19007,
                 "vanilla item": "Lifestone"
             },
             "Griever's Heart of the Chosen": {
-                "ID": 19007,
+                "ID": 19008,
                 "vanilla item": "Heart of the Chosen"
             }
         }
@@ -61,40 +79,56 @@
         "name": "Abyssal Gladiator",
         "locations": {
             "Abyssal Gladiator defeated": {
-                "ID": 19008
+                "ID": 19009,
+                "vanilla item": "Ruin"
             }
         }
     },
     {
         "name": "Stygian",
+        "events": {
+            "Stygian Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Stygian defeated": {
-                "ID": 19009,
+                "ID": 19010,
                 "vanilla item": "Lifestone"
             },
             "Stygian's Heart of the Chosen": {
-                "ID": 19010,
+                "ID": 19011,
                 "vanilla item": "Heart of the Chosen"
             }
         }
     },
     {
         "name": "Broodmother",
+        "events": {
+            "Iron Canopy Broodmother defeated": {
+                "item": "Spider defeated"
+            }
+        },
         "locations": {
             "Broodmother defeated": {
-                "ID": 19011
+                "ID": 19012
             }
         }
     },
     {
         "name": "Silitha",
+        "events": {
+            "Silitha Guardian defeated": {
+                "item": "Guardian defeated"
+            }
+        },
         "locations": {
             "Silitha defeated": {
-                "ID": 19012,
+                "ID": 19013,
                 "vanilla item": "Lifestone"
             },
             "Silitha's Heart of the Chosen": {
-                "ID": 19013,
+                "ID": 19014,
                 "vanilla item": "Heart of the Chosen"
             }
         }
@@ -103,7 +137,7 @@
         "name": "Guardian",
         "locations": {
             "Guardian defeated": {
-                "ID": 19014
+                "ID": 19015
             }
         }
     },
@@ -111,7 +145,7 @@
         "name": "Straga",
         "locations": {
             "Straga defeated": {
-                "ID": 19015,
+                "ID": 19016,
                 "vanilla item": "Lifestone"
             }
         }
@@ -120,16 +154,20 @@
         "name": "Shadow War",
         "locations": {
             "Shadow War defeated": {
-                "ID": 19016
+                "ID": 19017
             }
         }
     },
     {
         "name": "Abaddon The Destroyer",
+        "events": {
+            "Abaddon defeated": {
+                "item": "Victory"
+            }
+        },
         "locations": {
             "Abaddon The Destroyer defeated": {
-                "ID": 19017,
-                "vanilla item": "Victory"
+                "ID": 19018
             }
         }
     },
@@ -137,7 +175,7 @@
         "name": "Anvil's Ford Wicked K",
         "locations": {
             "Anvil's Ford Wicked K defeated": {
-                "ID": 19018
+                "ID": 19019
             }
         }
     },
@@ -145,7 +183,7 @@
         "name": "Choking Grounds Wicked K",
         "locations": {
             "Choking Grounds Wicked K defeated": {
-                "ID": 19019
+                "ID": 19020
             }
         }
     },
@@ -153,7 +191,7 @@
         "name": "Drowned Pass Wicked K",
         "locations": {
             "Drowned Pass Wicked K defeated": {
-                "ID": 19020
+                "ID": 19021
             }
         }
     },
@@ -161,7 +199,7 @@
         "name": "Twilight Cathedral Wicked K",
         "locations": {
             "Twilight Cathedral Wicked K defeated": {
-                "ID": 19021
+                "ID": 19022
             }
         }
     }

@@ -1,22 +1,31 @@
 [
     {
-        "name": "Broken Stair Access Tunnel 1",
+        "name": "Broken Stairs Access Tunnel 1",
         "entrances": {
-            "Broken Stair Access Tunnel 1 to Lower Level": {
-                "vanilla target": "Broken Stair Access Tunnel Lower Level",
+            "Broken Stairs Access Tunnel 1 to 2": {
+                "vanilla target": "Broken Stairs Access Tunnel 2",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Access Tunnel 2",
+        "entrances": {
+            "Broken Stairs Access Tunnel 2 to Lower Level": {
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level",
                 "entrance type": 1
             },
-            "Broken Stair Access Tunnel 1 to 2": {
-                "vanilla target": "Broken Stair Access Tunnel 2",
+            "Broken Stairs Access Tunnel 2 to 3": {
+                "vanilla target": "Broken Stairs Access Tunnel 3",
                 "entrance type": 1
             },
-            "Broken Stair Access Tunnel 1 Combat": {
-                "vanilla target": "Broken Stair Access Tunnel 1 Combat",
+            "Broken Stairs Access Tunnel 2 Combat": {
+                "vanilla target": "Broken Stairs Access Tunnel 2 Combat",
                 "entrance type": 1
             }
         },
         "locations": {
-            "Broken Stair Access Tunnel Chest": {
+            "Broken Stairs Access Tunnel Chest": {
                 "ID": 4000,
                 "vanilla item": "Currency",
                 "RegionID": 16,
@@ -26,126 +35,299 @@
         }
     },
     {
-        "name": "Broken Stair Access Tunnel Lower Level",
+        "name": "Broken Stairs Access Tunnel Lower Level",
         "entrances": {
-            "Broken Stair Access Tunnel Lower Level to 1": {
-                "vanilla target": "Broken Stair Access Tunnel 1",
+            "Broken Stairs Access Tunnel Lower Level to 2": {
+                "vanilla target": "Broken Stairs Access Tunnel 2",
                 "entrance type": 1
             },
-            "Broken Stair Access Tunnel Lower Level Combat": {
-                "vanilla target": "Broken Stair Access Tunnel Lower Level Combat",
+            "Broken Stairs Access Tunnel Lower Level Combat": {
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level Combat",
                 "entrance type": 1
             }
         },
         "locations": {
-            "Broken Stair Artifact Blocked by Ice": {
+            "Broken Stairs Artifact Blocked by Ice": {
                 "ID": 4001,
                 "vanilla item": "Champion Artifact"
             }
         }
     },
     {
-        "name": "Broken Stair Access Tunnel 2",
+        "name": "Broken Stairs Access Tunnel 3",
         "entrances": {
-            "Broken Stair Access Tunnel 2 Combat": {
-                "vanilla target": "Broken Stair Access Tunnel 2 Combat",
+            "Broken Stairs Access Tunnel 3 to Lower Level": {
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level",
+                "entrance type": 1
+            },
+            "Broken Stairs Access Tunnel 3 Combat": {
+                "vanilla target": "Broken Stairs Access Tunnel 3 Combat",
                 "entrance type": 1
             }
         }
     },
     {
-        "name": "Broken Stair 1",
+        "name": "Broken Stairs Main Area",
         "entrances": {
-            "Broken Stair 1 to 2": {
-                "vanilla target": "Broken Stair 2",
+            "Broken Stairs Main Area to Highway": {
+                "vanilla target": "Broken Stairs Y Shaped Highway",
                 "entrance type": 1
             },
-            "Broken Stair to Serpent Holes": {
+            "Broken Stairs Main Area to Subway Underwater Cave": {
+                "vanilla target": "Broken Stairs Subway Underwater Cave",
+                "entrance type": 2
+            },
+            "Broken Stairs to Serpent Holes": {
                 "vanilla target": "Serpent Holes",
                 "entrance type": 1
             },
-            "Broken Stair to Vulgrim's Shop": {
+            "Broken Stairs to Vulgrim's Shop": {
                 "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
+            },
+            "Broken Stairs Main Area Combat": {
+                "vanilla target": "Broken Stairs Main Area Combat",
                 "entrance type": 1
             }
         },
         "locations": {
-            "Broken Stair Chest after Waterway": {
-                "ID": 4002,
-                "vanilla item": "Lifestone Shard"
-            },
-            "Broken Stair Chest near Vulgrim": {
+            "Broken Stairs Chest near Vulgrim": {
                 "ID": 4003,
                 "vanilla item": "Currency"
             },
-            "Broken Stair Chest inside Building": {
+            "Broken Stairs Chest inside Building": {
                 "ID": 4004,
                 "vanilla item": "Currency"
             },
-            "Broken Stair Artifact": {
+            "Broken Stairs Artifact": {
                 "ID": 4005,
                 "vanilla item": "Soldier Artifact"
             }
         }
     },
     {
-        "name": "Broken Stair 2",
+        "name": "Broken Stairs Subway Underwater Cave",
+        "locations": {
+            "Broken Stairs Chest after Waterway": {
+                "ID": 4002,
+                "vanilla item": "Lifestone Shard"
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Y Shaped Highway",
         "entrances": {
-            "Broken Stair 2 to Twilight Cathedral": {
+            "Broken Stairs Highway to Main Area": {
+                "vanilla target": "Broken Stairs Main Area",
+                "entrance type": 1
+            },
+            "Broken Stairs Highway to Middle Highway Platforms": {
+                "vanilla target": "Broken Stairs Middle Highway Platforms",
+                "entrance type": 2
+            },
+            "Broken Stairs Y Shaped Highway Combat": {
+                "vanilla target": "Broken Stairs Y Shaped Highway Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Broken Stairs Chest at Highway's end": {
+                "ID": 4006,
+                "vanilla item": "Lifestone Shard"
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Middle Highway Platforms",
+        "entrances": {
+            "Broken Stairs Highway to Middle Highway Platforms Combat": {
+                "vanilla target": "Broken Stairs Middle Highway Platforms Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Rooftops",
+        "entrances": {
+            "Broken Stairs Rooftops to East Building": {
+                "vanilla target": "Broken Stairs East Building Top Floor",
+                "entrance type": 2
+            },
+            "Broken Stairs Rooftops to Middle Highway Platforms Combat": {
+                "vanilla target": "Broken Stairs Middle Highway Platforms Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Broken Stairs under Billboard Chest": {
+                "ID": 4007,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Top Floor",
+        "entrances": {
+            "Broken Stairs East Building Top Floor to Rooftop": {
+                "vanilla target": "Broken Stairs East Building Rooftop",
+                "entrance type": 1
+            },
+            "Broken Stairs East Building Top Floor to Middle Floor": {
+                "vanilla target": "Broken Stairs East Building Middle Floor",
+                "entrance type": 2
+            },
+            "Broken Stairs East Building Top Floor Combat": {
+                "vanilla target": "Broken Stairs East Building Top Floor Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Middle Floor",
+        "entrances": {
+            "Broken Stairs East Building Middle Floor to Bottom Floor": {
+                "vanilla target": "Broken Stairs East Building Bottom Floor",
+                "entrance type": 2
+            },
+            "Broken Stairs East Building Middle Floor Combat": {
+                "vanilla target": "Broken Stairs East Building Middle Floor Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Broken Stairs Middle Floor of Last Building Chest": {
+                "ID": 4009,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Bottom Floor",
+        "entrances": {
+            "Broken Stairs East Building Bottom Floor Combat": {
+                "vanilla target": "Broken Stairs East Building Bottom Floor Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Broken Stairs Bottom Floor of Last Building Chest": {
+                "ID": 4008,
+                "vanilla item": "Broken Stairs Beholder Key"
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Rooftop",
+        "entrances": {
+            "Broken Stairs to Twilight Cathedral": {
                 "vanilla target": "Twilight Cathedral Exterior Main Area",
                 "entrance type": 1
             }
         },
         "locations": {
-            "Broken Stair Chest at Highway's end": {
-                "ID": 4006,
-                "vanilla item": "Lifestone Shard"
-            },
-            "Broken Stair under Billboard Chest": {
-                "ID": 4007,
-                "vanilla item": "Currency"
-            },
-            "Broken Stair Bottom Floor of Last Building Chest": {
-                "ID": 4008,
-                "vanilla item": "Beholder Key"
-            },
-            "Broken Stair Middle Floor of Last Building Chest": {
-                "ID": 4009,
-                "vanilla item": "Currency"
-            },
-            "Broken Stair Armageddon Blade Shard": {
+            "Broken Stairs Armageddon Blade Shard": {
                 "ID": 4010,
                 "vanilla item": "Armageddon Blade Shard"
             }
         }
     },
     {
-        "name": "Broken Stair Access Tunnel 1 Combat",
+        "name": "Broken Stairs Access Tunnel 2 Combat",
         "entrances": {
-            "Broken Stair Access Tunnel 1 Hellfire Duskwing": {
-                "vanilla target": "Hellfire Duskwing",
+            "Broken Stairs Access Tunnel 2 Duskwing": {
+                "vanilla target": "Duskwing",
                 "entrance type": 1
             }
         }
     },
     {
-        "name": "Broken Stair Access Tunnel Lower Level Combat",
+        "name": "Broken Stairs Access Tunnel Lower Level Combat",
         "entrances": {
-            "Broken Stair Access Tunnel Lower Level Hellfire Duskwing": {
-                "vanilla target": "Hellfire Duskwing",
+            "Broken Stairs Access Tunnel Lower Level Duskwing": {
+                "vanilla target": "Duskwing",
                 "entrance type": 1
             }
         }
     },
     {
-        "name": "Broken Stair Access Tunnel 2 Combat",
+        "name": "Broken Stairs Access Tunnel 3 Combat",
         "entrances": {
-            "Broken Stair Access Tunnel 2 Combat to Broken Stair": {
-                "vanilla target": "Broken Stair 1",
+            "Broken Stairs Access Tunnel 3 Combat to Broken Stairs": {
+                "vanilla target": "Broken Stairs Main Area",
                 "entrance type": 2
             },
-            "Broken Stair Access Tunnel 2 Undead": {
-                "vanilla target": "Undead",
+            "Broken Stairs Access Tunnel 3 Undead": {
+                "vanilla target": "Phantom Guard",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Main Area Combat",
+        "entrances": {
+            "Broken Stairs Main Area Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Broken Stairs Main Area Duskwing": {
+                "vanilla target": "Duskwing",
+                "entrance type": 1
+            },
+            "Broken Stairs Main Area Phantom Guard": {
+                "vanilla target": "Phantom Guard",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Y Shaped Highway Combat",
+        "entrances": {
+            "Broken Stairs Y Shaped Highway Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            },
+            "Broken Stairs Y Shaped Highway Duskwing": {
+                "vanilla target": "Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs Middle Highway Platforms Combat",
+        "entrances": {
+            "Broken Stairs Middle Highway Platforms Trauma": {
+                "vanilla target": "Trauma",
+                "entrance type": 1
+            },
+            "Broken Stairs Middle Highway Platforms to Rooftops": {
+                "vanilla target": "Broken Stairs Rooftops",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Top Floor Combat",
+        "entrances": {
+            "Broken Stairs East Building Top Floor Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Middle Floor Combat",
+        "entrances": {
+            "Broken Stairs East Building Middle Floor Wicked": {
+                "vanilla target": "Wicked",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Broken Stairs East Building Bottom Floor Combat",
+        "entrances": {
+            "Broken Stairs East Building Bottom Floor Phantom Guard": {
+                "vanilla target": "Phantom Guard",
                 "entrance type": 1
             }
         }

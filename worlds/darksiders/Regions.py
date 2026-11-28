@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from BaseClasses import Entrance, Region
+from BaseClasses import Entrance, EntranceType, Region
 
 from .Utils import json_read
 
@@ -33,6 +33,8 @@ def create_all_regions(world: DSWorld) -> None:
     create_region_from_json(world, "Scalding Gallow.json")
     create_region_from_json(world, "Serpent Holes.json")
     create_region_from_json(world, "Twilight Cathedral.json")
+    create_region_from_json(world, "Ennemies.json")
+    create_region_from_json(world, "Bosses.json")
 
 def connect_regions(world: DSWorld) -> None:
 
@@ -53,6 +55,8 @@ def connect_regions(world: DSWorld) -> None:
     create_entrances_from_json(world, "Scalding Gallow.json")
     create_entrances_from_json(world, "Serpent Holes.json")
     create_entrances_from_json(world, "Twilight Cathedral.json")
+    create_entrances_from_json(world, "Ennemies.json")
+    create_entrances_from_json(world, "Bosses.json")
 
 def create_entrances_from_json(world: DSWorld, filename) -> None:
 
@@ -62,7 +66,7 @@ def create_entrances_from_json(world: DSWorld, filename) -> None:
         if 'entrances' in region :
             this_region = world.get_region(region.get("name"))
             for entrance_name, entrance_data in region.get("entrances").items() :
-                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region)
+                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region, randomization_type = EntranceType.ONE_WAY)
                 this_region.exits.append(new_entrance)
                 new_target = world.get_region(entrance_data.get("vanilla target"))
                 new_entrance.connect(new_target)

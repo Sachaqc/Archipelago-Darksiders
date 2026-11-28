@@ -24,12 +24,13 @@
         "entrances": {
             "Anvil's Ford to Anvil's Ford Challenge Area": {
                 "vanilla target": "Anvil's Ford Challenge Area"
+            },
+            "Anvil's Ford Ulthane": {
+                "vanilla target": "Ulthane",
+                "entrance type": 1
             }
         },
         "locations": {
-            "Anvil's Ford Ulthane defeated": {
-                "ID": 2
-            },
             "Anvil's Ford Reforge the Blade": {
                 "ID": 3,
                 "vanilla item": "Armageddon Blade"
@@ -41,6 +42,12 @@
         "entrances": {
             "Anvil's Ford Challenge Area to Hollows Access Tunnel": {
                 "vanilla target": "Hollows Access Tunnel"
+            },
+            "Anvil's Ford Uriel": {
+                "vanilla target": "Anvil's Ford Uriel"
+            },
+            "Anvil's Ford Wicked K": {
+                "vanilla target": "Anvil's Ford Wicked K"
             }
         },
         "locations": {
@@ -80,16 +87,9 @@
                 "ID": 12,
                 "vanilla item": "Combat Lore"
             },
-            "Anvil's Ford Challenge Area Uriel defeated": {
-                "ID": 13
-            },
             "Anvil's Ford Challenge Area Uriel Arena Fountain Chest": {
                 "ID": 14,
                 "vanilla item": "Health"
-            },
-            "Anvil's Ford Challenge Area Wicked K defeated": {
-                "ID": 15,
-                "vanilla item": "Currency"
             }
         }
     }

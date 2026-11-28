@@ -112,8 +112,8 @@
                 "vanilla target": "Choking Grounds North Building Bottom Floor",
                 "entrance type": 1
             },
-            "Choking Grounds to Broken Stair": {
-                "vanilla target": "Broken Stair Access Tunnel 1",
+            "Choking Grounds to Broken Stairs": {
+                "vanilla target": "Broken Stairs Access Tunnel 1",
                 "entrance type": 1
             },
             "Choking Grounds to Serpent Holes": {
@@ -329,8 +329,8 @@
                 "vanilla target": "Crow",
                 "entrance type": 1
             },
-            "Choking Grounds Hellfire Duskwing": {
-                "vanilla target": "Hellfire Duskwing",
+            "Choking Grounds Duskwing": {
+                "vanilla target": "Duskwing",
                 "entrance type": 1
             },
             "Choking Grounds Undead": {

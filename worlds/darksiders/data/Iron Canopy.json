@@ -63,7 +63,7 @@
             },
             "Iron Canopy Infested Building Top Floor Chest": {
                 "ID": 1107,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Iron Canopy Beholder Key"
             },
             "Iron Canopy Infested Building Middle Floor Chest": {
                 "ID": 1108,
@@ -198,7 +198,7 @@
             },
             "Iron Canopy above Chained Cube Area First Chest beyond Goremaws": {
                 "ID": 1123,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Iron Canopy Beholder Key"
             },
             "Iron Canopy above Chained Cube Area Second Chest beyond Goremaws": {
                 "ID": 1124,
@@ -211,11 +211,9 @@
         "entrances": {
             "Iron Canopy Broodmother Area to above Chained Cube Area": {
                 "vanilla target": "Iron Canopy above Chained Cube Area"
-            }
-        },
-        "events": {
-            "Iron Canopy Broodmother defeated": {
-                "item": "Spider defeated"
+            },
+            "Iron Canopy Broodmother": {
+                "vanilla target": "Broodmother"
             }
         },
         "locations": {
@@ -235,23 +233,15 @@
     },
     {
         "name": "Iron Canopy Silitha's Loom",
-        "events": {
-            "Silitha Guardian defeated": {
-                "item": "Guardian defeated"
+        "entrances": {
+            "Iron Canopy Silitha": {
+                "vanilla target": "Silitha"
             }
         },
         "locations": {
             "Iron Canopy Silitha's Loom Chest before Boss Fight": {
                 "ID": 1128,
                 "vanilla item": "Health"
-            },
-            "Silitha defeated": {
-                "ID": 1129,
-                "vanilla item": "Heart of the Chosen"
-            },
-            "Silitha Item Reward": {
-                "ID": 1130,
-                "vanilla item": "Lifestone"
             },
             "Silitha Loom Artifact": {
                 "ID": 1131,

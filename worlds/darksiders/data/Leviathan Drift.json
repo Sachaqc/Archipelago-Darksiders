@@ -10,11 +10,9 @@
             },
             "Leviathan's Drift to Vulgrim's Shop": {
                 "vanilla target": "Vulgrim's Shop"
-            }
-        },
-        "events": {
-            "Stygian Guardian defeated": {
-                "item": "Guardian defeated"
+            },
+            "Leviathan's Drift Stygian": {
+                "vanilla target": "Stygian"
             }
         },
         "locations": {
@@ -25,14 +23,6 @@
             "Leviathan's Drift Behind Stygian Pillar Chest": {
                 "ID": 1201,
                 "vanilla item": "Currency"
-            },
-            "Stygian defeated": {
-                "ID": 1202,
-                "vanilla item": "Heart of the Chosen"
-            },
-            "Stygian Item Reward": {
-                "ID": 1203,
-                "vanilla item": "Lifestone"
             }
         }
     },
@@ -41,11 +31,9 @@
         "entrances": {
             "Leviathan's Drift to Eden": {
                 "vanilla target": "Eden"
-            }
-        },
-        "events": {
-            "Abaddon the Destroyer defeated": {
-                "item": "Victory"
+            },
+            "Leviathan's Drift Abaddon The Destroyer": {
+                "vanilla target": "Abaddon The Destroyer"
             }
         },
         "locations": {

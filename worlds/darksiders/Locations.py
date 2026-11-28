@@ -57,7 +57,14 @@ ABYSSAL_ARMOR_PIECES_LOCATIONS = {location: item for location, item in LOCATION_
 ARTIFACTS_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in item_json.get("Artifacts")}
 DUNGEON_ITEMS_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in {"Map", "Hoardseeker"}}
 HEARTS_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item == "Heart of the Chosen"}
-KEYS_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item == "Beholder Key"}
+BEHOLDER_KEYS = {
+    "Black Throne Beholder Key",
+    "Broken Stairs Beholder Key",
+    "Hollows Beholder Key",
+    "Iron Canopy Beholder Key",
+    "Twilight Cathedral Beholder Key"
+}
+KEYS_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in BEHOLDER_KEYS}
 ARMAGEDDON_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in {"Armageddon Blade", "Armageddon Blade Shard"}}
 SCYTHE_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in {"Hellraiser", "Harvester"}}
 MOVES_LOCATIONS = {location: item for location, item in LOCATION_NAME_TO_ITEM.items() if item in item_json.get("Gauntlet Combos") or item in item_json.get("Scythe Combos") or item in item_json.get("Sword Combos")}
@@ -93,8 +100,8 @@ def create_regular_locations(world: DSWorld) -> None:
     create_locations_from_json(world, "Scalding Gallow.json")
     create_locations_from_json(world, "Serpent Holes.json")
     create_locations_from_json(world, "Twilight Cathedral.json")
-    #create_locations_from_json(world, "Ennemies.json")
-    #create_locations_from_json(world, "Bosses.json")
+    create_locations_from_json(world, "Ennemies.json")
+    create_locations_from_json(world, "Bosses.json")
 
     if world.options.hearts == "remove" :
         world.get_region("Scalding Gallow Samael's Prison").locations.remove(world.get_location("Scalding Gallow Trade First Heart of the Chosen"))

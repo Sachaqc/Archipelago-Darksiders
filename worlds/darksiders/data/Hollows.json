@@ -99,7 +99,7 @@
             },
             "Hollows Beholder over Current Chest": {
                 "ID": 1014,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Hollows Beholder Key"
             }
         }
     },
@@ -121,7 +121,7 @@
             },
             "Hollows East of Chained Cube Chest": {
                 "ID": 1017,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Hollows Beholder Key"
             }
         }
     },
@@ -199,7 +199,7 @@
         "locations": {
             "Hollows Flooded Room Chest": {
                 "ID": 1025,
-                "vanilla item": "Beholder Key"
+                "vanilla item": "Hollows Beholder Key"
             }
         }
     },
@@ -263,19 +263,9 @@
     },
     {
         "name": "Hollows Boss Room",
-        "events": {
-            "Griever Guardian defeated": {
-                "item": "Guardian defeated"
-            }
-        },
-        "locations": {
-            "Griever defeated": {
-                "ID": 1033,
-                "vanilla item": "Heart of the Chosen"
-            },
-            "Griever Item Reward": {
-                "ID": 1034,
-                "vanilla item": "Lifestone"
+        "entrances": {
+            "Hollows Griever": {
+                "vanilla target": "Griever"
             }
         }
     }

@@ -38,7 +38,7 @@ def create_item_with_correct_classification(world: DSWorld, name: str) -> DSItem
             classification = ItemClassification.progression_skip_balancing
         case name if name in item_name_groups["Enhancements"] :
             classification = ItemClassification.useful
-        case name if name in ["Beholder Key", "Heart of the Chosen"] :
+        case name if name in ["Black Throne Beholder Key", "Broken Stairs Beholder Key", "Hollows Beholder Key", "Iron Canopy Beholder Key", "Twilight Cathedral Beholder Key", "Heart of the Chosen"] :
             classification = ItemClassification.progression
         case name if name in item_name_groups["Keys"] :
             classification = ItemClassification.useful
@@ -97,8 +97,16 @@ def create_all_items(world: DSWorld) -> None:
 
     match world.options.keys :
         case "keysanity" :
-            for _ in range(item_json.get("Keys").get("Beholder Key").get("number")) :
-                shuffle_itempool.append(world.create_item("Beholder Key"))
+            for _ in range(item_json.get("Keys").get("Black Throne Beholder Key").get("number")) :
+                shuffle_itempool.append(world.create_item("Black Throne Beholder Key"))
+            for _ in range(item_json.get("Keys").get("Broken Stairs Beholder Key").get("number")) :
+                shuffle_itempool.append(world.create_item("Broken Stairs Beholder Key"))
+            for _ in range(item_json.get("Keys").get("Hollows Beholder Key").get("number")) :
+                shuffle_itempool.append(world.create_item("Hollows Beholder Key"))
+            for _ in range(item_json.get("Keys").get("Iron Canopy Beholder Key").get("number")) :
+                shuffle_itempool.append(world.create_item("Iron Canopy Beholder Key"))
+            for _ in range(item_json.get("Keys").get("Twilight Cathedral Beholder Key").get("number")) :
+                shuffle_itempool.append(world.create_item("Twilight Cathedral Beholder Key"))
         case _ :
             pass
 
@@ -275,10 +283,18 @@ def prefill_dungeon(world: DSWorld, filename) -> None:
                 if location in (region_location.name for region_location in list(world.get_region(region.get("name")).get_locations())) :
                     if world.get_location(location).item is None :
                         available_locations.append(world.get_location(location))
-                if world.options.keys == 2:
-                    if location_data.get("vanilla item") == "Beholder Key":
-                        items_to_place.append(world.create_item("Beholder Key"))
-                if world.options.dungeon_items == 3:
+                if world.options.keys == "region" :
+                    if location_data.get("vanilla item") == "Black Throne Beholder Key":
+                        items_to_place.append(world.create_item("Black Throne Beholder Key"))
+                    if location_data.get("vanilla item") == "Broken Stairs Beholder Key":
+                        items_to_place.append(world.create_item("Broken Stairs Beholder Key"))
+                    if location_data.get("vanilla item") == "Hollows Beholder Key":
+                        items_to_place.append(world.create_item("Hollows Beholder Key"))
+                    if location_data.get("vanilla item") == "Iron Canopy Beholder Key":
+                        items_to_place.append(world.create_item("Iron Canopy Beholder Key"))
+                    if location_data.get("vanilla item") == "Twilight Cathedral Beholder Key":
+                        items_to_place.append(world.create_item("Twilight Cathedral Beholder Key"))
+                if world.options.dungeon_items == "region" :
                     if location_data.get("vanilla item") == "Map":
                         items_to_place.append(world.create_item("Map"))
                     if location_data.get("vanilla item") == "Hoardseeker":

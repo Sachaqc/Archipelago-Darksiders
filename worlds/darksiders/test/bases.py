@@ -76,13 +76,11 @@ class DSTestBase(WorldTestBase):
         self._item_placed_nowhere(item_name)
         self._local_item(item_name)
 
-    def shuffled_item_regions(self, item_name: str, regions: list[list[Location]], counts: list[int]) -> None:
+    def shuffled_item_regions(self, item_name: str, location_list: list[Location], count: int) -> None:
         item_list = self.get_items_by_name(item_name)
 
         self._item_not_in_pool(item_list, item_name)
-        for region, count in zip(regions, counts):
-            self._item_in_region(item_name, region, count)
-        self._item_placed_count(item_name, sum(counts))
+        self._item_in_region(item_name, location_list, count)
 
     def start_with_item(self, item_name: str, start_count: int = 1, total_count: int = 1) -> None:
         item_list = self.get_items_by_name(item_name)

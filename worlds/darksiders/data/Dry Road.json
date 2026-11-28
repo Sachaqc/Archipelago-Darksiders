@@ -50,6 +50,10 @@
             },
             "Dry Road to Vulgrim's Shop": {
                 "vanilla target": "Vulgrim's Shop"
+            },
+            "Dry Road Uriel": {
+                "vanilla target": "Dry Road Uriel",
+                "entrance type": 1
             }
         },
         "locations": {
@@ -64,9 +68,6 @@
             "Dry Road Artifact": {
                 "ID": 807,
                 "vanilla item": "Soldier Artifact"
-            },
-            "Dry Road Uriel defeated": {
-                "ID": 808
             },
             "Dry Road Armageddon Blade Shard": {
                 "ID": 809,
