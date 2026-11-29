@@ -14,7 +14,7 @@ def create_location_table_from_json(filename: str) -> None:
     region_json = json_read(filename)
 
     for region in region_json :
-        if 'locations' in region :
+        if "locations" in region :
             for location, location_data in region.get("locations").items() :
                 LOCATION_NAME_TO_ID[location] = location_data.get("ID")
                 LOCATION_NAME_TO_ITEM[location] = location_data.get("vanilla item")
@@ -136,7 +136,7 @@ def create_locations_from_json(world: DSWorld, filename) -> None:
     region_json = json_read(filename)
 
     for region in region_json :
-        if 'locations' in region :
+        if "locations" in region :
             this_region = world.get_region(region_name = region.get("name"))
             filtered_locations = [location for location, _ in region.get("locations").items() if location not in vanilla_locations]
             if filtered_locations :

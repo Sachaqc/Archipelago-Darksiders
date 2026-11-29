@@ -141,83 +141,83 @@ def create_all_items(world: DSWorld) -> None:
         starting_health = 1
         for _ in range(10 - starting_health - world.options.lifestones) :
             for _ in range(world.options.lifestones_shards*2) :
-                shuffle_itempool.append(world.create_item('Lifestone Shard'))
+                shuffle_itempool.append(world.create_item("Lifestone Shard"))
 
     match world.options.weapons, world.options.sword :
         case "start_with_sword", "remove" :
-            world.multiworld.push_precollected(world.create_item('Armageddon Blade'))
+            world.multiworld.push_precollected(world.create_item("Armageddon Blade"))
         case _, "remove" :
-            shuffle_itempool.append(world.create_item('Armageddon Blade'))
+            shuffle_itempool.append(world.create_item("Armageddon Blade"))
         case "start_with_sword", "vanilla" :
-            world.multiworld.push_precollected(world.create_item('Chaoseater'))
+            world.multiworld.push_precollected(world.create_item("Chaoseater"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")):
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
         case _, "vanilla" :
-            shuffle_itempool.append(world.create_item('Chaoseater'))
+            shuffle_itempool.append(world.create_item("Chaoseater"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
         case "start_with_sword", "shards" :
             world.get_location("Anvil's Ford Reforge the Blade").place_locked_item(world.create_item("Armageddon Blade"))
             for _ in range(world.options.armageddon) :
-                shuffle_itempool.append(world.create_item('Armageddon Blade Shard'))
-            world.multiworld.push_precollected(world.create_item('Chaoseater'))
+                shuffle_itempool.append(world.create_item("Armageddon Blade Shard"))
+            world.multiworld.push_precollected(world.create_item("Chaoseater"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
         case _, "shards" :
             world.get_location("Anvil's Ford Reforge the Blade").place_locked_item(world.create_item("Armageddon Blade"))
             for _ in range(world.options.armageddon) :
-                shuffle_itempool.append(world.create_item('Armageddon Blade Shard'))
-            shuffle_itempool.append(world.create_item('Chaoseater'))
+                shuffle_itempool.append(world.create_item("Armageddon Blade Shard"))
+            shuffle_itempool.append(world.create_item("Chaoseater"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
         case "start_with_sword", "progressive" :
-            world.multiworld.push_precollected(world.create_item('Progressive Sword'))
-            shuffle_itempool.append(world.create_item('Progressive Sword'))
+            world.multiworld.push_precollected(world.create_item("Progressive Sword"))
+            shuffle_itempool.append(world.create_item("Progressive Sword"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
         case _, "progressive" :
-            shuffle_itempool.append(world.create_item('Progressive Sword'))
-            shuffle_itempool.append(world.create_item('Progressive Sword'))
+            shuffle_itempool.append(world.create_item("Progressive Sword"))
+            shuffle_itempool.append(world.create_item("Progressive Sword"))
             for _ in range(item_json.get("Primary Weapons").get("Chaoseater Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Chaoseater Level Up"))
 
     match world.options.weapons, world.options.scythe :
         case "start_with_scythe", "remove" :
-            world.multiworld.push_precollected(world.create_item('Hellraiser'))
+            world.multiworld.push_precollected(world.create_item("Hellraiser"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case _, "vanilla" :
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case "start_with_scythe", "hellraiser" :
-            world.multiworld.push_precollected(world.create_item('Hellraiser'))
+            world.multiworld.push_precollected(world.create_item("Hellraiser"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case _, "hellraiser" :
-            shuffle_itempool.append(world.create_item('Hellraiser'))
+            shuffle_itempool.append(world.create_item("Hellraiser"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case "start_with_scythe", "harvester" :
-            world.multiworld.push_precollected(world.create_item('Harvester'))
+            world.multiworld.push_precollected(world.create_item("Harvester"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case _, "harvester" :
-            shuffle_itempool.append(world.create_item('Harvester'))
+            shuffle_itempool.append(world.create_item("Harvester"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case "start_with_scythe", "progressive" :
-            shuffle_itempool.append(world.create_item('Progressive Scythe'))
-            world.multiworld.push_precollected(world.create_item('Progressive Scythe'))
+            shuffle_itempool.append(world.create_item("Progressive Scythe"))
+            world.multiworld.push_precollected(world.create_item("Progressive Scythe"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
         case _, "progressive" :
-            shuffle_itempool.append(world.create_item('Progressive Scythe'))
-            shuffle_itempool.append(world.create_item('Progressive Scythe'))
+            shuffle_itempool.append(world.create_item("Progressive Scythe"))
+            shuffle_itempool.append(world.create_item("Progressive Scythe"))
             for _ in range(item_json.get("Secondary Weapons").get("Scythe Level Up").get("number")) :
                 shuffle_itempool.append(world.create_item("Scythe Level Up"))
 
     if world.options.weapons == "start_with_gauntlet" :
-        world.multiworld.push_precollected(world.create_item('Tremor Gauntlet'))
+        world.multiworld.push_precollected(world.create_item("Tremor Gauntlet"))
     else:
         shuffle_itempool.append(world.create_item("Tremor Gauntlet"))
 
@@ -243,15 +243,15 @@ def create_all_items(world: DSWorld) -> None:
             shuffle_itempool.append(world.create_item(item))
 
     for _ in range(world.options.wrath_cores) :
-        shuffle_itempool.append(world.create_item('Wrath Core'))
+        shuffle_itempool.append(world.create_item("Wrath Core"))
 
     if world.options.wrath_cores > 0 :
         starting_wrath = 2
         for _ in range(10 - starting_wrath - world.options.wrath_cores) :
             for _ in range(world.options.wrath_cores*2) :
-                shuffle_itempool.append(world.create_item('Wrath Shard'))
+                shuffle_itempool.append(world.create_item("Wrath Shard"))
 
-    world.multiworld.push_precollected(world.create_item('Blade Geyser'))
+    world.multiworld.push_precollected(world.create_item("Blade Geyser"))
     for item, item_data in item_json.get("Wrath Abilities").items() :
         for _ in range(item_data.get("number")) :
             shuffle_itempool.append(world.create_item(item))
