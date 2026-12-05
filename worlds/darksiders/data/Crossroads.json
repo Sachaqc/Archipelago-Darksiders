@@ -99,9 +99,9 @@
             "Crossroads South Crater Chest": {
                 "ID": 6007,
                 "vanilla item": "Currency",
-                "region": 0,
-                "layer": 7,
-                "object": 226
+                "RegionID": 0,
+                "LayerID": 7,
+                "ObjectID": 226
             }
         }
     },

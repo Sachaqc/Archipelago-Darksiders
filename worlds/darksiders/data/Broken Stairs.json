@@ -92,15 +92,15 @@
         },
         "locations": {
             "Broken Stairs Chest near Vulgrim": {
-                "ID": 4003,
+                "ID": 4002,
                 "vanilla item": "Currency"
             },
             "Broken Stairs Chest inside Building": {
-                "ID": 4004,
+                "ID": 4003,
                 "vanilla item": "Currency"
             },
             "Broken Stairs Artifact": {
-                "ID": 4005,
+                "ID": 4004,
                 "vanilla item": "Soldier Artifact"
             }
         }
@@ -109,7 +109,7 @@
         "name": "Broken Stairs Subway Underwater Cave",
         "locations": {
             "Broken Stairs Chest after Waterway": {
-                "ID": 4002,
+                "ID": 4005,
                 "vanilla item": "Lifestone Shard"
             }
         }
@@ -196,7 +196,7 @@
         },
         "locations": {
             "Broken Stairs Middle Floor of Last Building Chest": {
-                "ID": 4009,
+                "ID": 4008,
                 "vanilla item": "Currency"
             }
         }
@@ -211,7 +211,7 @@
         },
         "locations": {
             "Broken Stairs Bottom Floor of Last Building Chest": {
-                "ID": 4008,
+                "ID": 4009,
                 "vanilla item": "Broken Stairs Beholder Key"
             }
         }
