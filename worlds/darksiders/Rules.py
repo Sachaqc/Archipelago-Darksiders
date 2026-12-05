@@ -122,6 +122,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     black_throne_central_to_last = world.get_entrance("Black Throne SW Loop to Last Path")
     world.set_rule(black_throne_central_to_last, Has("Black Throne Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Black Throne Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True) & HasAll("East Beam", "North Beam") & HAS_ABYSSAL_CHAIN & HAS_CROSSBLADE & CAN_GLIDE & HAS_VOIDWALKER)
 
+    """Broken Stairs Entrances"""
+
     set_entrance_rule(world, "Broken Stairs Access Tunnel 1 to 2", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Broken Stairs Access Tunnel 2 to 3", CAN_GLIDE)
     set_entrance_rule(world, "Broken Stairs Access Tunnel 3 Combat to Broken Stairs", CAN_FIGHT)
@@ -133,6 +135,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Broken Stairs Rooftops to Middle Highway Platforms Combat", CAN_GLIDE)
     set_entrance_key_rule(world, "Broken Stairs East Building Top Floor to Rooftop", "Broken Stairs Beholder Key", 1)
     set_entrance_rule(world, "Broken Stairs to Serpent Holes", HAS_SERPENT_HOLES)
+
+    """Choking Grounds Entrances"""
 
     set_entrance_rule(world, "Choking Grounds to Broken Stairs", CAN_LEDGE_GRAB & HAS_EARTHCALLER)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Lava River Bed to Lower Area", CAN_DOUBLE_JUMP)
@@ -148,6 +152,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Choking Grounds North Building 3rd Floor to 4th Floor", HAS_ABYSSAL_CHAIN)
     set_entrance_rule(world, "Choking Grounds North Building 4th Floor to Top Floor", CAN_GLIDE & HAS_MASK)
     set_entrance_rule(world, "Choking Grounds to Serpent Holes", HAS_SERPENT_HOLES)
+
+    """Crossroads Entrances"""
 
     set_entrance_rule(world, "Crossroads to Library", HAS_EARTHCALLER)
     set_entrance_rule(world, "Crossroads South Crater to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
@@ -230,6 +236,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     #leviathan_drift_to_eden = world.get_entrance("Leviathan's Drift to Eden")
     #world.set_rule(leviathan_drift_to_eden, HAS_RUIN & HAS_MASK & CAN_GLIDE)
 
+    """Library Entrances"""
+
     set_entrance_rule(world, "Library South of Collapsed Floor to Entrance", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Library South of Collapsed Floor to East Elevated Walkway", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Library Collapsed Floor to South of Collapsed Floor", CAN_LEDGE_GRAB)
@@ -238,6 +246,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Library Submarine Cave to Collapsed Floor", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Library East Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & CAN_GLIDE)
     set_entrance_rule(world, "Library East Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
+
+    """Scalding Gallow Entrances"""
 
     set_entrance_rule(world, "Scalding Gallow Main Area to 2nd Floor Near Library", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Scalding Gallow Main Area to Up the Bombable Pillar", CAN_DETONATE_BOMBS)
@@ -255,6 +265,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(serpent_hole_to_ashlands, CAN_GLIDE)
     serpent_hole_to_dry_road_to_dry_road = world.get_entrance("Serpent Holes to Dry Road to Dry Road")
     world.set_rule(serpent_hole_to_dry_road_to_dry_road, CAN_GLIDE)
+
+    """Twilight Cathedral Entrances"""
 
     set_entrance_rule(world, "Twilight Cathedral Exterior South Edge to Main Area", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral Exterior Main Area to North Edge", HAS_ABYSSAL_CHAIN)
@@ -312,6 +324,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Twilight Cathedral South Wing 2B East Room to East Corridor", Has("Twilight Cathedral South Wing 2B East Room Gauntlet"))
     set_entrance_rule(world, "Twilight Cathedral North Wing to Boss Room", HasAll("Twilight Cathedral West Crystal Blade", "Twilight Cathedral North Crystal Blade", "Twilight Cathedral South Crystal Blade"))
     set_entrance_rule(world, "Twilight Cathedral to Serpent Holes", HAS_SERPENT_HOLES)
+
+    """Bosses Entrances"""
 
     set_entrance_rule(world, "Anvil's Ford Ulthane", HAS_CHAOS_FORM)
     set_entrance_rule(world, "Anvil's Ford Uriel", CAN_FIGHT)
@@ -512,6 +526,8 @@ def set_all_location_rules(world: DSWorld) -> None:
         leviathan_drift_blade_shard = world.get_location("Leviathan's Drift Armageddon Blade Shard")
         world.set_rule(leviathan_drift_blade_shard, HAS_MASK)
 
+    """Scalding Gallow Locations"""
+
     if world.options.hearts != "remove":
         set_location_rule(world, "Scalding Gallow Trade First Heart of the Chosen", Has("Guardian defeated", count = 1))
         set_location_rule(world, "Scalding Gallow Trade Second Heart of the Chosen", Has("Guardian defeated", count = 2))
@@ -522,6 +538,8 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(serpent_hole_to_anvil_ford_chest, HAS_ABYSSAL_CHAIN)
     serpent_hole_to_twilight_cathedral_chest = world.get_location("Serpent Hole to Twilight Cathedral Chest")
     world.set_rule(serpent_hole_to_twilight_cathedral_chest, CAN_GLIDE & HAS_MASK)
+
+    """Twilight Cathedral Locations"""
 
     set_location_rule(world, "Twilight Cathedral Exterior Chest Blocked by Ice", HAS_GAUNTLET)
     set_location_rule(world, "Twilight Cathedral Main Hub Drop Statue", CAN_HURT_GOREMAW | (Has("Twilight Cathedral Main Hub North Balcony Bomb") & CAN_THROW))
@@ -569,6 +587,8 @@ def set_all_location_rules(world: DSWorld) -> None:
         world.set_rule(vulgrim_shop_champion_artifact, Has("Champion Artifact", count = world.options.champion_artifacts.value))
         vulgrim_shop_overlord_artifact = world.get_location("Trade Overlord Artifact")
         world.set_rule(vulgrim_shop_overlord_artifact, Has("Overlord Artifact"))
+
+    """Ennemies Locations"""
 
     set_location_rule(world, "Light Angel defeated", CAN_FIGHT)
     set_location_rule(world, "Light Angel executed", CAN_FIGHT)
