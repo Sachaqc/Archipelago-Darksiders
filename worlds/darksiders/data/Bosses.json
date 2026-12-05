@@ -1,22 +1,19 @@
-[
-    {
-        "name": "Phantom General",
+{
+    "Phantom General": {
         "locations": {
             "Phantom General defeated": {
                 "ID": 19000
             }
         }
     },
-    {
-        "name": "Jailer",
+    "Jailer": {
         "locations": {
             "Jailer defeated": {
                 "ID": 19001
             }
         }
     },
-    {
-        "name": "Tiamat",
+    "Tiamat": {
         "events": {
             "Tiamat Guardian defeated": {
                 "item": "Guardian defeated"
@@ -33,32 +30,28 @@
             }
         }
     },
-    {
-        "name": "Anvil's Ford Uriel",
-        "locations": {
-            "Anvil's Ford Uriel defeated": {
-                "ID": 19004
-            }
-        }
-    },
-    {
-        "name": "Dry Road Uriel",
-        "locations": {
-            "Dry Road Uriel defeated": {
-                "ID": 19005
-            }
-        }
-    },
-    {
-        "name": "Ulthane",
+    "Ulthane": {
         "locations": {
             "Ulthane defeated": {
                 "ID": 19006
             }
         }
     },
-    {
-        "name": "Griever",
+    "Anvil's Ford Uriel": {
+        "locations": {
+            "Anvil's Ford Uriel defeated": {
+                "ID": 19004
+            }
+        }
+    },
+    "Dry Road Uriel": {
+        "locations": {
+            "Dry Road Uriel defeated": {
+                "ID": 19005
+            }
+        }
+    },
+    "Griever": {
         "events": {
             "Griever Guardian defeated": {
                 "item": "Guardian defeated"
@@ -75,8 +68,7 @@
             }
         }
     },
-    {
-        "name": "Abyssal Gladiator",
+    "Abyssal Gladiator": {
         "locations": {
             "Abyssal Gladiator defeated": {
                 "ID": 19009,
@@ -84,8 +76,7 @@
             }
         }
     },
-    {
-        "name": "Stygian",
+    "Stygian": {
         "events": {
             "Stygian Guardian defeated": {
                 "item": "Guardian defeated"
@@ -102,8 +93,7 @@
             }
         }
     },
-    {
-        "name": "Broodmother",
+    "Broodmother": {
         "events": {
             "Iron Canopy Broodmother defeated": {
                 "item": "Spider defeated"
@@ -115,8 +105,7 @@
             }
         }
     },
-    {
-        "name": "Silitha",
+    "Silitha": {
         "events": {
             "Silitha Guardian defeated": {
                 "item": "Guardian defeated"
@@ -133,16 +122,14 @@
             }
         }
     },
-    {
-        "name": "Guardian",
+    "Guardian": {
         "locations": {
             "Guardian defeated": {
                 "ID": 19015
             }
         }
     },
-    {
-        "name": "Straga",
+    "Straga": {
         "locations": {
             "Straga defeated": {
                 "ID": 19016,
@@ -150,16 +137,14 @@
             }
         }
     },
-    {
-        "name": "Shadow War",
+    "Shadow War": {
         "locations": {
             "Shadow War defeated": {
                 "ID": 19017
             }
         }
     },
-    {
-        "name": "Abaddon The Destroyer",
+    "Abaddon The Destroyer": {
         "events": {
             "Abaddon defeated": {
                 "item": "Victory"
@@ -171,31 +156,28 @@
             }
         }
     },
-    {
-        "name": "Anvil's Ford Wicked K",
+    "Anvil's Ford Wicked K": {
         "locations": {
             "Anvil's Ford Wicked K defeated": {
                 "ID": 19019
             }
         }
     },
-    {
-        "name": "Choking Grounds Wicked K",
+    "Choking Grounds Wicked K": {
         "locations": {
             "Choking Grounds Wicked K defeated": {
                 "ID": 19020
             }
         }
     },
-    {
-        "name": "Drowned Pass Wicked K",
+    "Drowned Pass Wicked K": {
         "locations": {
             "Drowned Pass Wicked K defeated": {
                 "ID": 19021
             }
         }
     },
-    {
+    "Twilight Cathedral Wicked K": {
         "name": "Twilight Cathedral Wicked K",
         "locations": {
             "Twilight Cathedral Wicked K defeated": {
@@ -203,4 +185,4 @@
             }
         }
     }
-]
+}

@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Eden",
+{
+    "Eden": {
         "entrances": {
             "Eden to Tree of Knowledge": {
                 "vanilla target": "Tree of Knowledge"
@@ -25,8 +24,7 @@
             }
         }
     },
-    {
-        "name": "Tree of Knowledge",
+    "Tree of Knowledge": {
         "locations": {
             "Tree of Knowledge behind Head Statue Chest": {
                 "ID": 904,
@@ -46,4 +44,4 @@
             }
         }
     }
-]
+}

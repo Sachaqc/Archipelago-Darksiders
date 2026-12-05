@@ -277,10 +277,10 @@ def prefill_dungeon(world: DSWorld, filename) -> None:
     available_locations: list[Location] = []
     items_to_place: list[Item] = []
 
-    for region in region_json :
-        if "locations" in region :
-            for location, location_data in region.get("locations").items() :
-                if location in (region_location.name for region_location in list(world.get_region(region.get("name")).get_locations())) :
+    for region, region_data in region_json.items() :
+        if "locations" in region_data :
+            for location, location_data in region_data.get("locations").items() :
+                if location in (region_location.name for region_location in list(world.get_region(region).get_locations())) :
                     if world.get_location(location).item is None :
                         available_locations.append(world.get_location(location))
                 if world.options.keys == "region" :

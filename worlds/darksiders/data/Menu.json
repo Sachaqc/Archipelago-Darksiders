@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Menu",
+{
+    "Menu": {
         "entrances": {
             "Menu to Crossroads": {
                 "vanilla target": "Crossroads Main Area"
@@ -10,4 +9,4 @@
             }
         }
     }
-]
+}

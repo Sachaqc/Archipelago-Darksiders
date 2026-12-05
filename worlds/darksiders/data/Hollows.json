@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Hollows Access Tunnel",
+{
+    "Hollows Access Tunnel": {
         "entrances": {
             "Hollows Access Tunnel to Hollows": {
                 "vanilla target": "Hollows Clock Room"
@@ -17,8 +16,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Clock Room",
+    "Hollows Clock Room": {
         "entrances": {
             "Hollows Clock Room to Water Room": {
                 "vanilla target": "Hollows Water Room"
@@ -46,8 +44,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Water Room",
+    "Hollows Water Room": {
         "entrances": {
             "Hollows Water Room to Maintenance Area": {
                 "vanilla target": "Hollows Maintenance Area"
@@ -57,8 +54,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Maintenance Area",
+    "Hollows Maintenance Area": {
         "entrances": {
             "Hollows Maintenance Area to Chained Cube Area": {
                 "vanilla target": "Hollows Chained Cube Area"
@@ -103,8 +99,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Chained Cube Area",
+    "Hollows Chained Cube Area": {
         "entrances": {
             "Hollows Chained Cube Area to Hollows Machinery Room": {
                 "vanilla target": "Hollows Machinery Room"
@@ -125,8 +120,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Machinery Room",
+    "Hollows Machinery Room": {
         "entrances": {
             "Hollows Machinery Room to Water Room": {
                 "vanilla target": "Hollows Water Room"
@@ -150,8 +144,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Train Wreck Area",
+    "Hollows Train Wreck Area": {
         "entrances": {
             "Hollows Train Wreck Area to Locust Room": {
                 "vanilla target": "Hollows Locust Room"
@@ -167,8 +160,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Locust Room",
+    "Hollows Locust Room": {
         "entrances": {
             "Hollows Hollows Locust Room to Flooded Room": {
                 "vanilla target": "Hollows Flooded Room"
@@ -189,8 +181,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Flooded Room",
+    "Hollows Flooded Room": {
         "entrances": {
             "Hollows Flooded Room to above Flooded Room": {
                 "vanilla target": "Hollows above Flooded Room"
@@ -203,8 +194,7 @@
             }
         }
     },
-    {
-        "name": "Hollows above Flooded Room",
+    "Hollows above Flooded Room": {
         "events": {
             "Hollows Stalactite Fell": {
                 "item": "Stalactite Fell"
@@ -217,8 +207,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Griever Tunnel",
+    "Hollows Griever Tunnel": {
         "entrances": {
             "Hollows Griever Tunnel to Flooded Canyon": {
                 "vanilla target": "Hollows Flooded Canyon"
@@ -243,8 +232,7 @@
             }
         }
     },
-    {
-        "name": "Hollows Flooded Canyon",
+    "Hollows Flooded Canyon": {
         "entrances": {
             "Hollows Flooded Canyon to Boss Room": {
                 "vanilla target": "Hollows Boss Room"
@@ -261,12 +249,11 @@
             }
         }
     },
-    {
-        "name": "Hollows Boss Room",
+    "Hollows Boss Room": {
         "entrances": {
             "Hollows Griever": {
                 "vanilla target": "Griever"
             }
         }
     }
-]
+}

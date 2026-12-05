@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Black Throne Central Hub",
+{
+    "Black Throne Central Hub": {
         "entrances": {
             "Black Throne Central Hub to East Path": {
                 "vanilla target": "Black Throne East Path"
@@ -16,8 +15,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Path",
+    "Black Throne East Path": {
         "entrances": {
             "Black Throne East Path to End of First Room": {
                 "vanilla target": "Black Throne End of First Room"
@@ -30,8 +28,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne End of First Room",
+    "Black Throne End of First Room": {
         "entrances": {
             "Black Throne First Room across the Bridge": {
                 "vanilla target": "Black Throne East Guardian First Floor"
@@ -44,8 +41,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Guardian First Floor",
+    "Black Throne East Guardian First Floor": {
         "entrances": {
             "Black Throne East Guardian First Floor to Second": {
                 "vanilla target": "Black Throne East Guardian Second Floor"
@@ -74,8 +70,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Guardian Second Floor",
+    "Black Throne East Guardian Second Floor": {
         "entrances": {
             "Black Throne East Guardian Second Floor to Third": {
                 "vanilla target": "Black Throne East Guardian Third Floor"
@@ -91,8 +86,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Guardian Third Floor",
+    "Black Throne East Guardian Third Floor": {
         "locations": {
             "Black Throne Third Floor Chest": {
                 "ID": 208,
@@ -100,8 +94,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Guardian Fourth Floor",
+    "Black Throne East Guardian Fourth Floor": {
         "entrances": {
             "Black Throne East Guardian Fourth Floor to Fifth": {
                 "vanilla target": "Black Throne East Guardian Fifth Floor"
@@ -118,8 +111,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne East Guardian Fifth Floor",
+    "Black Throne East Guardian Fifth Floor": {
         "entrances": {
             "Black Throne East Guardian": {
                 "vanilla target": "Black Throne Guardian",
@@ -132,8 +124,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne North Path",
+    "Black Throne North Path": {
         "entrances": {
             "Black Throne North Path to Guardian": {
                 "vanilla target": "Black Throne North Guardian"
@@ -174,8 +165,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne North Guardian",
+    "Black Throne North Guardian": {
         "entrances": {
             "Black Throne North Guardian": {
                 "vanilla target": "Black Throne Guardian",
@@ -206,8 +196,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne SW Loop",
+    "Black Throne SW Loop": {
         "entrances": {
             "Black Throne SW Loop to Last Path": {
                 "vanilla target": "Black Throne Last Path"
@@ -236,8 +225,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne Last Path",
+    "Black Throne Last Path": {
         "entrances": {
             "Black Throne Last Path across the Bridge": {
                 "vanilla target": "Black Throne Last Guardian"
@@ -266,8 +254,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne Last Guardian",
+    "Black Throne Last Guardian": {
         "entrances": {
             "Black Throne Last Guardian": {
                 "vanilla target": "Black Throne Guardian",
@@ -298,8 +285,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne Boss Room",
+    "Black Throne Boss Room": {
         "entrances": {
             "Black Throne Straga": {
                 "vanilla target": "Straga",
@@ -313,8 +299,7 @@
             }
         }
     },
-    {
-        "name": "Black Throne Guardian",
+    "Black Throne Guardian": {
         "entrances": {
             "Black Throne Guardian": {
                 "vanilla target": "Guardian",
@@ -322,4 +307,4 @@
             }
         }
     }
-]
+}

@@ -9,6 +9,16 @@ from .Utils import json_read
 if TYPE_CHECKING:
     from .World import DSWorld
 
+def create_events_from_json(world: DSWorld, filename) -> None:
+
+    region_json = json_read(filename)
+
+    for region, region_data in region_json.items() :
+        if "events" in region_data :
+            for event, event_data in region_data.get("events").items() :
+                this_region = world.get_region(region)
+                this_region.add_event(location_name = event, item_name = event_data.get("item"), location_type = DSLocation, item_type = DSItem)
+
 def create_all_events(world: DSWorld) -> None:
 
     create_events_from_json(world, "Anvil Ford.json")
@@ -29,13 +39,3 @@ def create_all_events(world: DSWorld) -> None:
     create_events_from_json(world, "Serpent Holes.json")
     create_events_from_json(world, "Twilight Cathedral.json")
     create_events_from_json(world, "Bosses.json")
-
-def create_events_from_json(world: DSWorld, filename) -> None:
-
-    region_json = json_read(filename)
-
-    for region in region_json :
-        if "events" in region :
-            for event, event_data in region.get("events").items() :
-                this_region = world.get_region(region_name = region.get("name"))
-                this_region.add_event(location_name = event, item_name = event_data.get("item"), location_type = DSLocation, item_type = DSItem)

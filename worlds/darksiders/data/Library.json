@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Library Entrance",
+{
+    "Library Entrance": {
         "entrances": {
             "Library Entrance to South of Collapsed Floor": {
                 "vanilla target": "Library South of Collapsed Floor",
@@ -14,8 +13,7 @@
             }
         }
     },
-    {
-        "name": "Library South of Collapsed Floor",
+    "Library South of Collapsed Floor": {
         "entrances": {
             "Library South of Collapsed Floor to Entrance": {
                 "vanilla target": "Library Entrance",
@@ -41,8 +39,7 @@
             }
         }
     },
-    {
-        "name": "Library Collapsed Floor",
+    "Library Collapsed Floor": {
         "entrances": {
             "Library Collapsed Floor to South of Collapsed Floor": {
                 "vanilla target": "Library Entrance",
@@ -62,8 +59,7 @@
             }
         }
     },
-    {
-        "name": "Library North of Collapsed Floor",
+    "Library North of Collapsed Floor": {
         "entrances": {
             "Library North of Collapsed Floor to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
@@ -85,8 +81,7 @@
             }
         }
     },
-    {
-        "name": "Library Submarine Cave",
+    "Library Submarine Cave": {
         "entrances": {
             "Library Submarine Cave to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
@@ -100,8 +95,7 @@
             }
         }
     },
-    {
-        "name": "Library East Elevated Walkway",
+    "Library East Elevated Walkway": {
         "entrances": {
             "Library East Elevated Walkway to South of Collapsed Floor": {
                 "vanilla target": "Library South of Collapsed Floor",
@@ -121,8 +115,7 @@
             }
         }
     },
-    {
-        "name": "Library West Elevated Walkway",
+    "Library West Elevated Walkway": {
         "entrances": {
             "Library West Elevated Walkway to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
@@ -136,8 +129,7 @@
             }
         }
     },
-    {
-        "name": "Library North Elevated Walkway",
+    "Library North Elevated Walkway": {
         "entrances": {
             "Library North Elevated Walkway to Collapsed Floor": {
                 "vanilla target": "Library Collapsed Floor",
@@ -155,8 +147,7 @@
             }
         }
     },
-    {
-        "name": "Library Combat",
+    "Library Combat": {
         "entrances": {
             "Library to Wicked": {
                 "vanilla target": "Wicked",
@@ -168,4 +159,4 @@
             }
         }
     }
-]
+}

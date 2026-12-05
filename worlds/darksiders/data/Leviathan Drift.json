@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Leviathan's Drift",
+{
+    "Leviathan's Drift": {
         "entrances": {
             "Leviathan's Drift to Upper Area": {
                 "vanilla target": "Leviathan's Drift Upper Area"
@@ -26,8 +25,7 @@
             }
         }
     },
-    {
-        "name": "Leviathan's Drift Upper Area",
+    "Leviathan's Drift Upper Area": {
         "entrances": {
             "Leviathan's Drift to Eden": {
                 "vanilla target": "Eden"
@@ -43,4 +41,4 @@
             }
         }
     }
-]
+}

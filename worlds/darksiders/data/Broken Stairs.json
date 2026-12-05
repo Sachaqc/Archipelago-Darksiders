@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Broken Stairs Access Tunnel 1",
+{
+    "Broken Stairs Access Tunnel 1": {
         "entrances": {
             "Broken Stairs Access Tunnel 1 to 2": {
                 "vanilla target": "Broken Stairs Access Tunnel 2",
@@ -8,8 +7,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel 2",
+    "Broken Stairs Access Tunnel 2": {
         "entrances": {
             "Broken Stairs Access Tunnel 2 to Lower Level": {
                 "vanilla target": "Broken Stairs Access Tunnel Lower Level",
@@ -34,8 +32,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel Lower Level",
+    "Broken Stairs Access Tunnel Lower Level": {
         "entrances": {
             "Broken Stairs Access Tunnel Lower Level to 2": {
                 "vanilla target": "Broken Stairs Access Tunnel 2",
@@ -53,8 +50,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel 3",
+    "Broken Stairs Access Tunnel 3": {
         "entrances": {
             "Broken Stairs Access Tunnel 3 to Lower Level": {
                 "vanilla target": "Broken Stairs Access Tunnel Lower Level",
@@ -66,8 +62,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Main Area",
+    "Broken Stairs Main Area": {
         "entrances": {
             "Broken Stairs Main Area to Highway": {
                 "vanilla target": "Broken Stairs Y Shaped Highway",
@@ -105,8 +100,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Subway Underwater Cave",
+    "Broken Stairs Subway Underwater Cave": {
         "locations": {
             "Broken Stairs Chest after Waterway": {
                 "ID": 4005,
@@ -114,8 +108,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Y Shaped Highway",
+    "Broken Stairs Y Shaped Highway": {
         "entrances": {
             "Broken Stairs Highway to Main Area": {
                 "vanilla target": "Broken Stairs Main Area",
@@ -137,8 +130,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Middle Highway Platforms",
+    "Broken Stairs Middle Highway Platforms": {
         "entrances": {
             "Broken Stairs Highway to Middle Highway Platforms Combat": {
                 "vanilla target": "Broken Stairs Middle Highway Platforms Combat",
@@ -146,8 +138,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Rooftops",
+    "Broken Stairs Rooftops": {
         "entrances": {
             "Broken Stairs Rooftops to East Building": {
                 "vanilla target": "Broken Stairs East Building Top Floor",
@@ -165,8 +156,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Top Floor",
+    "Broken Stairs East Building Top Floor": {
         "entrances": {
             "Broken Stairs East Building Top Floor to Rooftop": {
                 "vanilla target": "Broken Stairs East Building Rooftop",
@@ -182,8 +172,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Middle Floor",
+    "Broken Stairs East Building Middle Floor": {
         "entrances": {
             "Broken Stairs East Building Middle Floor to Bottom Floor": {
                 "vanilla target": "Broken Stairs East Building Bottom Floor",
@@ -201,8 +190,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Bottom Floor",
+    "Broken Stairs East Building Bottom Floor": {
         "entrances": {
             "Broken Stairs East Building Bottom Floor Combat": {
                 "vanilla target": "Broken Stairs East Building Bottom Floor Combat",
@@ -216,8 +204,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Rooftop",
+    "Broken Stairs East Building Rooftop": {
         "entrances": {
             "Broken Stairs to Twilight Cathedral": {
                 "vanilla target": "Twilight Cathedral Exterior Main Area",
@@ -231,8 +218,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel 2 Combat",
+    "Broken Stairs Access Tunnel 2 Combat": {
         "entrances": {
             "Broken Stairs Access Tunnel 2 Duskwing": {
                 "vanilla target": "Duskwing",
@@ -240,8 +226,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel Lower Level Combat",
+    "Broken Stairs Access Tunnel Lower Level Combat": {
         "entrances": {
             "Broken Stairs Access Tunnel Lower Level Duskwing": {
                 "vanilla target": "Duskwing",
@@ -249,8 +234,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Access Tunnel 3 Combat",
+    "Broken Stairs Access Tunnel 3 Combat": {
         "entrances": {
             "Broken Stairs Access Tunnel 3 Combat to Broken Stairs": {
                 "vanilla target": "Broken Stairs Main Area",
@@ -262,8 +246,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Main Area Combat",
+    "Broken Stairs Main Area Combat": {
         "entrances": {
             "Broken Stairs Main Area Wicked": {
                 "vanilla target": "Wicked",
@@ -279,8 +262,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Y Shaped Highway Combat",
+    "Broken Stairs Y Shaped Highway Combat": {
         "entrances": {
             "Broken Stairs Y Shaped Highway Wicked": {
                 "vanilla target": "Wicked",
@@ -292,8 +274,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs Middle Highway Platforms Combat",
+    "Broken Stairs Middle Highway Platforms Combat": {
         "entrances": {
             "Broken Stairs Middle Highway Platforms Trauma": {
                 "vanilla target": "Trauma",
@@ -305,8 +286,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Top Floor Combat",
+    "Broken Stairs East Building Top Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Top Floor Wicked": {
                 "vanilla target": "Wicked",
@@ -314,8 +294,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Middle Floor Combat",
+    "Broken Stairs East Building Middle Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Middle Floor Wicked": {
                 "vanilla target": "Wicked",
@@ -323,8 +302,7 @@
             }
         }
     },
-    {
-        "name": "Broken Stairs East Building Bottom Floor Combat",
+    "Broken Stairs East Building Bottom Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Bottom Floor Phantom Guard": {
                 "vanilla target": "Phantom Guard",
@@ -332,4 +310,4 @@
             }
         }
     }
-]
+}

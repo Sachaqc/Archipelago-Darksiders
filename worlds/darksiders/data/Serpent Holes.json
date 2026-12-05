@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Vulgrim's Shop",
+{
+    "Vulgrim's Shop": {
         "entrances": {
             "Vulgrim's Shop to Item Shop": {
                 "vanilla target": "Vulgrim's Item Shop",
@@ -34,8 +33,7 @@
             }
         }
     },
-    {
-        "name": "Vulgrim's Item Shop",
+    "Vulgrim's Item Shop": {
         "locations": {
             "Item1": {
                 "ID": 1603,
@@ -114,8 +112,7 @@
             }
         }
     },
-    {
-        "name": "Vulgrim's Sword Shop",
+    "Vulgrim's Sword Shop": {
         "locations": {
             "Sword1.1": {
                 "ID": 1618,
@@ -214,8 +211,7 @@
             }
         }
     },
-    {
-        "name": "Vulgrim's Weapon Shop",
+    "Vulgrim's Weapon Shop": {
         "locations": {
             "Weapons1": {
                 "ID": 1637,
@@ -329,8 +325,7 @@
             }
         }
     },
-    {
-        "name": "Vulgrim's Wrath Shop",
+    "Vulgrim's Wrath Shop": {
         "locations": {
             "Wrath1.1": {
                 "ID": 1659,
@@ -409,8 +404,7 @@
             }
         }
     },
-    {
-        "name": "Serpent Holes",
+    "Serpent Holes": {
         "entrances": {
             "Serpent Holes to Ashlands": {
                 "vanilla target": "Ashlands Access Tunnel 1",
@@ -450,8 +444,7 @@
             }
         }
     },
-    {
-        "name": "Serpent Holes to Anvil's Ford",
+    "Serpent Holes to Anvil's Ford": {
         "entrances": {
             "Serpent Holes to Anvil's Ford to Anvil's Ford Access Tunnel": {
                 "vanilla target": "Anvil's Ford Access Tunnel",
@@ -465,8 +458,7 @@
             }
         }
     },
-    {
-        "name": "Serpent Holes to Dry Road",
+    "Serpent Holes to Dry Road": {
         "entrances": {
             "Serpent Holes to Dry Road to Dry Road": {
                 "vanilla target": "Dry Road",
@@ -480,8 +472,7 @@
             }
         }
     },
-    {
-        "name": "Serpent Holes to Twilight Cathedral",
+    "Serpent Holes to Twilight Cathedral": {
         "entrances": {
             "Serpent Holes to Twilight Cathedral to Twilight Cathedral": {
                 "vanilla target": "Twilight Cathedral Exterior Main Area",
@@ -495,4 +486,4 @@
             }
         }
     }
-]
+}

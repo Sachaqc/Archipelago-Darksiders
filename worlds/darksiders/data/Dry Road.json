@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Dry Road Access Tunnel 1",
+{
+    "Dry Road Access Tunnel 1": {
         "entrances": {
             "Dry Road Access Tunnel 1 to 2": {
                 "vanilla target": "Dry Road Access Tunnel 2"
@@ -13,8 +12,7 @@
             }
         }
     },
-    {
-        "name": "Dry Road Access Tunnel 2",
+    "Dry Road Access Tunnel 2": {
         "entrances": {
             "Dry Road Access Tunnel 2 to Dry Road": {
                 "vanilla target": "Dry Road"
@@ -39,8 +37,7 @@
             }
         }
     },
-    {
-        "name": "Dry Road",
+    "Dry Road": {
         "entrances": {
             "Dry Road to Ashlands": {
                 "vanilla target": "Ashlands Access Tunnel 1"
@@ -75,4 +72,4 @@
             }
         }
     }
-]
+}

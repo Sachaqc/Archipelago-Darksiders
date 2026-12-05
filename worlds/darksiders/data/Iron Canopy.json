@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Iron Canopy Cocoon Area",
+{
+    "Iron Canopy Cocoon Area": {
         "entrances": {
             "Iron Canopy Cocoon Area to Past the Spider Area": {
                 "vanilla target": "Iron Canopy Past the Spider Area"
@@ -36,8 +35,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Past the Spider Area",
+    "Iron Canopy Past the Spider Area": {
         "locations": {
             "Iron Canopy Past the Spider Area Up on the Roof Chest": {
                 "ID": 1104,
@@ -45,8 +43,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Infested Building",
+    "Iron Canopy Infested Building": {
         "entrances": {
             "Iron Canopy Infested Building to Webbed Floor Building": {
                 "vanilla target": "Iron Canopy Webbed Floor Building"
@@ -75,8 +72,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Webbed Floor Building",
+    "Iron Canopy Webbed Floor Building": {
         "entrances": {
             "Iron Canopy Webbed Floor Building to South Alley": {
                 "vanilla target": "Iron Canopy South Alley"
@@ -94,8 +90,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy South Alley",
+    "Iron Canopy South Alley": {
         "entrances": {
             "Iron Canopy South Alley to Webbed Floor Building Top Floors": {
                 "vanilla target": "Iron Canopy Webbed Floor Building Top Floors"
@@ -120,8 +115,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Webbed Floor Building Top Floors",
+    "Iron Canopy Webbed Floor Building Top Floors": {
         "entrances": {
             "Iron Canopy Webbed Floor Building Top Floors to Silitha's Loom": {
                 "vanilla target": "Iron Canopy Silitha's Loom"
@@ -153,8 +147,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Chained Cube Area",
+    "Iron Canopy Chained Cube Area": {
         "entrances": {
             "Iron Canopy Chained Cube Area to above": {
                 "vanilla target": "Iron Canopy above Chained Cube Area"
@@ -184,8 +177,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy above Chained Cube Area",
+    "Iron Canopy above Chained Cube Area": {
         "entrances": {
             "Iron Canopy above Chained Cube Area to Webbed Floor Building Top Floors": {
                 "vanilla target": "Iron Canopy Webbed Floor Building Top Floors"
@@ -206,8 +198,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Broodmother Area",
+    "Iron Canopy Broodmother Area": {
         "entrances": {
             "Iron Canopy Broodmother Area to above Chained Cube Area": {
                 "vanilla target": "Iron Canopy above Chained Cube Area"
@@ -231,8 +222,7 @@
             }
         }
     },
-    {
-        "name": "Iron Canopy Silitha's Loom",
+    "Iron Canopy Silitha's Loom": {
         "entrances": {
             "Iron Canopy Silitha": {
                 "vanilla target": "Silitha"
@@ -249,4 +239,4 @@
             }
         }
     }
-]
+}

@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Anvil's Ford Access Tunnel",
+{
+    "Anvil's Ford Access Tunnel": {
         "entrances": {
             "Anvil's Ford Access Tunnel to Anvil's Ford": {
                 "vanilla target": "Anvil's Ford"
@@ -19,8 +18,7 @@
             }
         }
     },
-    {
-        "name": "Anvil's Ford",
+    "Anvil's Ford": {
         "entrances": {
             "Anvil's Ford to Anvil's Ford Challenge Area": {
                 "vanilla target": "Anvil's Ford Challenge Area"
@@ -37,8 +35,7 @@
             }
         }
     },
-    {
-        "name": "Anvil's Ford Challenge Area",
+    "Anvil's Ford Challenge Area": {
         "entrances": {
             "Anvil's Ford Challenge Area to Hollows Access Tunnel": {
                 "vanilla target": "Hollows Access Tunnel"
@@ -93,4 +90,4 @@
             }
         }
     }
-]
+}

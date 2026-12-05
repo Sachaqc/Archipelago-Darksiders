@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Drowned Pass Access Tunnel",
+{
+    "Drowned Pass Access Tunnel": {
         "entrances": {
             "Drowned Pass Access Tunnel to Drowned Pass": {
                 "vanilla target": "Drowned Pass"
@@ -27,8 +26,7 @@
             }
         }
     },
-    {
-        "name": "Drowned Pass",
+    "Drowned Pass": {
         "entrances": {
             "Drowned Pass to Anvil's Ford Access Tunnel": {
                 "vanilla target": "Anvil's Ford Access Tunnel"
@@ -97,4 +95,4 @@
             }
         }
     }
-]
+}

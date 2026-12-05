@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Twilight Cathedral Exterior Main Area",
+{
+    "Twilight Cathedral Exterior Main Area": {
         "entrances": {
             "Twilight Cathedral Exterior to Twilight Cathedral": {
                 "vanilla target": "Twilight Cathedral Entrance",
@@ -38,8 +37,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Exterior South Edge",
+    "Twilight Cathedral Exterior South Edge": {
         "entrances": {
             "Twilight Cathedral Exterior South Edge to Main Area": {
                 "vanilla target": "Twilight Cathedral Exterior Main Area",
@@ -53,8 +51,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Exterior North Edge",
+    "Twilight Cathedral Exterior North Edge": {
         "entrances": {
             "Twilight Cathedral Exterior North Edge Combat": {
                 "vanilla target": "Twilight Cathedral Exterior North Edge Combat",
@@ -68,8 +65,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Entrance",
+    "Twilight Cathedral Entrance": {
         "entrances": {
             "Twilight Cathedral Entrance to Main Hub": {
                 "vanilla target": "Twilight Cathedral Main Hub",
@@ -77,8 +73,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Main Hub",
+    "Twilight Cathedral Main Hub": {
         "entrances": {
             "Twilight Cathedral Main Hub to South Wing": {
                 "vanilla target": "Twilight Cathedral South Wing",
@@ -103,8 +98,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing",
+    "Twilight Cathedral South Wing": {
         "entrances": {
             "Twilight Cathedral South Wing Combat": {
                 "vanilla target": "Twilight Cathedral South Wing Combat",
@@ -112,8 +106,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Southernmost Room",
+    "Twilight Cathedral Southernmost Room": {
         "entrances": {
             "Twilight Cathedral Southernmost Room to Lava 1F": {
                 "vanilla target": "Twilight Cathedral Southernmost Lava Room 1F",
@@ -127,8 +120,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Southernmost Lava Room 1F",
+    "Twilight Cathedral Southernmost Lava Room 1F": {
         "entrances": {
             "Twilight Cathedral Southernmost Lava Room 1F to 2F": {
                 "vanilla target": "Twilight Cathedral Southernmost Lava Room 2F",
@@ -136,8 +128,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Southernmost Lava Room 2F",
+    "Twilight Cathedral Southernmost Lava Room 2F": {
         "entrances": {
             "Twilight Cathedral Southernmost Lava Room 2F to 1F": {
                 "vanilla target": "Twilight Cathedral Southernmost Lava Room 1F",
@@ -155,8 +146,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing East Balcony",
+    "Twilight Cathedral South Wing East Balcony": {
         "entrances": {
             "Twilight Cathedral South Wing East Balcony to South Wing": {
                 "vanilla target": "Twilight Cathedral South Wing",
@@ -183,8 +173,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing West Balcony",
+    "Twilight Cathedral South Wing West Balcony": {
         "entrances": {
             "Twilight Cathedral South Wing West Balcony to South Wing": {
                 "vanilla target": "Twilight Cathedral South Wing",
@@ -198,8 +187,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Main Hub South Balcony",
+    "Twilight Cathedral Main Hub South Balcony": {
         "entrances": {
             "Twilight Cathedral South Balcony to Main Hub": {
                 "vanilla target": "Twilight Cathedral Main Hub",
@@ -213,8 +201,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing Tunnel",
+    "Twilight Cathedral South Wing Tunnel": {
         "entrances": {
             "Twilight Cathedral Tunnel to South Wing": {
                 "vanilla target": "Twilight Cathedral South Wing",
@@ -226,8 +213,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing Tunnel Middle Area",
+    "Twilight Cathedral South Wing Tunnel Middle Area": {
         "entrances": {
             "Twilight Cathedral South Wing Middle Area to Tunnel": {
                 "vanilla target": "Twilight Cathedral South Wing Tunnel",
@@ -249,8 +235,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing 2B East Corridor",
+    "Twilight Cathedral South Wing 2B East Corridor": {
         "entrances": {
             "Twilight Cathedral South Wing 2B East Corridor to East Room": {
                 "vanilla target": "Twilight Cathedral South Wing 2B East Room",
@@ -264,8 +249,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Conscript Room Door",
+    "Twilight Cathedral Conscript Room Door": {
         "entrances": {
             "Twilight Cathedral Door to Conscript Room": {
                 "vanilla target": "Twilight Cathedral Conscript Room",
@@ -273,8 +257,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Conscript Room",
+    "Twilight Cathedral Conscript Room": {
         "entrances": {
             "Twilight Cathedral Conscript Room Combat": {
                 "vanilla target": "Twilight Cathedral Conscript Room Combat",
@@ -297,8 +280,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing",
+    "Twilight Cathedral North Wing": {
         "entrances": {
             "Twilight Cathedral North Wing to West Half of Northernmost Room 1F": {
                 "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
@@ -320,8 +302,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
+    "Twilight Cathedral North Wing West Half of Northernmost Room 1F": {
         "entrances": {
             "Twilight Cathedral North Wing West Half of Northernmost Room 1F to 2F": {
                 "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 2F",
@@ -329,8 +310,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing West Half of Northernmost Room 2F",
+    "Twilight Cathedral North Wing West Half of Northernmost Room 2F": {
         "entrances": {
             "Twilight Cathedral West Half of North Wing Northernmost Room 2F to 1F": {
                 "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
@@ -348,8 +328,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing 2F NW Balcony",
+    "Twilight Cathedral North Wing 2F NW Balcony": {
         "entrances": {
             "Twilight Cathedral North Wing 2F NW Balcony to SW Balcony": {
                 "vanilla target": "Twilight Cathedral North Wing 2F SW Balcony",
@@ -361,8 +340,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing 2F SW Balcony",
+    "Twilight Cathedral North Wing 2F SW Balcony": {
         "entrances": {
             "Twilight Cathedral 2F SW Balcony to North Wing": {
                 "vanilla target": "Twilight Cathedral North Wing",
@@ -375,8 +353,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing 2F East Balcony",
+    "Twilight Cathedral North Wing 2F East Balcony": {
         "entrances": {
             "Twilight Cathedral North Wing East Balcony to East Half of Northernmost Room 2F": {
                 "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
@@ -388,8 +365,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
+    "Twilight Cathedral North Wing East Half of Northernmost Room 2F": {
         "entrances": {
             "Twilight Cathedral North Wing East Half of Northernmost Room 2F to 1F": {
                 "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 1F",
@@ -403,8 +379,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing East Half of Northernmost Room 1F",
+    "Twilight Cathedral North Wing East Half of Northernmost Room 1F": {
         "entrances": {
             "Twilight Cathedral North Wing East Half of Northernmost Room 1F to 2F": {
                 "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
@@ -422,8 +397,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Main Hub North Balcony",
+    "Twilight Cathedral Main Hub North Balcony": {
         "entrances": {
             "Twilight Cathedral North Balcony to Main Hub": {
                 "vanilla target": "Twilight Cathedral Main Hub",
@@ -436,8 +410,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Tunnels to Chained Cube Area",
+    "Twilight Cathedral Tunnels to Chained Cube Area": {
         "entrances": {
             "Twilight Cathedral Basement to Main Hub": {
                 "vanilla target": "Twilight Cathedral Main Hub",
@@ -449,8 +422,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Chained Cube Area",
+    "Twilight Cathedral Chained Cube Area": {
         "entrances": {
             "Twilight Cathedral Chained Cube Area to Basement Hub": {
                 "vanilla target": "Twilight Cathedral Basement Hub East Part",
@@ -472,8 +444,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Basement Hub East Part",
+    "Twilight Cathedral Basement Hub East Part": {
         "entrances": {
             "Twilight Cathedral Basement Hub East Part to South Part": {
                 "vanilla target": "Twilight Cathedral Basement Hub South Part",
@@ -493,8 +464,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Basement Hub South Part",
+    "Twilight Cathedral Basement Hub South Part": {
         "entrances": {
             "Twilight Cathedral Basement Hub South Part to East Part": {
                 "vanilla target": "Twilight Cathedral Basement Hub East Part",
@@ -515,8 +485,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Basement Hub West Part",
+    "Twilight Cathedral Basement Hub West Part": {
         "entrances": {
             "Twilight Cathedral Basement Hub West Part to North Part": {
                 "vanilla target": "Twilight Cathedral Basement Hub North Part",
@@ -524,8 +493,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Basement Hub North Part",
+    "Twilight Cathedral Basement Hub North Part": {
         "entrances": {
             "Twilight Cathedral Basement Hub North Part to East Part": {
                 "vanilla target": "Twilight Cathedral Basement Hub East Part",
@@ -537,8 +505,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Three Blades",
+    "Twilight Cathedral Three Blades": {
         "entrances": {
             "Twilight Cathedral Three Blades to Basement Hub North Part": {
                 "vanilla target": "Twilight Cathedral Basement Hub North Part",
@@ -564,8 +531,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room",
+    "Twilight Cathedral Bridge Room": {
         "entrances": {
             "Twilight Cathedral Bridge Room to Lower Cogs": {
                 "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
@@ -597,8 +563,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Lower Cogs",
+    "Twilight Cathedral Bridge Room Lower Cogs": {
         "entrances": {
             "Twilight Cathedral Lower Cogs to Lower North Alcove": {
                 "vanilla target": "Twilight Cathedral Bridge Room Lower North Alcove",
@@ -615,8 +580,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Lower North Alcove",
+    "Twilight Cathedral Bridge Room Lower North Alcove": {
         "entrances": {
             "Twilight Cathedral Lower North Alcove to Lower Cogs": {
                 "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
@@ -630,8 +594,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Lower South Alcove",
+    "Twilight Cathedral Bridge Room Lower South Alcove": {
         "entrances": {
             "Twilight Cathedral Lower South Alcove to Lower Cogs": {
                 "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
@@ -648,16 +611,14 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Higher North Alcove",
+    "Twilight Cathedral Bridge Room Higher North Alcove": {
         "events": {
             "Twilight Cathedral Bridge Room North Switch": {
                 "item": "Twilight Cathedral Bridge Room North Switch Risen"
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Higher South Alcove",
+    "Twilight Cathedral Bridge Room Higher South Alcove": {
         "events": {
             "Twilight Cathedral Bridge Room South Switch": {
                 "item": "Twilight Cathedral Bridge Room South Switch Risen"
@@ -667,8 +628,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room West Path Crystal Blade",
+    "Twilight Cathedral Bridge Room West Path Crystal Blade": {
         "events": {
             "Twilight Cathedral West Crystal Blade": {
                 "item": "Twilight Cathedral West Crystal Blade"
@@ -685,8 +645,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Blade Path",
+    "Twilight Cathedral North Blade Path": {
         "entrances": {
             "Twilight Cathedral North Blade Path Zip Line": {
                 "vanilla target": "Twilight Cathedral North Blade Platform Room",
@@ -694,8 +653,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Blade Platform Room",
+    "Twilight Cathedral North Blade Platform Room": {
         "entrances": {
             "Twilight Cathedral North Blade Platform Room to East Alcove": {
                 "vanilla target": "Twilight Cathedral North Blade Platform Room East Alcove",
@@ -728,8 +686,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Blade Platform Room East Alcove",
+    "Twilight Cathedral North Blade Platform Room East Alcove": {
         "entrances": {
             "Twilight Cathedral North Blade East Alcove to Platform Room": {
                 "vanilla target": "Twilight Cathedral North Blade Platform Room",
@@ -748,8 +705,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Crystal Blade",
+    "Twilight Cathedral North Crystal Blade": {
         "entrances": {
             "Twilight Cathedral North Crystal Blade to Platform Room": {
                 "vanilla target": "Twilight Cathedral North Blade Platform Room",
@@ -762,8 +718,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Three Blades East Room",
+    "Twilight Cathedral Three Blades East Room": {
         "entrances": {
             "Twilight Cathedral Three Blades East Room Combat": {
                 "vanilla target": "Twilight Cathedral Three Blades East Room Combat",
@@ -781,8 +736,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Blade Northern Platform",
+    "Twilight Cathedral South Blade Northern Platform": {
         "entrances": {
             "Twilight Cathedral South Blade Northern to Western Platform": {
                 "vanilla target": "Twilight Cathedral South Blade Western Platform",
@@ -790,8 +744,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Blade Western Platform",
+    "Twilight Cathedral South Blade Western Platform": {
         "entrances": {
             "Twilight Cathedral South Blade Western Platform to West Room": {
                 "vanilla target": "Twilight Cathedral 2B South Blade West Room",
@@ -812,8 +765,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 2B South Blade West Room",
+    "Twilight Cathedral 2B South Blade West Room": {
         "entrances": {
             "Twilight Cathedral 2B South Blade West Room to 3B": {
                 "vanilla target": "Twilight Cathedral 3B South Blade West Room",
@@ -831,8 +783,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room",
+    "Twilight Cathedral 3B South Blade West Room": {
         "entrances": {
             "Twilight Cathedral 3B South Blade West Room to South Alcove": {
                 "vanilla target": "Twilight Cathedral 3B South Blade West Room South Alcove",
@@ -855,8 +806,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room South Alcove",
+    "Twilight Cathedral 3B South Blade West Room South Alcove": {
         "entrances": {
             "Twilight Cathedral 3B South Blade West Room South Alcove to North Alcove": {
                 "vanilla target": "Twilight Cathedral 3B South Blade West Room North Alcove",
@@ -874,8 +824,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room North Alcove",
+    "Twilight Cathedral 3B South Blade West Room North Alcove": {
         "entrances": {
             "Twilight Cathedral 3B South Blade West Room North Alcove Combat": {
                 "vanilla target": "Twilight Cathedral 3B South Blade West Room North Alcove Combat",
@@ -888,16 +837,14 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room East Alcove",
+    "Twilight Cathedral 3B South Blade West Room East Alcove": {
         "events": {
             "Twilight Cathedral 3B South Blade West Room East Alcove Crank": {
                 "item": "Twilight Cathedral 3B South Blade West Room East Alcove Crank"
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing 2B East Room",
+    "Twilight Cathedral South Wing 2B East Room": {
         "entrances": {
             "Twilight Cathedral South Wing 2B East Room to East Corridor": {
                 "vanilla target": "Twilight Cathedral South Wing 2B East Corridor",
@@ -924,8 +871,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Boss Room",
+    "Twilight Cathedral Boss Room": {
         "entrances": {
             "Twilight Cathedral Tiamat": {
                 "vanilla target": "Tiamat",
@@ -933,8 +879,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Exterior Main Area Combat",
+    "Twilight Cathedral Exterior Main Area Combat": {
         "entrances": {
             "Twilight Cathedral Exterior Main Area Duskwing": {
                 "vanilla target": "Duskwing",
@@ -942,8 +887,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Exterior North Edge Combat",
+    "Twilight Cathedral Exterior North Edge Combat": {
         "entrances": {
             "Twilight Cathedral Wicked K": {
                 "vanilla target": "Twilight Cathedral Wicked K",
@@ -951,8 +895,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Main Hub Combat",
+    "Twilight Cathedral Main Hub Combat": {
         "entrances": {
             "Twilight Cathedral Main Hub Duskwing": {
                 "vanilla target": "Duskwing",
@@ -960,8 +903,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing Combat",
+    "Twilight Cathedral South Wing Combat": {
         "entrances": {
             "Twilight Cathedral South Wing to Conscript Room": {
                 "vanilla target": "Twilight Cathedral Conscript Room Door",
@@ -985,8 +927,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing Tunnel Middle Area Combat",
+    "Twilight Cathedral South Wing Tunnel Middle Area Combat": {
         "entrances": {
             "Twilight Cathedral South Wing Tunnel Middle Area Undead": {
                 "vanilla target": "Undead",
@@ -994,8 +935,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Conscript Room Combat",
+    "Twilight Cathedral Conscript Room Combat": {
         "entrances": {
             "Twilight Cathedral Conscript Room Crystal Conscript": {
                 "vanilla target": "Crystal Conscript",
@@ -1003,8 +943,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Wing Combat",
+    "Twilight Cathedral North Wing Combat": {
         "entrances": {
             "Twilight Cathedral North Wing to West Half of Northernmost Room": {
                 "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
@@ -1029,8 +968,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Chained Cube Area Combat",
+    "Twilight Cathedral Chained Cube Area Combat": {
         "entrances": {
             "Twilight Cathedral Chained Cube Area Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1051,8 +989,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Basement Hub East Part Combat",
+    "Twilight Cathedral Basement Hub East Part Combat": {
         "entrances": {
             "Twilight Cathedral Basement Hub Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1060,8 +997,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Bridge Room Combat",
+    "Twilight Cathedral Bridge Room Combat": {
         "entrances": {
             "Twilight Cathedral Bridge Room Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1069,8 +1005,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral North Blade Platform Room Combat",
+    "Twilight Cathedral North Blade Platform Room Combat": {
         "entrances": {
             "Twilight Cathedral North Blade Platform Room Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1078,8 +1013,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral Three Blades East Room Combat",
+    "Twilight Cathedral Three Blades East Room Combat": {
         "entrances": {
             "Twilight Cathedral Three Blades East Room Undead": {
                 "vanilla target": "Undead",
@@ -1092,8 +1026,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 2B South Blade West Room Combat",
+    "Twilight Cathedral 2B South Blade West Room Combat": {
         "entrances": {
             "Twilight Cathedral 2B South Blade West Room Undead": {
                 "vanilla target": "Undead",
@@ -1110,8 +1043,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room South Alcove Combat",
+    "Twilight Cathedral 3B South Blade West Room South Alcove Combat": {
         "entrances": {
             "Twilight Cathedral 3B South Blade West Room South Alcove Undead": {
                 "vanilla target": "Undead",
@@ -1123,8 +1055,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral 3B South Blade West Room North Alcove Combat",
+    "Twilight Cathedral 3B South Blade West Room North Alcove Combat": {
         "entrances": {
             "Twilight Cathedral 3B South Blade West Room North Alcove Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1132,8 +1063,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Blade Western Platform Combat",
+    "Twilight Cathedral South Blade Western Platform Combat": {
         "entrances": {
             "Twilight Cathedral South Blade Western Platform Hellfire Duskwing": {
                 "vanilla target": "Hellfire Duskwing",
@@ -1141,8 +1071,7 @@
             }
         }
     },
-    {
-        "name": "Twilight Cathedral South Wing 2B East Room Combat",
+    "Twilight Cathedral South Wing 2B East Room Combat": {
         "entrances": {
             "Twilight Cathedral South Wing 2B East Room Undead": {
                 "vanilla target": "Undead",
@@ -1163,4 +1092,4 @@
             }
         }
     }
-]
+}

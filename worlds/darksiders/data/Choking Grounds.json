@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Choking Grounds Access Tunnel Lower Area",
+{
+    "Choking Grounds Access Tunnel Lower Area": {
         "entrances": {
             "Choking Grounds Access Tunnel Lower Area to Lava River Bed": {
                 "vanilla target": "Choking Grounds Access Tunnel Lava River Bed",
@@ -21,8 +20,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Lava River Bed",
+    "Choking Grounds Access Tunnel Lava River Bed": {
         "entrances": {
             "Choking Grounds Access Tunnel Lava River Bed to Lower Area": {
                 "vanilla target": "Choking Grounds Access Tunnel Lower Area",
@@ -39,8 +37,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Demonic Growth",
+    "Choking Grounds Access Tunnel Demonic Growth": {
         "entrances": {
             "Choking Grounds Access Tunnel Demonic Growth to Lower Area": {
                 "vanilla target": "Choking Grounds Access Tunnel Lower Area",
@@ -52,8 +49,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Middle Area",
+    "Choking Grounds Access Tunnel Middle Area": {
         "entrances": {
             "Choking Grounds Access Tunnel Middle Area to Upper Area": {
                 "vanilla target": "Choking Grounds Access Tunnel Upper Area",
@@ -70,8 +66,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Portal Chest Area",
+    "Choking Grounds Access Tunnel Portal Chest Area": {
         "locations": {
             "Choking Grounds Access Tunnel Chest behind Portals": {
                 "ID": 501,
@@ -79,8 +74,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Upper Area",
+    "Choking Grounds Access Tunnel Upper Area": {
         "entrances": {
             "Choking Grounds Access Tunnel Upper Area to Middle Area": {
                 "vanilla target": "Choking Grounds Access Tunnel Middle Area",
@@ -92,8 +86,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Access Tunnel Lower Area Combat",
+    "Choking Grounds Access Tunnel Lower Area Combat": {
         "entrances": {
             "Choking Grounds Access Tunnel Minion": {
                 "vanilla target": "Minion",
@@ -101,8 +94,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds",
+    "Choking Grounds": {
         "entrances": {
             "Choking Grounds to Under Sarcophagus": {
                 "vanilla target": "Choking Grounds Under Sarcophagus",
@@ -181,8 +173,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Under Sarcophagus",
+    "Choking Grounds Under Sarcophagus": {
         "entrances": {
             "Choking Grounds Sarcophagus Combat": {
                 "vanilla target": "Choking Grounds Sarcophagus Combat",
@@ -196,8 +187,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building Bottom Floor",
+    "Choking Grounds North Building Bottom Floor": {
         "entrances": {
             "Choking Grounds North Building Bottom Floor to Main Area": {
                 "vanilla target": "Choking Grounds",
@@ -222,8 +212,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building 2nd Floor",
+    "Choking Grounds North Building 2nd Floor": {
         "entrances": {
             "Choking Grounds North Building 2nd Floor to Bottom Floor": {
                 "vanilla target": "Choking Grounds North Building Bottom Floor",
@@ -248,8 +237,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building 3rd Floor",
+    "Choking Grounds North Building 3rd Floor": {
         "entrances": {
             "Choking Grounds North Building 3rd Floor to 2nd Floor": {
                 "vanilla target": "Choking Grounds North Building Bottom Floor",
@@ -281,8 +269,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building 4th Floor",
+    "Choking Grounds North Building 4th Floor": {
         "entrances": {
             "Choking Grounds North Building 4th Floor to 3rd Floor": {
                 "vanilla target": "Choking Grounds North Building 3rd Floor",
@@ -303,8 +290,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building Top Floor",
+    "Choking Grounds North Building Top Floor": {
         "entrances": {
             "Choking Grounds North Building Top Floor to 4th Floor": {
                 "vanilla target": "Choking Grounds North Building 4th Floor",
@@ -322,8 +308,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Combat",
+    "Choking Grounds Combat": {
         "entrances": {
             "Choking Grounds Crow": {
                 "vanilla target": "Crow",
@@ -347,8 +332,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds Sarcophagus Combat",
+    "Choking Grounds Sarcophagus Combat": {
         "entrances": {
             "Choking Grounds Sarcophagus Wicked": {
                 "vanilla target": "Wicked",
@@ -364,8 +348,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building Bottom Floor Combat",
+    "Choking Grounds North Building Bottom Floor Combat": {
         "entrances": {
             "Choking Grounds North Building Bottom Floor Undead": {
                 "vanilla target": "Undead",
@@ -377,8 +360,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building 2nd Floor Combat",
+    "Choking Grounds North Building 2nd Floor Combat": {
         "entrances": {
             "Choking Grounds North Building 2nd Floor Undead": {
                 "vanilla target": "Undead",
@@ -390,8 +372,7 @@
             }
         }
     },
-    {
-        "name": "Choking Grounds North Building 3rd Floor Combat",
+    "Choking Grounds North Building 3rd Floor Combat": {
         "entrances": {
             "Choking Grounds North Building 3rd Floor Undead": {
                 "vanilla target": "Undead",
@@ -403,4 +384,4 @@
             }
         }
     }
-]
+}

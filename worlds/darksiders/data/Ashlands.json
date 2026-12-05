@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Ashlands Access Tunnel 1",
+{
+    "Ashlands Access Tunnel 1": {
         "entrances": {
             "Ashlands Access Tunnel 1 to 2": {
                 "vanilla target": "Ashlands Access Tunnel 2"
@@ -21,8 +20,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Access Tunnel 2",
+    "Ashlands Access Tunnel 2": {
         "entrances": {
             "Ashlands Access Tunnel to Ashlands Desert": {
                 "vanilla target": "Ashlands Ash Titan Desert"
@@ -44,8 +42,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Ash Titan Desert",
+    "Ashlands Ash Titan Desert": {
         "entrances": {
             "Ashlands Ash Titan Desert to Central Tower Area": {
                 "vanilla target": "Ashlands Central Tower Area"
@@ -67,8 +64,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Central Tower Area",
+    "Ashlands Central Tower Area": {
         "entrances": {
             "Ashlands Central Tower Area to West Tower Area": {
                 "vanilla target": "Ashlands West Tower Area"
@@ -85,8 +81,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands West Tower Area",
+    "Ashlands West Tower Area": {
         "entrances": {
             "Ashlands West Tower to Cave Area": {
                 "vanilla target": "Ashlands Cave Area"
@@ -106,8 +101,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Cave Area",
+    "Ashlands Cave Area": {
         "entrances": {
             "Ashlands Cave Area to Goremaw Tunnel": {
                 "vanilla target": "Ashlands Goremaw Tunnel"
@@ -124,8 +118,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Goremaw Tunnel",
+    "Ashlands Goremaw Tunnel": {
         "entrances": {
             "Ashlands Goremaw Tunnel to Northern Edge": {
                 "vanilla target": "Ashlands Northern Edge"
@@ -142,8 +135,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Northern Edge",
+    "Ashlands Northern Edge": {
         "entrances": {
             "Ashlands Northern Edge to Leviathan's Drift": {
                 "vanilla target": "Leviathan's Drift"
@@ -220,8 +212,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands East Island",
+    "Ashlands East Island": {
         "locations": {
             "Ashlands East Island Chest": {
                 "ID": 129,
@@ -229,8 +220,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands North East Cliff",
+    "Ashlands North East Cliff": {
         "entrances": {
             "Ashlands North East Cliff to Central Tower Top Floor": {
                 "vanilla target": "Ashlands Central Tower Top Floor"
@@ -243,8 +233,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands Central Tower Top Floor",
+    "Ashlands Central Tower Top Floor": {
         "locations": {
             "Ashlands Central Tower Top Floor Chest": {
                 "ID": 131,
@@ -252,8 +241,7 @@
             }
         }
     },
-    {
-        "name": "Ashlands West Cliff",
+    "Ashlands West Cliff": {
         "locations": {
             "Ashlands Armageddon Blade Shard": {
                 "ID": 132,
@@ -261,4 +249,4 @@
             }
         }
     }
-]
+}

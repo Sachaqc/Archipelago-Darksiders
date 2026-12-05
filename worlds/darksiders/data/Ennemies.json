@@ -1,6 +1,5 @@
-[
-    {
-        "name": "Light Angel",
+{
+    "Light Angel": {
         "locations": {
             "Light Angel defeated": {
                 "ID": 18000
@@ -10,8 +9,7 @@
             }
         }
     },
-    {
-        "name": "Angel Champion",
+    "Angel Champion": {
         "locations": {
             "Angel Champion defeated": {
                 "ID": 18002
@@ -21,8 +19,7 @@
             }
         }
     },
-    {
-        "name": "Fallen Angel",
+    "Fallen Angel": {
         "locations": {
             "Fallen Angel defeated": {
                 "ID": 18004
@@ -32,8 +29,7 @@
             }
         }
     },
-    {
-        "name": "Ashworm",
+    "Ashworm": {
         "locations": {
             "Ashworm defeated": {
                 "ID": 18006
@@ -43,16 +39,14 @@
             }
         }
     },
-    {
-        "name": "Ashworm Baby",
+    "Ashworm Baby": {
         "locations": {
             "Ashworm Baby defeated": {
                 "ID": 18008
             }
         }
     },
-    {
-        "name": "Abyssal Rider",
+    "Abyssal Rider": {
         "locations": {
             "Abyssal Rider defeated": {
                 "ID": 18009
@@ -62,8 +56,7 @@
             }
         }
     },
-    {
-        "name": "Broodling",
+    "Broodling": {
         "locations": {
             "Broodling defeated": {
                 "ID": 18011
@@ -73,8 +66,7 @@
             }
         }
     },
-    {
-        "name": "Loom Warden",
+    "Loom Warden": {
         "locations": {
             "Loom Warden defeated": {
                 "ID": 18013
@@ -84,8 +76,7 @@
             }
         }
     },
-    {
-        "name": "Caster",
+    "Caster": {
         "locations": {
             "Caster defeated": {
                 "ID": 18015
@@ -95,8 +86,7 @@
             }
         }
     },
-    {
-        "name": "Shadowcaster",
+    "Shadowcaster": {
         "locations": {
             "Shadowcaster defeated": {
                 "ID": 18017
@@ -106,8 +96,7 @@
             }
         }
     },
-    {
-        "name": "Duskwing",
+    "Duskwing": {
         "locations": {
             "Duskwing defeated": {
                 "ID": 18019
@@ -117,8 +106,7 @@
             }
         }
     },
-    {
-        "name": "Hellfire Duskwing",
+    "Hellfire Duskwing": {
         "locations": {
             "Hellfire Duskwing defeated": {
                 "ID": 18021
@@ -128,8 +116,7 @@
             }
         }
     },
-    {
-        "name": "Fallen Duskwing",
+    "Fallen Duskwing": {
         "locations": {
             "Fallen Duskwing defeated": {
                 "ID": 18023
@@ -139,8 +126,7 @@
             }
         }
     },
-    {
-        "name": "Gholen",
+    "Gholen": {
         "locations": {
             "Gholen defeated": {
                 "ID": 18025
@@ -150,8 +136,7 @@
             }
         }
     },
-    {
-        "name": "Earthcracker",
+    "Earthcracker": {
         "locations": {
             "Earthcracker defeated": {
                 "ID": 18027
@@ -161,8 +146,7 @@
             }
         }
     },
-    {
-        "name": "Minion",
+    "Minion": {
         "locations": {
             "Minion defeated": {
                 "ID": 18029
@@ -172,8 +156,7 @@
             }
         }
     },
-    {
-        "name": "Minion Flamecaller",
+    "Minion Flamecaller": {
         "locations": {
             "Minion Flamecaller defeated": {
                 "ID": 18031
@@ -183,8 +166,7 @@
             }
         }
     },
-    {
-        "name": "Minion Goreclaw",
+    "Minion Goreclaw": {
         "locations": {
             "Minion Goreclaw defeated": {
                 "ID": 18033
@@ -194,8 +176,7 @@
             }
         }
     },
-    {
-        "name": "Phantom Guard",
+    "Phantom Guard": {
         "locations": {
             "Phantom Guard defeated": {
                 "ID": 18035
@@ -205,8 +186,7 @@
             }
         }
     },
-    {
-        "name": "Armored Phantom Guard",
+    "Armored Phantom Guard": {
         "locations": {
             "Armored Phantom Guard defeated": {
                 "ID": 18037
@@ -216,8 +196,7 @@
             }
         }
     },
-    {
-        "name": "Trauma",
+    "Trauma": {
         "locations": {
             "Trauma defeated": {
                 "ID": 18039
@@ -227,8 +206,7 @@
             }
         }
     },
-    {
-        "name": "Azure Grappleclaw",
+    "Azure Grappleclaw": {
         "locations": {
             "Azure Grappleclaw defeated": {
                 "ID": 18041
@@ -238,8 +216,7 @@
             }
         }
     },
-    {
-        "name": "Rage Grappleclaw",
+    "Rage Grappleclaw": {
         "locations": {
             "Rage Grappleclaw defeated": {
                 "ID": 18043
@@ -249,8 +226,7 @@
             }
         }
     },
-    {
-        "name": "Locust",
+    "Locust": {
         "locations": {
             "Locust defeated": {
                 "ID": 18045
@@ -260,8 +236,7 @@
             }
         }
     },
-    {
-        "name": "Stinger",
+    "Stinger": {
         "locations": {
             "Stinger defeated": {
                 "ID": 18047
@@ -271,8 +246,7 @@
             }
         }
     },
-    {
-        "name": "Redtip",
+    "Redtip": {
         "locations": {
             "Redtip defeated": {
                 "ID": 18049
@@ -282,8 +256,7 @@
             }
         }
     },
-    {
-        "name": "Undead",
+    "Undead": {
         "locations": {
             "Undead defeated": {
                 "ID": 18051
@@ -293,8 +266,7 @@
             }
         }
     },
-    {
-        "name": "Undead Lord",
+    "Undead Lord": {
         "locations": {
             "Undead Lord defeated": {
                 "ID": 18053
@@ -304,8 +276,7 @@
             }
         }
     },
-    {
-        "name": "Crystal Conscript",
+    "Crystal Conscript": {
         "locations": {
             "Crystal Conscript defeated": {
                 "ID": 18055
@@ -315,8 +286,7 @@
             }
         }
     },
-    {
-        "name": "Conscript",
+    "Conscript": {
         "locations": {
             "Conscript defeated": {
                 "ID": 18057
@@ -326,8 +296,7 @@
             }
         }
     },
-    {
-        "name": "Wicked",
+    "Wicked": {
         "locations": {
             "Wicked Female defeated": {
                 "ID": 18059
@@ -343,24 +312,21 @@
             }
         }
     },
-    {
-        "name": "Fleshburster",
+    "Fleshburster": {
         "locations": {
             "Fleshburster defeated": {
                 "ID": 18063
             }
         }
     },
-    {
-        "name": "Ravenous",
+    "Ravenous": {
         "locations": {
             "Ravenous defeated": {
                 "ID": 18064
             }
         }
     },
-    {
-        "name": "Rot Mauler",
+    "Rot Mauler": {
         "locations": {
             "Rot Mauler defeated": {
                 "ID": 18065
@@ -370,8 +336,7 @@
             }
         }
     },
-    {
-        "name": "Wraith Scout",
+    "Wraith Scout": {
         "locations": {
             "Wraith Scout defeated": {
                 "ID": 18067
@@ -381,8 +346,7 @@
             }
         }
     },
-    {
-        "name": "Wraith Soldier",
+    "Wraith Soldier": {
         "locations": {
             "Wraith Soldier defeated": {
                 "ID": 18069
@@ -392,24 +356,21 @@
             }
         }
     },
-    {
-        "name": "Crow",
+    "Crow": {
         "locations": {
             "Crow defeated": {
                 "ID": 18071
             }
         }
     },
-    {
-        "name": "Deep Lurker",
+    "Deep Lurker": {
         "locations": {
             "Deep Lurker defeated": {
                 "ID": 18072
             }
         }
     },
-    {
-        "name": "Phantom Champion",
+    "Phantom Champion": {
         "locations": {
             "Phantom Champion defeated": {
                 "ID": 18073
@@ -419,8 +380,7 @@
             }
         }
     },
-    {
-        "name": "Phantom Grenadier",
+    "Phantom Grenadier": {
         "locations": {
             "Phantom Grenadier defeated": {
                 "ID": 18075
@@ -430,8 +390,7 @@
             }
         }
     },
-    {
-        "name": "Temp Region",
+    "Temp Region": {
         "entrances": {
             "Temp Light Angel": {
                 "vanilla target": "Light Angel",
@@ -547,4 +506,4 @@
             }
         }
     }
-]
+}

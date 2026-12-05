@@ -13,11 +13,55 @@ def create_location_table_from_json(filename: str) -> None:
 
     region_json = json_read(filename)
 
-    for region in region_json :
-        if "locations" in region :
-            for location, location_data in region.get("locations").items() :
+    for _, region_data in region_json.items() :
+        if "locations" in region_data :
+            for location, location_data in region_data.get("locations").items() :
                 LOCATION_NAME_TO_ID[location] = location_data.get("ID")
                 LOCATION_NAME_TO_ITEM[location] = location_data.get("vanilla item")
+
+def get_location_list_from_json(world: DSWorld, filename) -> list[Location]:
+
+    region_json = json_read(filename)
+    location_list = []
+
+    for region, region_data in region_json.items() :
+        if "locations" in region_data :
+            for location, _ in region_data.get("locations").items() :
+                if location in (region_location.name for region_location in list(world.get_region(region).get_locations())) :
+                    location_list.append(world.get_location(location))
+
+    return location_list
+
+def create_locations_from_json(world: DSWorld, filename) -> None:
+
+    vanilla_locations = []
+
+    if world.options.armor == "vanilla" :
+        vanilla_locations.extend(ABYSSAL_ARMOR_PIECES_LOCATIONS)
+    if world.options.artifacts == "vanilla" :
+        vanilla_locations.extend(ARTIFACTS_LOCATIONS)
+    if world.options.dungeon_items == "vanilla" :
+        vanilla_locations.extend(DUNGEON_ITEMS_LOCATIONS)
+    if world.options.hearts == "vanilla" :
+        vanilla_locations.extend(HEARTS_LOCATIONS)
+    if world.options.keys == "vanilla" :
+        vanilla_locations.extend(KEYS_LOCATIONS)
+    if world.options.sword == "vanilla" :
+        vanilla_locations.extend(ARMAGEDDON_LOCATIONS)
+    if world.options.scythe == "vanilla" :
+        vanilla_locations.extend(SCYTHE_LOCATIONS)
+    if world.options.moves == "vanilla" :
+        vanilla_locations.extend(MOVES_LOCATIONS)
+
+    region_json = json_read(filename)
+
+    for region, region_data in region_json.items() :
+        if "locations" in region_data :
+            this_region = world.get_region(region)
+            filtered_locations = [location for location, _ in region_data.get("locations").items() if location not in vanilla_locations]
+            if filtered_locations :
+                region_locations = get_location_names_with_ids(location_names = filtered_locations)
+                this_region.add_locations(locations = region_locations, location_type = DSLocation)
 
 LOCATION_NAME_TO_ID = {}
 LOCATION_NAME_TO_ITEM = {}
@@ -111,47 +155,3 @@ def create_regular_locations(world: DSWorld) -> None:
 
     if world.options.sword == "remove" or world.options.sword == "progressive" :
         world.get_region("Anvil's Ford").locations.remove(world.get_location("Anvil's Ford Reforge the Blade"))
-
-def create_locations_from_json(world: DSWorld, filename) -> None:
-
-    vanilla_locations = []
-
-    if world.options.armor == "vanilla" :
-        vanilla_locations.extend(ABYSSAL_ARMOR_PIECES_LOCATIONS)
-    if world.options.artifacts == "vanilla" :
-        vanilla_locations.extend(ARTIFACTS_LOCATIONS)
-    if world.options.dungeon_items == "vanilla" :
-        vanilla_locations.extend(DUNGEON_ITEMS_LOCATIONS)
-    if world.options.hearts == "vanilla" :
-        vanilla_locations.extend(HEARTS_LOCATIONS)
-    if world.options.keys == "vanilla" :
-        vanilla_locations.extend(KEYS_LOCATIONS)
-    if world.options.sword == "vanilla" :
-        vanilla_locations.extend(ARMAGEDDON_LOCATIONS)
-    if world.options.scythe == "vanilla" :
-        vanilla_locations.extend(SCYTHE_LOCATIONS)
-    if world.options.moves == "vanilla" :
-        vanilla_locations.extend(MOVES_LOCATIONS)
-
-    region_json = json_read(filename)
-
-    for region in region_json :
-        if "locations" in region :
-            this_region = world.get_region(region_name = region.get("name"))
-            filtered_locations = [location for location, _ in region.get("locations").items() if location not in vanilla_locations]
-            if filtered_locations :
-                region_locations = get_location_names_with_ids(location_names = filtered_locations)
-                this_region.add_locations(locations = region_locations, location_type = DSLocation)
-
-def get_location_list_from_json(world: DSWorld, filename) -> list[Location]:
-
-    region_json = json_read(filename)
-    location_list = []
-
-    for region in region_json :
-        if "locations" in region :
-            for location, _ in region.get("locations").items() :
-                if location in (region_location.name for region_location in list(world.get_region(region.get("name")).get_locations())) :
-                    location_list.append(world.get_location(location))
-
-    return location_list

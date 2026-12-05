@@ -62,10 +62,10 @@ def create_entrances_from_json(world: DSWorld, filename) -> None:
 
     region_json = json_read(filename)
 
-    for region in region_json :
-        if "entrances" in region :
-            this_region = world.get_region(region.get("name"))
-            for entrance_name, entrance_data in region.get("entrances").items() :
+    for region, region_data in region_json.items() :
+        if "entrances" in region_data :
+            this_region = world.get_region(region)
+            for entrance_name, entrance_data in region_data.get("entrances").items() :
                 new_entrance = Entrance(world.player, name = entrance_name, parent = this_region, randomization_type = EntranceType.ONE_WAY)
                 this_region.exits.append(new_entrance)
                 new_target = world.get_region(entrance_data.get("vanilla target"))
@@ -75,8 +75,8 @@ def create_region_from_json(world: DSWorld, filename) -> None:
 
     region_json = json_read(filename)
 
-    for region in region_json:
-        new_region = Region(region["name"], world.player, world.multiworld)
+    for region, _ in region_json.items():
+        new_region = Region(region, world.player, world.multiworld)
         world.multiworld.regions += [new_region]
 
 def get_region_list_from_json(world: DSWorld, filename) -> list[Region]:
