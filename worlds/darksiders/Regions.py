@@ -9,6 +9,32 @@ from .Utils import json_read
 if TYPE_CHECKING:
     from .World import DSWorld
 
+def create_region_from_json(world: DSWorld, filename) -> None:
+
+    region_json = json_read(filename)
+
+    for region, _ in region_json.items():
+        new_region = Region(region, world.player, world.multiworld)
+        world.multiworld.regions += [new_region]
+
+def create_entrances_from_json(world: DSWorld, filename) -> None:
+
+    region_json = json_read(filename)
+
+    for region, region_data in region_json.items() :
+        if "entrances" in region_data :
+            this_region = world.get_region(region)
+            for entrance_name, entrance_data in region_data.get("entrances").items() :
+                entrance_type: int
+                if entrance_data.get("entrance type") and entrance_data.get("entrance type") == 2:
+                    entrance_type = EntranceType.TWO_WAY
+                else:
+                    entrance_type = EntranceType.ONE_WAY
+                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region, randomization_type = entrance_type)
+                this_region.exits.append(new_entrance)
+                new_target = world.get_region(entrance_data.get("vanilla target"))
+                new_entrance.connect(new_target)
+
 def create_and_connect_regions(world: DSWorld) -> None:
 
     create_all_regions(world)
@@ -57,34 +83,3 @@ def connect_regions(world: DSWorld) -> None:
     create_entrances_from_json(world, "Twilight Cathedral.json")
     create_entrances_from_json(world, "Ennemies.json")
     create_entrances_from_json(world, "Bosses.json")
-
-def create_entrances_from_json(world: DSWorld, filename) -> None:
-
-    region_json = json_read(filename)
-
-    for region, region_data in region_json.items() :
-        if "entrances" in region_data :
-            this_region = world.get_region(region)
-            for entrance_name, entrance_data in region_data.get("entrances").items() :
-                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region, randomization_type = EntranceType.ONE_WAY)
-                this_region.exits.append(new_entrance)
-                new_target = world.get_region(entrance_data.get("vanilla target"))
-                new_entrance.connect(new_target)
-
-def create_region_from_json(world: DSWorld, filename) -> None:
-
-    region_json = json_read(filename)
-
-    for region, _ in region_json.items():
-        new_region = Region(region, world.player, world.multiworld)
-        world.multiworld.regions += [new_region]
-
-def get_region_list_from_json(world: DSWorld, filename) -> list[Region]:
-
-    region_json = json_read(filename)
-    region_list = []
-
-    for region in region_json:
-        region_list.append(world.get_region(region.get("name")))
-
-    return region_list
