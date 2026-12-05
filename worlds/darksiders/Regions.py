@@ -9,7 +9,7 @@ from .Utils import json_read
 if TYPE_CHECKING:
     from .World import DSWorld
 
-def create_region_from_json(world: DSWorld, filename) -> None:
+def create_regions_from_json(world: DSWorld, filename) -> None:
 
     region_json = json_read(filename)
 
@@ -42,25 +42,25 @@ def create_and_connect_regions(world: DSWorld) -> None:
 
 def create_all_regions(world: DSWorld) -> None:
 
-    create_region_from_json(world, "Anvil Ford.json")
-    create_region_from_json(world, "Ashlands.json")
-    create_region_from_json(world, "Black Throne.json")
-    create_region_from_json(world, "Broken Stairs.json")
-    create_region_from_json(world, "Crossroads.json")
-    create_region_from_json(world, "Choking Grounds.json")
-    create_region_from_json(world, "Drowned Pass.json")
-    create_region_from_json(world, "Dry Road.json")
-    create_region_from_json(world, "Eden.json")
-    create_region_from_json(world, "Hollows.json")
-    create_region_from_json(world, "Iron Canopy.json")
-    create_region_from_json(world, "Leviathan Drift.json")
-    create_region_from_json(world, "Library.json")
-    create_region_from_json(world, "Menu.json")
-    create_region_from_json(world, "Scalding Gallow.json")
-    create_region_from_json(world, "Serpent Holes.json")
-    create_region_from_json(world, "Twilight Cathedral.json")
-    create_region_from_json(world, "Ennemies.json")
-    create_region_from_json(world, "Bosses.json")
+    create_regions_from_json(world, "Anvil Ford.json")
+    create_regions_from_json(world, "Ashlands.json")
+    create_regions_from_json(world, "Black Throne.json")
+    create_regions_from_json(world, "Broken Stairs.json")
+    create_regions_from_json(world, "Crossroads.json")
+    create_regions_from_json(world, "Choking Grounds.json")
+    create_regions_from_json(world, "Drowned Pass.json")
+    create_regions_from_json(world, "Dry Road.json")
+    create_regions_from_json(world, "Eden.json")
+    create_regions_from_json(world, "Hollows.json")
+    create_regions_from_json(world, "Iron Canopy.json")
+    create_regions_from_json(world, "Leviathan Drift.json")
+    create_regions_from_json(world, "Library.json")
+    create_regions_from_json(world, "Menu.json")
+    create_regions_from_json(world, "Scalding Gallow.json")
+    create_regions_from_json(world, "Serpent Holes.json")
+    create_regions_from_json(world, "Twilight Cathedral.json")
+    create_regions_from_json(world, "Ennemies.json")
+    create_regions_from_json(world, "Bosses.json")
 
 def connect_regions(world: DSWorld) -> None:
 
