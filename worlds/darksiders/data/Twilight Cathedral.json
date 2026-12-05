@@ -3,43 +3,67 @@
         "name": "Twilight Cathedral Exterior Main Area",
         "entrances": {
             "Twilight Cathedral Exterior to Twilight Cathedral": {
-                "vanilla target": "Twilight Cathedral Entrance"
+                "vanilla target": "Twilight Cathedral Entrance",
+                "entrance type": 2
             },
-            "Twilight Cathedral Exterior 1 to 2": {
-                "vanilla target": "Twilight Cathedral Exterior North Edge"
+            "Twilight Cathedral Exterior Main Area to South Edge": {
+                "vanilla target": "Twilight Cathedral Exterior South Edge",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Exterior Main Area to North Edge": {
+                "vanilla target": "Twilight Cathedral Exterior North Edge",
+                "entrance type": 2
             },
             "Twilight Cathedral to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
+                "vanilla target": "Serpent Holes",
+                "entrance type": 1
             },
             "Twilight Cathedral to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+                "vanilla target": "Vulgrim's Shop",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Exterior Main Area Combat": {
+                "vanilla target": "Twilight Cathedral Exterior Main Area Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Exterior Chest Blocked by Ice": {
+                "ID": 17000, 
+                "vanilla item": "Currency"
+            },
+            "Twilight Cathedral Exterior North of Entrance Chest": {
+                "ID": 17001,
+                "vanilla item": "Health"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Exterior South Edge",
+        "entrances": {
+            "Twilight Cathedral Exterior South Edge to Main Area": {
+                "vanilla target": "Twilight Cathedral Exterior Main Area",
+                "entrance type": 1
             }
         },
         "locations": {
             "Twilight Cathedral Exterior South of Entrance Chest": {
-                "ID": 1700,
+                "ID": 17002,
                 "vanilla item": "Currency"
-            },
-            "Twilight Cathedral Exterior Chest Blocked by Ice": {
-                "ID": 1701, 
-                "vanilla item": "Currency"
-            },
-            "Twilight Cathedral Exterior North of Entrance Chest": {
-                "ID": 1702,
-                "vanilla item": "Health"
             }
         }
     },
     {
         "name": "Twilight Cathedral Exterior North Edge",
         "entrances": {
-            "Twilight Cathedral Wicked K": {
-                "vanilla target": "Twilight Cathedral Wicked K"
+            "Twilight Cathedral Exterior North Edge Combat": {
+                "vanilla target": "Twilight Cathedral Exterior North Edge Combat",
+                "entrance type": 1
             }
         },
         "locations": {
             "Twilight Cathedral Exterior North Edge Chest": {
-                "ID": 1703,
+                "ID": 17003,
                 "vanilla item": "Currency"
             }
         }
@@ -47,69 +71,228 @@
     {
         "name": "Twilight Cathedral Entrance",
         "entrances": {
-            "Twilight Cathedral Entrance to South Wing": {
-                "vanilla target": "Twilight Cathedral South Wing"
+            "Twilight Cathedral Entrance to Main Hub": {
+                "vanilla target": "Twilight Cathedral Main Hub",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Main Hub",
+        "entrances": {
+            "Twilight Cathedral Main Hub to South Wing": {
+                "vanilla target": "Twilight Cathedral South Wing",
+                "entrance type": 2
             },
-            "Twilight Cathedral Entrance to North Wing": {
-                "vanilla target": "Twilight Cathedral North Wing"
+            "Twilight Cathedral Main Hub to North Wing": {
+                "vanilla target": "Twilight Cathedral North Wing",
+                "entrance type": 1
             },
-            "Twilight Cathedral Entrance to Basement": {
-                "vanilla target": "Twilight Cathedral Chained Cube Area"
+            "Twilight Cathedral Main Hub to Basement": {
+                "vanilla target": "Twilight Cathedral Tunnels to Chained Cube Area",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Main Hub Combat": {
+                "vanilla target": "Twilight Cathedral Main Hub Combat",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Main Hub Drop Statue": {
+                "item": "Twilight Cathedral Main Hub Drop Statue"
             }
         }
     },
     {
         "name": "Twilight Cathedral South Wing",
         "entrances": {
-            "Twilight Cathedral Entrance to Twilight Cathedral Conscript Room": {
-                "vanilla target": "Twilight Cathedral Conscript Room"
+            "Twilight Cathedral South Wing Combat": {
+                "vanilla target": "Twilight Cathedral South Wing Combat",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Southernmost Room",
+        "entrances": {
+            "Twilight Cathedral Southernmost Room to Lava 1F": {
+                "vanilla target": "Twilight Cathedral Southernmost Lava Room 1F",
+                "entrance type": 1
             }
         },
         "locations": {
             "Twilight Cathedral South Wing Close to Red Crystal Chest": {
-                "ID": 1705,
+                "ID": 17004,
                 "vanilla item": "Health"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Southernmost Lava Room 1F",
+        "entrances": {
+            "Twilight Cathedral Southernmost Lava Room 1F to 2F": {
+                "vanilla target": "Twilight Cathedral Southernmost Lava Room 2F",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Southernmost Lava Room 2F",
+        "entrances": {
+            "Twilight Cathedral Southernmost Lava Room 2F to 1F": {
+                "vanilla target": "Twilight Cathedral Southernmost Lava Room 1F",
+                "entrance type": 1
             },
-            "Twilight Cathedral South Wing Rare Chest": {
-                "ID": 1706,
+            "Twilight Cathedral Southernmost Lava Room 2F to South Wing East Balcony": {
+                "vanilla target": "Twilight Cathedral South Wing East Balcony",
+                "entrance type": 2
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Southernmost Lava Room 2F Chest": {
+                "ID": 17005,
                 "vanilla item": "Empty Vessel"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing East Balcony",
+        "entrances": {
+            "Twilight Cathedral South Wing East Balcony to South Wing": {
+                "vanilla target": "Twilight Cathedral South Wing",
+                "entrance type": 1
             },
-            "Twilight Cathedral South Wing Map Chest": {
-                "ID": 1707,
+            "Twilight Cathedral South Wing East Balcony to West Balcony": {
+                "vanilla target": "Twilight Cathedral South Wing West Balcony",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing East Balcony to Main Hub South Balcony": {
+                "vanilla target": "Twilight Cathedral Main Hub South Balcony",
+                "entrance type": 2
+            }
+        },
+        "events": {
+            "Twilight Cathedral South Wing Drop Statue": {
+                "item": "Twilight Cathedral South Wing Drop Statue"
+            }
+        },
+        "locations": {
+            "Twilight Cathedral South Wing East Balcony Chest": {
+                "ID": 17006,
                 "vanilla item": "Map"
-            },
-            "Twilight Cathedral South Wing Main Gallery Chest": {
-                "ID": 1708,
-                "vanilla item": "Currency"
-            },
-            "Twilight Cathedral South Wing Hoardseeker Chest": {
-                "ID": 1709,
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing West Balcony",
+        "entrances": {
+            "Twilight Cathedral South Wing West Balcony to South Wing": {
+                "vanilla target": "Twilight Cathedral South Wing",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral South Wing West Balcony Chest": {
+                "ID": 17007,
                 "vanilla item": "Hoardseeker"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Main Hub South Balcony",
+        "entrances": {
+            "Twilight Cathedral South Balcony to Main Hub": {
+                "vanilla target": "Twilight Cathedral Main Hub",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Main Hub South Balcony Chest": {
+                "ID": 17008,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing Tunnel",
+        "entrances": {
+            "Twilight Cathedral Tunnel to South Wing": {
+                "vanilla target": "Twilight Cathedral South Wing",
+                "entrance type": 1
             },
+            "Twilight Cathedral South Wing Tunnel to Middle Area": {
+                "vanilla target": "Twilight Cathedral South Wing Tunnel Middle Area",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing Tunnel Middle Area",
+        "entrances": {
+            "Twilight Cathedral South Wing Middle Area to Tunnel": {
+                "vanilla target": "Twilight Cathedral South Wing Tunnel",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing Tunnel to 2B East Corridor": {
+                "vanilla target": "Twilight Cathedral South Wing 2B East Corridor",
+                "entrance type": 2
+            },
+            "Twilight Cathedral South Wing Tunnel Middle Area Combat": {
+                "vanilla target": "Twilight Cathedral South Wing Tunnel Middle Area Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
             "Twilight Cathedral South Wing Artifact": {
-                "ID": 1710,
+                "ID": 17009,
                 "vanilla item": "Soldier Artifact"
-            },
-            "Twilight Cathedral South Wing Beholder Key Chest": {
-                "ID": 1711,
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing 2B East Corridor",
+        "entrances": {
+            "Twilight Cathedral South Wing 2B East Corridor to East Room": {
+                "vanilla target": "Twilight Cathedral South Wing 2B East Room",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral South Wing 2B East Corridor Chest": {
+                "ID": 17010,
                 "vanilla item": "Twilight Cathedral Beholder Key"
             }
         }
     },
     {
+        "name": "Twilight Cathedral Conscript Room Door",
+        "entrances": {
+            "Twilight Cathedral Door to Conscript Room": {
+                "vanilla target": "Twilight Cathedral Conscript Room",
+                "entrance type": 2
+            }
+        }
+    },
+    {
         "name": "Twilight Cathedral Conscript Room",
+        "entrances": {
+            "Twilight Cathedral Conscript Room Combat": {
+                "vanilla target": "Twilight Cathedral Conscript Room Combat",
+                "entrance type": 2
+            }
+        },
         "events": {
-            "Twilight Cathedral Conscript Crystal Blade": {
-                "item": "Crystal Blade"
+            "Twilight Cathedral South Wing Crystal Blade": {
+                "item": "Twilight Cathedral South Wing Crystal Blade"
             }
         },
         "locations": {
             "Twilight Cathedral South Wing Conscript Room North Chest": {
-                "ID": 1712,
+                "ID": 17011,
                 "vanilla item": "Health"
             },
             "Twilight Cathedral South Wing Conscript Room South Chest": {
-                "ID": 1713,
+                "ID": 17012,
                 "vanilla item": "Currency"
             }
         }
@@ -117,169 +300,626 @@
     {
         "name": "Twilight Cathedral North Wing",
         "entrances": {
-            "Twilight Cathedral North Wing to Abyssal Chest Area": {
-                "vanilla target": "Twilight Cathedral Abyssal Chest Area"
+            "Twilight Cathedral North Wing to West Half of Northernmost Room 1F": {
+                "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
+                "entrance type": 1
             },
             "Twilight Cathedral North Wing to Boss Room": {
-                "vanilla target": "Twilight Cathedral Boss Room"
+                "vanilla target": "Twilight Cathedral Boss Room",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Wing Combat": {
+                "vanilla target": "Twilight Cathedral North Wing Combat",
+                "entrance type": 1
             }
         },
         "locations": {
-            "Twilight Cathedral North Wing Artifact": {
-                "ID": 1714,
-                "vanilla item": "Champion Artifact"
-            },
             "Twilight Cathedral North Wing Chest Under Crystal": {
-                "ID": 1715,
+                "ID": 17013,
                 "vanilla item": "Lifestone Shard"
             }
         }
     },
     {
-        "name": "Twilight Cathedral Abyssal Chest Area",
-        "locations": {
-            "Twilight Cathedral Abyssal Armor Chest": {
-                "ID": 1716,
-                "vanilla item": "Abyssal Armor Piece"
+        "name": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
+        "entrances": {
+            "Twilight Cathedral North Wing West Half of Northernmost Room 1F to 2F": {
+                "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 2F",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing West Half of Northernmost Room 2F",
+        "entrances": {
+            "Twilight Cathedral West Half of North Wing Northernmost Room 2F to 1F": {
+                "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
+                "entrance type": 1
             },
-            "Twilight Cathedral Below Abyssal Armor East Chest": {
-                "ID": 1717,
+            "Twilight Cathedral West Half of Northernmost Room 2F to North Wing 2F": {
+                "vanilla target": "Twilight Cathedral North Wing 2F NW Balcony",
+                "entrance type": 2
+            }
+        },
+        "locations": {
+            "Twilight Cathedral North Wing Artifact": {
+                "ID": 17014,
+                "vanilla item": "Champion Artifact"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing 2F NW Balcony",
+        "entrances": {
+            "Twilight Cathedral North Wing 2F NW Balcony to SW Balcony": {
+                "vanilla target": "Twilight Cathedral North Wing 2F SW Balcony",
+                "entrance type": 1
+            },
+            "Twilight Cathedral 2F NW Balcony to North Wing": {
+                "vanilla target": "Twilight Cathedral North Wing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing 2F SW Balcony",
+        "entrances": {
+            "Twilight Cathedral 2F SW Balcony to North Wing": {
+                "vanilla target": "Twilight Cathedral North Wing",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral North Wing Statue Drop": {
+                "item": "Twilight Cathedral North Wing Statue Drop"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing 2F East Balcony",
+        "entrances": {
+            "Twilight Cathedral North Wing East Balcony to East Half of Northernmost Room 2F": {
+                "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Wing East Balcony to Main Hub North Balcony": {
+                "vanilla target": "Twilight Cathedral Main Hub North Balcony",
+                "entrance type": 2
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
+        "entrances": {
+            "Twilight Cathedral North Wing East Half of Northernmost Room 2F to 1F": {
+                "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 1F",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Northernmost Room 2F Chest": {
+                "ID": 17015,
+                "vanilla item": "Abyssal Armor Piece"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing East Half of Northernmost Room 1F",
+        "entrances": {
+            "Twilight Cathedral North Wing East Half of Northernmost Room 1F to 2F": {
+                "vanilla target": "Twilight Cathedral North Wing East Half of Northernmost Room 2F",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Northernmost Room 1F East Chest": {
+                "ID": 17016,
                 "vanilla item": "Currency"
             },
-            "Twilight Cathedral Below Abyssal Armor North Chest": {
-                "ID": 1718,
+            "Twilight Cathedral Northernmost Room 1F North Chest": {
+                "ID": 17017,
                 "vanilla item": "Wrath Core"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Main Hub North Balcony",
+        "entrances": {
+            "Twilight Cathedral North Balcony to Main Hub": {
+                "vanilla target": "Twilight Cathedral Main Hub",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Main Hub North Balcony Bomb": {
+                "item": "Twilight Cathedral Main Hub North Balcony Bomb"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Tunnels to Chained Cube Area",
+        "entrances": {
+            "Twilight Cathedral Basement to Main Hub": {
+                "vanilla target": "Twilight Cathedral Main Hub",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Tunnels to Chained Cube Area": {
+                "vanilla target": "Twilight Cathedral Chained Cube Area",
+                "entrance type": 1
             }
         }
     },
     {
         "name": "Twilight Cathedral Chained Cube Area",
         "entrances": {
-            "Twilight Cathedral Chained Cube Area to Three Statues": {
-                "vanilla target": "Twilight Cathedral Three Statues"
+            "Twilight Cathedral Chained Cube Area to Basement Hub": {
+                "vanilla target": "Twilight Cathedral Basement Hub East Part",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Chained Cube Area Combat": {
+                "vanilla target": "Twilight Cathedral Chained Cube Area Combat",
+                "entrance type": 1
             }
         },
         "locations": {
             "Twilight Cathedral Chained Cube": {
-                "ID": 1719,
+                "ID": 17018,
                 "vanilla item": "Crossblade"
             },
             "Twilight Cathedral Chained Cube Room Chest": {
-                "ID": 1720,
+                "ID": 17019,
                 "vanilla item": "Health"
             }
         }
     },
     {
-        "name": "Twilight Cathedral Three Statues",
+        "name": "Twilight Cathedral Basement Hub East Part",
         "entrances": {
-            "Twilight Cathedral Three Statues to West Path": {
-                "vanilla target": "Twilight Cathedral West Blade Path"
+            "Twilight Cathedral Basement Hub East Part to South Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub South Part",
+                "entrance type": 1
             },
-            "Twilight Cathedral Three Statues to North Path": {
-                "vanilla target": "Twilight Cathedral North Blade Path"
+            "Twilight Cathedral Basement Hub East Part Combat": {
+                "vanilla target": "Twilight Cathedral Basement Hub East Part Combat",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Basement Hub Statue Risen": {
+                "item": "Twilight Cathedral Basement Hub Statue Risen"
             },
-            "Twilight Cathedral Three Statues to East Path": {
-                "vanilla target": "Twilight Cathedral East Blade Path"
+            "Twilight Cathedral Basement Hub Gates Opened": {
+                "item": "Twilight Cathedral Basement Hub Gates Opened"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Basement Hub South Part",
+        "entrances": {
+            "Twilight Cathedral Basement Hub South Part to East Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub East Part",
+                "entrance type": 1
             },
-            "Twilight Cathedral Three Statues to South Path": {
-                "vanilla target": "Twilight Cathedral South Blade Path"
+            "Twilight Cathedral Basement Hub South Part to West Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub West Part",
+                "entrance type": 2
             },
-            "Twilight Cathedral Three Statues to North Wing": {
-                "vanilla target": "Twilight Cathedral North Wing"
+            "Twilight Cathedral Basement Hub South Part to South Path": {
+                "vanilla target": "Twilight Cathedral South Blade Northern Platform",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Basement Hub Clear Statue": {
+                "item": "Twilight Cathedral Basement Hub Clear Statue"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Basement Hub West Part",
+        "entrances": {
+            "Twilight Cathedral Basement Hub West Part to North Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub North Part",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Basement Hub North Part",
+        "entrances": {
+            "Twilight Cathedral Basement Hub North Part to East Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub East Part",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Basement Hub North Part to Three Blades": {
+                "vanilla target": "Twilight Cathedral Three Blades",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Three Blades",
+        "entrances": {
+            "Twilight Cathedral Three Blades to Basement Hub North Part": {
+                "vanilla target": "Twilight Cathedral Basement Hub North Part",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Three Blades to West Path": {
+                "vanilla target": "Twilight Cathedral Bridge Room",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Three Blades to North Path": {
+                "vanilla target": "Twilight Cathedral North Blade Path",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Three Blades to East Path": {
+                "vanilla target": "Twilight Cathedral Three Blades East Room",
+                "entrance type": 1
             }
         },
         "locations": {
-            "Twilight Cathedral North of Three Statues Chest": {
-                "ID": 1721,
+            "Twilight Cathedral North of Three Blades Chest": {
+                "ID": 17020,
                 "vanilla item": "Health"
             }
         }
     },
     {
-        "name": "Twilight Cathedral West Blade Path",
+        "name": "Twilight Cathedral Bridge Room",
+        "entrances": {
+            "Twilight Cathedral Bridge Room to Lower Cogs": {
+                "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Bridge Room to Higher North Alcove": {
+                "vanilla target": "Twilight Cathedral Bridge Room Higher North Alcove",
+                "entrance type": 2
+            },
+            "Twilight Cathedral Bridge Room to Higher South Alcove": {
+                "vanilla target": "Twilight Cathedral Bridge Room Higher South Alcove",
+                "entrance type": 2
+            },
+            "Twilight Cathedral Bridge Room to West Path Crystal Blade": {
+                "vanilla target": "Twilight Cathedral Bridge Room West Path Crystal Blade",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Bridge Room Combat": {
+                "vanilla target": "Twilight Cathedral Bridge Room Combat",
+                "entrance type": 1
+            }
+        },
         "events": {
-            "Twilight Cathedral West Crystal Blade": {
-                "item": "West Crystal Blade"
+            "Twilight Cathedral Bridge Room Rotating Bridge": {
+                "item": "Twilight Cathedral Rotating Bridge"
+            },
+            "Twilight Cathedral Bridge Room Lava Flow Stopped": {
+                "item": "Twilight Cathedral Bridge Room Lava Flow Stopped"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Lower Cogs",
+        "entrances": {
+            "Twilight Cathedral Lower Cogs to Lower North Alcove": {
+                "vanilla target": "Twilight Cathedral Bridge Room Lower North Alcove",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Lower Cogs to Lower South Alcove": {
+                "vanilla target": "Twilight Cathedral Bridge Room Lower South Alcove",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Bridge Room Cogs Crystal Bombed": {
+                "item": "Twilight Cathedral Bridge Room Cogs Crystal Bombed"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Lower North Alcove",
+        "entrances": {
+            "Twilight Cathedral Lower North Alcove to Lower Cogs": {
+                "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
+                "entrance type": 1
             }
         },
         "locations": {
             "Twilight Cathedral Bridge Room Artifact": {
-                "ID": 1722,
+                "ID": 17021,
                 "vanilla item": "Soldier Artifact"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Lower South Alcove",
+        "entrances": {
+            "Twilight Cathedral Lower South Alcove to Lower Cogs": {
+                "vanilla target": "Twilight Cathedral Bridge Room Lower Cogs",
+                "entrance type": 1
             },
+            "Twilight Cathedral Lower South Alcove to Bridge Room": {
+                "vanilla target": "Twilight Cathedral Bridge Room",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Bridge Room Lower Bomb": {
+                "item": "Twilight Cathedral Bridge Room Lower Bomb"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Higher North Alcove",
+        "events": {
+            "Twilight Cathedral Bridge Room North Switch": {
+                "item": "Twilight Cathedral Bridge Room North Switch Risen"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Higher South Alcove",
+        "events": {
+            "Twilight Cathedral Bridge Room South Switch": {
+                "item": "Twilight Cathedral Bridge Room South Switch Risen"
+            },
+            "Twilight Cathedral Bridge Room Higher Bomb": {
+                "item": "Twilight Cathedral Bridge Room Higher Bomb"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room West Path Crystal Blade",
+        "events": {
+            "Twilight Cathedral West Crystal Blade": {
+                "item": "Twilight Cathedral West Crystal Blade"
+            }
+        },
+        "locations": {
             "Twilight Cathedral West Blade Room North Chest": {
-                "ID": 1723,
+                "ID": 17022,
                 "vanilla item": "Currency"
             },
             "Twilight Cathedral West Blade Room South Chest": {
-                "ID": 1724,
+                "ID": 17023,
                 "vanilla item": "Currency"
             }
         }
     },
     {
         "name": "Twilight Cathedral North Blade Path",
+        "entrances": {
+            "Twilight Cathedral North Blade Path Zip Line": {
+                "vanilla target": "Twilight Cathedral North Blade Platform Room",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Blade Platform Room",
+        "entrances": {
+            "Twilight Cathedral North Blade Platform Room to East Alcove": {
+                "vanilla target": "Twilight Cathedral North Blade Platform Room East Alcove",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Blade Platform Room Second Zip Line": {
+                "vanilla target": "Twilight Cathedral North Crystal Blade",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Blade Platform Room Combat": {
+                "vanilla target": "Twilight Cathedral North Blade Platform Room Combat",
+                "entrance type": 1
+            }
+        },
         "events": {
-            "Twilight Cathedral North Crystal Blade": {
-                "item": "North Crystal Blade"
+            "Twilight Cathedral North Blade Crank": {
+                "item": "Twilight Cathedral North Blade Crank"
+            },
+            "Twilight Cathedral North Blade SE Switch": {
+                "item": "Twilight Cathedral North Blade SE Switch"
+            },
+            "Twilight Cathedral North Blade SW Switch": {
+                "item": "Twilight Cathedral North Blade SW Switch"
+            },
+            "Twilight Cathedral North Blade West Switch": {
+                "item": "Twilight Cathedral North Blade West Switch"
+            },
+            "Twilight Cathedral North Blade Bomb": {
+                "item": "Twilight Cathedral North Blade Bomb"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Blade Platform Room East Alcove",
+        "entrances": {
+            "Twilight Cathedral North Blade East Alcove to Platform Room": {
+                "vanilla target": "Twilight Cathedral North Blade Platform Room",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral North Blade East Switch": {
+                "item": "Twilight Cathedral North Blade East Switch"
             }
         },
         "locations": {
-            "Twilight Cathedral North Blade Path Platform Room Chest": {
-                "ID": 1725,
+            "Twilight Cathedral North Blade Path Platform Room East Alcove Chest": {
+                "ID": 17024,
                 "vanilla item": "Currency"
             }
         }
     },
     {
-        "name": "Twilight Cathedral East Blade Path",
+        "name": "Twilight Cathedral North Crystal Blade",
+        "entrances": {
+            "Twilight Cathedral North Crystal Blade to Platform Room": {
+                "vanilla target": "Twilight Cathedral North Blade Platform Room",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral North Crystal Blade": {
+                "item": "Twilight Cathedral North Crystal Blade"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Three Blades East Room",
+        "entrances": {
+            "Twilight Cathedral Three Blades East Room Combat": {
+                "vanilla target": "Twilight Cathedral Three Blades East Room Combat",
+                "entrance type": 1
+            }
+        },
         "locations": {
-            "Twilight Cathedral Three Blades East Path East Chest": {
-                "ID": 1726,
+            "Twilight Cathedral Three Blades East Room East Chest": {
+                "ID": 17025,
                 "vanilla item": "Twilight Cathedral Beholder Key"
             },
-            "Twilight Cathedral Three Blades East Path North Chest": {
-                "ID": 1727,
+            "Twilight Cathedral Three Blades East Room North Chest": {
+                "ID": 17026,
                 "vanilla item": "Wrath Shard"
             }
         }
     },
     {
-        "name": "Twilight Cathedral South Blade Path",
+        "name": "Twilight Cathedral South Blade Northern Platform",
         "entrances": {
-            "Twilight Cathedral Jailer": {
-                "vanilla target": "Jailer"
+            "Twilight Cathedral South Blade Northern to Western Platform": {
+                "vanilla target": "Twilight Cathedral South Blade Western Platform",
+                "entrance type": 2
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Blade Western Platform",
+        "entrances": {
+            "Twilight Cathedral South Blade Western Platform to West Room": {
+                "vanilla target": "Twilight Cathedral 2B South Blade West Room",
+                "entrance type": 2
+            },
+            "Twilight Cathedral South Blade Western to Eastern Platform": {
+                "vanilla target": "Twilight Cathedral South Wing 2B East Corridor",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Blade Western Platform Combat": {
+                "vanilla target": "Twilight Cathedral South Blade Western Platform Combat",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral South Blade Cranks": {
+                "item": "Twilight Cathedral South Blade Cranks"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 2B South Blade West Room",
+        "entrances": {
+            "Twilight Cathedral 2B South Blade West Room to 3B": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room",
+                "entrance type": 2
+            },
+            "Twilight Cathedral 2B South Blade West Room Combat": {
+                "vanilla target": "Twilight Cathedral 2B South Blade West Room Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral 2B South Blade West Room Chest": {
+                "ID": 17027,
+                "vanilla item": "Health"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room",
+        "entrances": {
+            "Twilight Cathedral 3B South Blade West Room to South Alcove": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room South Alcove",
+                "entrance type": 1
+            },
+            "Twilight Cathedral 3B South Blade West Room to East Alcove": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room East Alcove",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral 3B South Blade West Room Bomb": {
+                "item": "Twilight Cathedral 3B South Blade West Room Bomb"
+            }
+        },
+        "locations": {
+            "Twilight Cathedral Secret Chest Light 8 Torches": {
+                "ID": 17028,
+                "vanilla item": "Bloodthirst"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room South Alcove",
+        "entrances": {
+            "Twilight Cathedral 3B South Blade West Room South Alcove to North Alcove": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room North Alcove",
+                "entrance type": 2
+            },
+            "Twilight Cathedral 3B South Blade West Room South Alcove Combat": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room South Alcove Combat",
+                "entrance type": 1
+            }
+        },
+        "locations": {
+            "Twilight Cathedral 3B South Blade West Room South Alcove Chest": {
+                "ID": 17029,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room North Alcove",
+        "entrances": {
+            "Twilight Cathedral 3B South Blade West Room North Alcove Combat": {
+                "vanilla target": "Twilight Cathedral 3B South Blade West Room North Alcove Combat",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral 3B South Blade West Room North Alcove Crank": {
+                "item": "Twilight Cathedral 3B South Blade West Room North Alcove Crank"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room East Alcove",
+        "events": {
+            "Twilight Cathedral 3B South Blade West Room East Alcove Crank": {
+                "item": "Twilight Cathedral 3B South Blade West Room East Alcove Crank"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing 2B East Room",
+        "entrances": {
+            "Twilight Cathedral South Wing 2B East Room to East Corridor": {
+                "vanilla target": "Twilight Cathedral South Wing 2B East Corridor",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing 2B East Room Combat": {
+                "vanilla target": "Twilight Cathedral South Wing 2B East Room Combat",
+                "entrance type": 1
             }
         },
         "events": {
             "Twilight Cathedral South Crystal Blade": {
-                "item": "South Crystal Blade"
+                "item": "Twilight Cathedral South Crystal Blade"
             }
         },
         "locations": {
-            "Twilight Cathedral Jailer Room Chest": {
-                "ID": 1729,
-                "vanilla item": "Health"
-            },
-            "Twilight Cathedral Rot Mauler Room Chest": {
-                "ID": 1730,
-                "vanilla item": "Currency"
-            },
-            "Twilight Cathedral Secret Chest Light 8 Torches": {
-                "ID": 1731,
-                "vanilla item": "Bloodthirst"
-            },
-            "Twilight Cathedral South Path Chest before Final Room": {
-                "ID": 1732,
-                "vanilla item": "Currency"
-            },
             "Twilight Cathedral South Blade Room North Chest": {
-                "ID": 1733,
+                "ID": 17030,
                 "vanilla item": "Wrath"
             },
             "Twilight Cathedral South Blade Room South Chest": {
-                "ID": 1734,
+                "ID": 17031,
                 "vanilla item": "Health"
             }
         }
@@ -290,6 +930,236 @@
             "Twilight Cathedral Tiamat": {
                 "vanilla target": "Tiamat",
                 "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Exterior Main Area Combat",
+        "entrances": {
+            "Twilight Cathedral Exterior Main Area Duskwing": {
+                "vanilla target": "Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Exterior North Edge Combat",
+        "entrances": {
+            "Twilight Cathedral Wicked K": {
+                "vanilla target": "Twilight Cathedral Wicked K",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Main Hub Combat",
+        "entrances": {
+            "Twilight Cathedral Main Hub Duskwing": {
+                "vanilla target": "Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing Combat",
+        "entrances": {
+            "Twilight Cathedral South Wing to Conscript Room": {
+                "vanilla target": "Twilight Cathedral Conscript Room Door",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing to Southernmost Room": {
+                "vanilla target": "Twilight Cathedral Southernmost Room",
+                "entrance type": 2
+            },
+            "Twilight Cathedral South Wing to Tunnel": {
+                "vanilla target": "Twilight Cathedral South Wing Tunnel",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing Duskwing": {
+                "vanilla target": "Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing Tunnel Middle Area Combat",
+        "entrances": {
+            "Twilight Cathedral South Wing Tunnel Middle Area Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Conscript Room Combat",
+        "entrances": {
+            "Twilight Cathedral Conscript Room Crystal Conscript": {
+                "vanilla target": "Crystal Conscript",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Wing Combat",
+        "entrances": {
+            "Twilight Cathedral North Wing to West Half of Northernmost Room": {
+                "vanilla target": "Twilight Cathedral North Wing West Half of Northernmost Room 1F",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Wing to 2F East Balcony": {
+                "vanilla target": "Twilight Cathedral North Wing 2F East Balcony",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Wing Crystal Conscript": {
+                "vanilla target": "Crystal Conscript",
+                "entrance type": 1
+            },
+            "Twilight Cathedral North Wing Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral North Wing Crystal Blade": {
+                "item": "Twilight Cathedral North Wing Crystal Blade"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Chained Cube Area Combat",
+        "entrances": {
+            "Twilight Cathedral Chained Cube Area Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Chained Cube Area Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Twilight Cathedral Chained Cube Area Rot Mauler": {
+                "vanilla target": "Rot Mauler",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Cube Chained Area Gauntlet": {
+                "item": "Twilight Cathedral Cube Chained Area Gauntlet"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Basement Hub East Part Combat",
+        "entrances": {
+            "Twilight Cathedral Basement Hub Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Bridge Room Combat",
+        "entrances": {
+            "Twilight Cathedral Bridge Room Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral North Blade Platform Room Combat",
+        "entrances": {
+            "Twilight Cathedral North Blade Platform Room Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral Three Blades East Room Combat",
+        "entrances": {
+            "Twilight Cathedral Three Blades East Room Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral Three Blades East Room Gauntlet": {
+                "item": "Twilight Cathedral Three Blades East Room Gauntlet"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 2B South Blade West Room Combat",
+        "entrances": {
+            "Twilight Cathedral 2B South Blade West Room Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Twilight Cathedral 2B South Blade West Room Jailer": {
+                "vanilla target": "Jailer",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral 2B South Blade West Room Gauntlet": {
+                "item": "Twilight Cathedral 2B South Blade West Room Gauntlet"
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room South Alcove Combat",
+        "entrances": {
+            "Twilight Cathedral 3B South Blade West Room South Alcove Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Twilight Cathedral 3B South Blade West Room South Alcove Rot Mauler": {
+                "vanilla target": "Rot Mauler",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral 3B South Blade West Room North Alcove Combat",
+        "entrances": {
+            "Twilight Cathedral 3B South Blade West Room North Alcove Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Blade Western Platform Combat",
+        "entrances": {
+            "Twilight Cathedral South Blade Western Platform Hellfire Duskwing": {
+                "vanilla target": "Hellfire Duskwing",
+                "entrance type": 1
+            }
+        }
+    },
+    {
+        "name": "Twilight Cathedral South Wing 2B East Room Combat",
+        "entrances": {
+            "Twilight Cathedral South Wing 2B East Room Undead": {
+                "vanilla target": "Undead",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing 2B East Room Crystal Conscript": {
+                "vanilla target": "Crystal Conscript",
+                "entrance type": 1
+            },
+            "Twilight Cathedral South Wing 2B East Room Rot Mauler": {
+                "vanilla target": "Rot Mauler",
+                "entrance type": 1
+            }
+        },
+        "events": {
+            "Twilight Cathedral South Wing 2B East Room Gauntlet": {
+                "item": "Twilight Cathedral South Wing 2B East Room Gauntlet"
             }
         }
     }

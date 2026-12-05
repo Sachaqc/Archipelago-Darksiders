@@ -473,10 +473,6 @@
                 "vanilla target": "Shadowcaster",
                 "entrance type": 1
             },
-            "Temp Hellfire Duskwing": {
-                "vanilla target": "Hellfire Duskwing",
-                "entrance type": 1
-            },
             "Temp Fallen Duskwing": {
                 "vanilla target": "Fallen Duskwing",
                 "entrance type": 1
@@ -521,20 +517,12 @@
                 "vanilla target": "Undead Lord",
                 "entrance type": 1
             },
-            "Temp Crystal Conscript": {
-                "vanilla target": "Crystal Conscript",
-                "entrance type": 1
-            },
             "Temp Conscript": {
                 "vanilla target": "Conscript",
                 "entrance type": 1
             },
             "Temp Ravenous": {
                 "vanilla target": "Ravenous",
-                "entrance type": 1
-            },
-            "Temp Rot Mauler": {
-                "vanilla target": "Rot Mauler",
                 "entrance type": 1
             },
             "Temp Wraith Scout": {
