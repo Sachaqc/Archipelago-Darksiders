@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from BaseClasses import Entrance, EntranceType, Region
+from BaseClasses import Entrance, Region
 
 from .Utils import json_read
 
@@ -25,12 +25,7 @@ def create_entrances_from_json(world: DSWorld, filename) -> None:
         if "entrances" in region_data :
             this_region = world.get_region(region)
             for entrance_name, entrance_data in region_data.get("entrances").items() :
-                entrance_type: int
-                if entrance_data.get("entrance type") and entrance_data.get("entrance type") == 2:
-                    entrance_type = EntranceType.TWO_WAY
-                else:
-                    entrance_type = EntranceType.ONE_WAY
-                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region, randomization_type = entrance_type)
+                new_entrance = Entrance(world.player, name = entrance_name, parent = this_region)
                 this_region.exits.append(new_entrance)
                 new_target = world.get_region(entrance_data.get("vanilla target"))
                 new_entrance.connect(new_target)

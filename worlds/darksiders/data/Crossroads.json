@@ -1,43 +1,36 @@
 {
     "Crossroads Main Area": {
         "entrances": {
-            "Crossroads Main Area Combat": {
-                "vanilla target": "Crossroads Main Area Combat",
-                "entrance type": 1
-            },
             "Crossroads to Library": {
-                "vanilla target": "Library Entrance",
-                "entrance type": 1
+                "vanilla target": "Library Entrance"
             },
             "Crossroads Main Area to South Crater": {
-                "vanilla target": "Crossroads South Crater",
-                "entrance type": 1
+                "vanilla target": "Crossroads South Crater"
             },
             "Crossroads Main Area to Subway Station": {
-                "vanilla target": "Crossroads Subway Station",
-                "entrance type": 2
-            },
-            "Crossroads Main Area to Behind Crystal Wall": {
-                "vanilla target": "Crossroads Behind Crystal Wall",
-                "entrance type": 2
+                "vanilla target": "Crossroads Subway Station"
             },
             "Crossroads Main Area to East Crater": {
-                "vanilla target": "Crossroads East Crater",
-                "entrance type": 1
+                "vanilla target": "Crossroads East Crater"
             },
             "Crossroads Main Area to Seraphim Hotel Canopy": {
-                "vanilla target": "Crossroads Seraphim Hotel Canopy",
-                "entrance type": 2
+                "vanilla target": "Crossroads Seraphim Hotel Canopy"
             },
             "Crossroads to Vulgrim": {
                 "vanilla target": "Vulgrim"
             },
+            "Crossroads Main Area Combat": {
+                "vanilla target": "Crossroads Main Area Combat"
             }
         },
         "locations": {
             "Crossroads West of Library Chest": {
                 "ID": 6000,
                 "vanilla item": "Health"
+            },
+            "Crossroads Chest Behind Crystall Wall": {
+                "ID": 6010,
+                "vanilla item": "Hellfire"
             },
             "Crossroads North Building Chest": {
                 "ID": 6001,
@@ -61,31 +54,10 @@
             }
         }
     },
-    "Crossroads Main Area Combat": {
-        "entrances": {
-            "Crossroads to Crow": {
-                "vanilla target": "Crow",
-                "entrance type": 1
-            },
-            "Crossroads to Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
-            },
-            "Crossroads to Phantom Guard": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
-            },
-            "Crossroads to Gholen": {
-                "vanilla target": "Gholen",
-                "entrance type": 1
-            }
-        }
-    },
     "Crossroads South Crater": {
         "entrances": {
             "Crossroads South Crater to Main Area": {
-                "vanilla target": "Crossroads Main Area",
-                "entrance type": 1
+                "vanilla target": "Crossroads Main Area"
             }
         },
         "locations": {
@@ -100,29 +72,34 @@
     },
     "Crossroads Subway Station": {
         "entrances": {
+            "Crossroads Subway Station to Main Area": {
+                "vanilla target": "Crossroads Main Area"
+            },
             "Crossroads Subway Station to Demonic Growth": {
-                "vanilla target": "Crossroads Demonic Growth",
-                "entrance type": 1
+                "vanilla target": "Crossroads Demonic Growth"
             },
             "Crossroads Subway Station to Underground Lake": {
-                "vanilla target": "Crossroads Underground Lake",
-                "entrance type": 1
+                "vanilla target": "Crossroads Underground Lake"
             }
         }
     },
     "Crossroads Demonic Growth": {
         "entrances": {
+            "Crossroads Demonic Growth to Subway Station": {
+                "vanilla target": "Crossroads Subway Station"
+            },
             "Crossroads Demonic Growth to Subway Station's End": {
-                "vanilla target": "Crossroads Subway Station's End",
-                "entrance type": 1
+                "vanilla target": "Crossroads Subway Station's End"
             }
         }
     },
     "Crossroads Subway Station's End": {
         "entrances": {
+            "Crossroads Subway Station's End to Demonic Growth": {
+                "vanilla target": "Crossroads Demonic Growth"
+            },
             "Crossroads Subway Station's End to Underground Lake": {
-                "vanilla target": "Crossroads Underground Lake",
-                "entrance type": 1
+                "vanilla target": "Crossroads Underground Lake"
             }
         },
         "locations": {
@@ -135,8 +112,7 @@
     "Crossroads Underground Lake": {
         "entrances": {
             "Crossroads Underground Lake to Subway Station": {
-                "vanilla target": "Crossroads Subway Station",
-                "entrance type": 1
+                "vanilla target": "Crossroads Subway Station"
             }
         },
         "locations": {
@@ -146,19 +122,10 @@
             }
         }
     },
-    "Crossroads Behind Crystal Wall": {
-        "locations": {
-            "Crossroads Chest Behind Crystall Wall": {
-                "ID": 6010,
-                "vanilla item": "Hellfire"
-            }
-        }
-    },
     "Crossroads East Crater": {
         "entrances": {
             "Crossroads East Crater to Main Area": {
-                "vanilla target": "Crossroads Main Area",
-                "entrance type": 1
+                "vanilla target": "Crossroads Main Area"
             }
         },
         "locations": {
@@ -169,6 +136,11 @@
         }
     },
     "Crossroads Seraphim Hotel Canopy": {
+        "entrances": {
+            "Crossroads Seraphim Hotel Canopy to Main Area": {
+                "vanilla target": "Crossroads Main Area"
+            }
+        },
         "events": {
             "Crossroads Armageddon Anvil": {
                 "item": "Armageddon Anvil"
@@ -178,6 +150,22 @@
             "Crossroads Armageddon Blade Shard": {
                 "ID": 6012,
                 "vanilla item": "Armageddon Blade Shard"
+            }
+        }
+    },
+    "Crossroads Main Area Combat": {
+        "entrances": {
+            "Crossroads to Crow": {
+                "vanilla target": "Crow"
+            },
+            "Crossroads to Wicked": {
+                "vanilla target": "Wicked"
+            },
+            "Crossroads to Phantom Guard": {
+                "vanilla target": "Phantom Guard"
+            },
+            "Crossroads to Gholen": {
+                "vanilla target": "Gholen"
             }
         }
     }

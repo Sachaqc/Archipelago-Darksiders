@@ -1,37 +1,32 @@
 {
     "Scalding Gallow Main Area": {
         "entrances": {
+            "Scalding Gallow to Library": {
+                "vanilla target": "Library North of Collapsed Floor"
+            },
             "Scalding Gallow Main Area to 2nd Floor Near Library": {
-                "vanilla target": "Scalding Gallow 2nd Floor Near Library",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow 2nd Floor Near Library"
             },
             "Scalding Gallow Main Area to Up the Bombable Pillar": {
-                "vanilla target": "Scalding Gallow Up the Bombable Pillar",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Up the Bombable Pillar"
             },
             "Scalding Gallow Main Area to Mini Boss": {
-                "vanilla target": "Scalding Gallow Mini Boss",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Mini Boss"
             },
             "Scalding Gallow Main Area to East Platform": {
-                "vanilla target": "Scalding Gallow East Platform",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow East Platform"
             },
             "Scalding Gallow Main Area to Above Vulgrim": {
-                "vanilla target": "Scalding Gallow Above Vulgrim",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Above Vulgrim"
             },
             "Scalding Gallow Main Area to Under Samael's Prison": {
-                "vanilla target": "Scalding Gallow Under Samael's Prison",
-                "entrance type": 2
+                "vanilla target": "Scalding Gallow Under Samael's Prison"
             },
             "Scalding Gallow Main Area to Black Throne": {
-                "vanilla target": "Black Throne Central Hub",
-                "entrance type": 1
+                "vanilla target": "Black Throne Central Hub"
             },
             "Scalding Gallow Main Area to Drowned Pass": {
-                "vanilla target": "Drowned Pass Access Tunnel",
-                "entrance type": 1
+                "vanilla target": "Drowned Pass Access Tunnel"
             },
             "Scalding Gallow Main Area to Dry Road": {
                 "vanilla target": "Dry Road Access Tunnel 1"
@@ -40,8 +35,7 @@
                 "vanilla target": "Vulgrim"
             },
             "Scalding Gallow Main Area Combat": {
-                "vanilla target": "Scalding Gallow Main Area Combat",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area Combat"
             }
         },
         "locations": {
@@ -58,8 +52,7 @@
     "Scalding Gallow 2nd Floor Near Library": {
         "entrances": {
             "Scalding Gallow 2nd Floor Near Library to Main Area": {
-                "vanilla target": "Scalding Gallow Main Area",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area"
             }
         },
         "locations": {
@@ -72,8 +65,7 @@
     "Scalding Gallow Up the Bombable Pillar": {
         "entrances": {
             "Scalding Gallow Up the Bombable Pillar to Main Area": {
-                "vanilla target": "Scalding Gallow Main Area",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area"
             }
         },
         "locations": {
@@ -86,24 +78,20 @@
     "Scalding Gallow Mini Boss": {
         "entrances": {
             "Scalding Gallow Mini Boss to Phantom Guard": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Phantom Guard"
             },
             "Scalding Gallow Phantom General": {
-                "vanilla target": "Phantom General",
-                "entrance type": 1
+                "vanilla target": "Phantom General"
             },
             "Scalding Gallow Mini Boss to Samael's Prison": {
-                "vanilla target": "Scalding Gallow Samael's Prison",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Samael's Prison"
             }
         }
     },
     "Scalding Gallow Samael's Prison": {
         "entrances": {
             "Scalding Gallow Samael's Prison to Main Area": {
-                "vanilla target": "Scalding Gallow Main Area",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area"
             }
         },
         "locations": {
@@ -130,21 +118,21 @@
     },
     "Scalding Gallow East Platform": {
         "entrances": {
+            "Scalding Gallow East Platform to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area"
+            },
             "Scalding East Platform to Choking Grounds": {
-                "vanilla target": "Choking Grounds Access Tunnel Lower Area",
-                "entrance type": 1
+                "vanilla target": "Choking Grounds Access Tunnel Lower Area"
             },
             "Scalding East Platform Combat": {
-                "vanilla target": "Scalding Gallow East Platform Combat",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow East Platform Combat"
             }
         }
     },
     "Scalding Gallow Above Vulgrim": {
         "entrances": {
             "Scalding Gallow Above Vulgrim to Main Area": {
-                "vanilla target": "Scalding Gallow Main Area",
-                "entrance type": 1
+                "vanilla target": "Scalding Gallow Main Area"
             }
         },
         "locations": {
@@ -155,6 +143,11 @@
         }
     },
     "Scalding Gallow Under Samael's Prison": {
+        "entrances": {
+            "Scalding Gallow Under Samael's Prison to Main Area": {
+                "vanilla target": "Scalding Gallow Main Area"
+            }
+        },
         "locations": {
             "Scalding Gallow Under Central Platform Chest": {
                 "ID": 15010,
@@ -165,32 +158,26 @@
     "Scalding Gallow Main Area Combat": {
         "entrances": {
             "Scalding Gallow to Crow": {
-                "vanilla target": "Crow",
-                "entrance type": 1
+                "vanilla target": "Crow"
             },
             "Scalding Gallow Main Area to Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             },
             "Scalding Gallow to Minion": {
-                "vanilla target": "Minion",
-                "entrance type": 1
+                "vanilla target": "Minion"
             },
             "Scalding Gallow to Phantom Guard": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Phantom Guard"
             }
         }
     },
     "Scalding Gallow East Platform Combat": {
         "entrances": {
             "Scalding Gallow East Platform to Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             },
             "Scalding Gallow to Fleshburster": {
-                "vanilla target": "Fleshburster",
-                "entrance type": 1
+                "vanilla target": "Fleshburster"
             }
         }
     }

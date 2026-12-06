@@ -393,116 +393,79 @@
     "Temp Region": {
         "entrances": {
             "Temp Light Angel": {
-                "vanilla target": "Light Angel",
-                "entrance type": 1
+                "vanilla target": "Light Angel"
             },
             "Temp Angel Champion": {
-                "vanilla target": "Angel Champion",
-                "entrance type": 1
+                "vanilla target": "Angel Champion"
             },
             "Temp Fallen Angel": {
-                "vanilla target": "Fallen Angel",
-                "entrance type": 1
+                "vanilla target": "Fallen Angel"
             },
             "Temp Ashworm": {
-                "vanilla target": "Ashworm",
-                "entrance type": 1
+                "vanilla target": "Ashworm"
             },
             "Temp Ashworm Baby": {
-                "vanilla target": "Ashworm Baby",
-                "entrance type": 1
+                "vanilla target": "Ashworm Baby"
             },
             "Temp Abyssal Rider": {
-                "vanilla target": "Abyssal Rider",
-                "entrance type": 1
+                "vanilla target": "Abyssal Rider"
             },
             "Temp Broodling": {
-                "vanilla target": "Broodling",
-                "entrance type": 1
+                "vanilla target": "Broodling"
             },
             "Temp Loom Warden": {
-                "vanilla target": "Loom Warden",
-                "entrance type": 1
+                "vanilla target": "Loom Warden"
             },
             "Temp Caster": {
-                "vanilla target": "Caster",
-                "entrance type": 1
+                "vanilla target": "Caster"
             },
             "Temp Shadowcaster": {
-                "vanilla target": "Shadowcaster",
-                "entrance type": 1
+                "vanilla target": "Shadowcaster"
             },
             "Temp Fallen Duskwing": {
-                "vanilla target": "Fallen Duskwing",
-                "entrance type": 1
+                "vanilla target": "Fallen Duskwing"
             },
             "Temp Earthcracker": {
-                "vanilla target": "Earthcracker",
-                "entrance type": 1
+                "vanilla target": "Earthcracker"
             },
             "Temp Minion Flamecaller": {
-                "vanilla target": "Minion Flamecaller",
-                "entrance type": 1
+                "vanilla target": "Minion Flamecaller"
             },
             "Temp Minion Goreclaw": {
-                "vanilla target": "Minion Goreclaw",
-                "entrance type": 1
-            },
-            "Temp Armored Phantom Guard": {
-                "vanilla target": "Armored Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Minion Goreclaw"
             },
             "Temp Azure Grappleclaw": {
-                "vanilla target": "Azure Grappleclaw",
-                "entrance type": 1
+                "vanilla target": "Azure Grappleclaw"
             },
             "Temp Rage Grappleclaw": {
-                "vanilla target": "Rage Grappleclaw",
-                "entrance type": 1
+                "vanilla target": "Rage Grappleclaw"
             },
             "Temp Locust": {
-                "vanilla target": "Locust",
-                "entrance type": 1
+                "vanilla target": "Locust"
             },
             "Temp Stinger": {
-                "vanilla target": "Stinger",
-                "entrance type": 1
+                "vanilla target": "Stinger"
             },
             "Temp Redtip": {
-                "vanilla target": "Redtip",
-                "entrance type": 1
+                "vanilla target": "Redtip"
             },
             "Temp Undead Lord": {
-                "vanilla target": "Undead Lord",
-                "entrance type": 1
+                "vanilla target": "Undead Lord"
             },
             "Temp Conscript": {
-                "vanilla target": "Conscript",
-                "entrance type": 1
-            },
-            "Temp Ravenous": {
-                "vanilla target": "Ravenous",
-                "entrance type": 1
+                "vanilla target": "Conscript"
             },
             "Temp Wraith Scout": {
-                "vanilla target": "Wraith Scout",
-                "entrance type": 1
+                "vanilla target": "Wraith Scout"
             },
             "Temp Wraith Soldier": {
-                "vanilla target": "Wraith Soldier",
-                "entrance type": 1
-            },
-            "Temp Deep Lurker": {
-                "vanilla target": "Deep Lurker",
-                "entrance type": 1
+                "vanilla target": "Wraith Soldier"
             },
             "Temp Phantom Champion": {
-                "vanilla target": "Phantom Champion",
-                "entrance type": 1
+                "vanilla target": "Phantom Champion"
             },
             "Temp Phantom Grenadier": {
-                "vanilla target": "Phantom Grenadier",
-                "entrance type": 1
+                "vanilla target": "Phantom Grenadier"
             }
         }
     }

@@ -1,6 +1,9 @@
 {
     "Dry Road Access Tunnel 1": {
         "entrances": {
+            "Dry Road Access Tunnel 1 to Scalding Gallow": {
+                "vanilla target": "Scalding Gallow Main Area"
+            },
             "Dry Road Access Tunnel 1 to 2": {
                 "vanilla target": "Dry Road Access Tunnel 2"
             }

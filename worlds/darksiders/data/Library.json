@@ -2,8 +2,7 @@
     "Library Entrance": {
         "entrances": {
             "Library Entrance to South of Collapsed Floor": {
-                "vanilla target": "Library South of Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library South of Collapsed Floor"
             }
         },
         "locations": {
@@ -16,20 +15,16 @@
     "Library South of Collapsed Floor": {
         "entrances": {
             "Library South of Collapsed Floor to Entrance": {
-                "vanilla target": "Library Entrance",
-                "entrance type": 1
+                "vanilla target": "Library Entrance"
             },
             "Library South of Collapsed Floor to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             },
             "Library South of Collapsed Floor to East Elevated Walkway": {
-                "vanilla target": "Library East Elevated Walkway",
-                "entrance type": 1
+                "vanilla target": "Library East Elevated Walkway"
             },
             "Library South of Collapsed Floor Combat": {
-                "vanilla target": "Library Combat",
-                "entrance type": 1
+                "vanilla target": "Library Combat"
             }
         },
         "locations": {
@@ -42,36 +37,29 @@
     "Library Collapsed Floor": {
         "entrances": {
             "Library Collapsed Floor to South of Collapsed Floor": {
-                "vanilla target": "Library Entrance",
-                "entrance type": 1
+                "vanilla target": "Library South of Collapsed Floor"
             },
             "Library Collapsed Floor to North of Collapsed Floor": {
-                "vanilla target": "Library North of Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library North of Collapsed Floor"
             },
             "Library Collapsed Floor to Submarine Cave": {
-                "vanilla target": "Library Submarine Cave",
-                "entrance type": 1
+                "vanilla target": "Library Submarine Cave"
             },
             "Library Collapsed Floor Combat": {
-                "vanilla target": "Library Combat",
-                "entrance type": 1
+                "vanilla target": "Library Combat"
             }
         }
     },
     "Library North of Collapsed Floor": {
         "entrances": {
             "Library North of Collapsed Floor to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             },
             "Library to Scalding Gallow": {
-                "vanilla target": "Scalding Gallow Main Area",
-                "entrance type": 2
+                "vanilla target": "Scalding Gallow Main Area"
             },
             "Library North of Collapsed Floor Combat": {
-                "vanilla target": "Library Combat",
-                "entrance type": 1
+                "vanilla target": "Library Combat"
             }
         },
         "locations": {
@@ -84,8 +72,7 @@
     "Library Submarine Cave": {
         "entrances": {
             "Library Submarine Cave to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             }
         },
         "locations": {
@@ -98,28 +85,26 @@
     "Library East Elevated Walkway": {
         "entrances": {
             "Library East Elevated Walkway to South of Collapsed Floor": {
-                "vanilla target": "Library South of Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library South of Collapsed Floor"
             },
             "Library East Elevated Walkway to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             },
             "Library East Elevated Walkway to West Elevated Walkway": {
-                "vanilla target": "Library West Elevated Walkway",
-                "entrance type": 1
+                "vanilla target": "Library West Elevated Walkway"
             },
             "Library East Elevated Walkway to North Elevated Walkway": {
-                "vanilla target": "Library North Elevated Walkway",
-                "entrance type": 2
+                "vanilla target": "Library North Elevated Walkway"
             }
         }
     },
     "Library West Elevated Walkway": {
         "entrances": {
+            "Library West Elevated Walkway to East Elevated Walkway": {
+                "vanilla target": "Library East Elevated Walkway"
+            },
             "Library West Elevated Walkway to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             }
         },
         "locations": {
@@ -131,13 +116,14 @@
     },
     "Library North Elevated Walkway": {
         "entrances": {
+            "Library North Elevated Walkway to East Elevated Walkway": {
+                "vanilla target": "Library East Elevated Walkway"
+            },
             "Library North Elevated Walkway to Collapsed Floor": {
-                "vanilla target": "Library Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library Collapsed Floor"
             },
             "Library North Elevated Walkway to North of Collapsed Floor": {
-                "vanilla target": "Library North of Collapsed Floor",
-                "entrance type": 1
+                "vanilla target": "Library North of Collapsed Floor"
             }
         },
         "locations": {
@@ -150,12 +136,10 @@
     "Library Combat": {
         "entrances": {
             "Library to Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             },
             "Library to Fleshburster": {
-                "vanilla target": "Fleshburster",
-                "entrance type": 1
+                "vanilla target": "Fleshburster"
             }
         }
     }
