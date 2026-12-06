@@ -108,13 +108,8 @@
                 "vanilla target": "Broken Stairs Access Tunnel 1",
                 "entrance type": 1
             },
-            "Choking Grounds to Serpent Holes": {
-                "vanilla target": "Serpent Holes",
-                "entrance type": 1
-            },
-            "Choking Grounds to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop",
-                "entrance type": 1
+            "Choking Grounds to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Choking Grounds Combat": {
                 "vanilla target": "Choking Grounds Combat",

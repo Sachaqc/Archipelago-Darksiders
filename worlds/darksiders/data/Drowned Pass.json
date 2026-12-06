@@ -4,11 +4,7 @@
             "Drowned Pass Access Tunnel to Drowned Pass": {
                 "vanilla target": "Drowned Pass"
             },
-            "Drowned Pass Access Tunnel to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
             },
-            "Drowned Pass Access Tunnel to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
             }
         },
         "locations": {
@@ -30,6 +26,9 @@
         "entrances": {
             "Drowned Pass to Anvil's Ford Access Tunnel": {
                 "vanilla target": "Anvil's Ford Access Tunnel"
+            },
+            "Drowned Pass to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Drowned Pass Wicked K": {
                 "vanilla target": "Drowned Pass Wicked K",

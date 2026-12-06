@@ -13,13 +13,8 @@
                 "vanilla target": "Twilight Cathedral Exterior North Edge",
                 "entrance type": 2
             },
-            "Twilight Cathedral to Serpent Holes": {
-                "vanilla target": "Serpent Holes",
-                "entrance type": 1
-            },
-            "Twilight Cathedral to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop",
-                "entrance type": 1
+            "Twilight Cathedral to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Twilight Cathedral Exterior Main Area Combat": {
                 "vanilla target": "Twilight Cathedral Exterior Main Area Combat",

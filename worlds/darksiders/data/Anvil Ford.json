@@ -4,11 +4,8 @@
             "Anvil's Ford Access Tunnel to Anvil's Ford": {
                 "vanilla target": "Anvil's Ford"
             },
-            "Anvil's Ford Access Tunnel to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
-            },
-            "Anvil's Ford Access Tunnel to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+            "Anvil's Ford Access Tunnel to Vulgrim": {
+                "vanilla target": "Vulgrim"
             }
         },
         "locations": {

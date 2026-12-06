@@ -34,16 +34,10 @@
                 "entrance type": 1
             },
             "Scalding Gallow Main Area to Dry Road": {
-                "vanilla target": "Dry Road Access Tunnel 1",
-                "entrance type": 1
+                "vanilla target": "Dry Road Access Tunnel 1"
             },
-            "Scalding Gallow to Serpent Holes": {
-                "vanilla target": "Serpent Holes",
-                "entrance type": 1
-            },
-            "Scalding Gallow to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop",
-                "entrance type": 1
+            "Scalding Gallow to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Scalding Gallow Main Area Combat": {
                 "vanilla target": "Scalding Gallow Main Area Combat",

@@ -72,13 +72,10 @@
                 "vanilla target": "Broken Stairs Subway Underwater Cave",
                 "entrance type": 2
             },
-            "Broken Stairs to Serpent Holes": {
-                "vanilla target": "Serpent Holes",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Subway Underwater Cave"
             },
-            "Broken Stairs to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop",
-                "entrance type": 1
+            "Broken Stairs to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Broken Stairs Main Area Combat": {
                 "vanilla target": "Broken Stairs Main Area Combat",

@@ -29,13 +29,9 @@
                 "vanilla target": "Crossroads Seraphim Hotel Canopy",
                 "entrance type": 2
             },
-            "Crossroads to Serpent Holes": {
-                "vanilla target": "Serpent Holes",
-                "entrance type": 1
+            "Crossroads to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
-            "Crossroads to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop",
-                "entrance type": 1
             }
         },
         "locations": {

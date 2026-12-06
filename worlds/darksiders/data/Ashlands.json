@@ -28,11 +28,8 @@
             "Ashlands Access Tunnel to Central Tower Area": {
                 "vanilla target": "Ashlands Central Tower Area"
             },
-            "Ashlands Access Tunnel to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
-            },
-            "Ashlands Access Tunnel to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+            "Ashlands Access Tunnel to Vulgrim": {
+                "vanilla target": "Vulgrim"
             }
         },
         "locations": {

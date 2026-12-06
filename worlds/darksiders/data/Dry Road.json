@@ -42,11 +42,8 @@
             "Dry Road to Ashlands": {
                 "vanilla target": "Ashlands Access Tunnel 1"
             },
-            "Dry Road to Serpent Holes": {
-                "vanilla target": "Serpent Holes"
-            },
-            "Dry Road to Vulgrim's Shop": {
-                "vanilla target": "Vulgrim's Shop"
+            "Dry Road to Vulgrim": {
+                "vanilla target": "Vulgrim"
             },
             "Dry Road Uriel": {
                 "vanilla target": "Dry Road Uriel",
