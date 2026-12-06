@@ -1,25 +1,27 @@
 {
-    "Broken Stairs Access Tunnel 1": {
+    "Broken Stairs Access Tunnel from Choking Grounds": {
         "entrances": {
-            "Broken Stairs Access Tunnel 1 to 2": {
-                "vanilla target": "Broken Stairs Access Tunnel 2",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel from Choking Grounds to Choking Grounds": {
+                "vanilla target": "Choking Grounds"
+            },
+            "Broken Stairs Access Tunnel from Choking Grounds to Highway Tunnel": {
+                "vanilla target": "Broken Stairs Access Tunnel Highway Tunnel"
             }
         }
     },
-    "Broken Stairs Access Tunnel 2": {
+    "Broken Stairs Access Tunnel Highway Tunnel": {
         "entrances": {
-            "Broken Stairs Access Tunnel 2 to Lower Level": {
-                "vanilla target": "Broken Stairs Access Tunnel Lower Level",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Highway Tunnel to Choking Grounds": {
+                "vanilla target": "Broken Stairs Access Tunnel from Choking Grounds"
             },
-            "Broken Stairs Access Tunnel 2 to 3": {
-                "vanilla target": "Broken Stairs Access Tunnel 3",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Highway Tunnel to Lower Level": {
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level"
             },
-            "Broken Stairs Access Tunnel 2 Combat": {
-                "vanilla target": "Broken Stairs Access Tunnel 2 Combat",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Highway Tunnel to Gauntlet": {
+                "vanilla target": "Broken Stairs Access Tunnel Gauntlet"
+            },
+            "Broken Stairs Access Tunnel Highway Tunnel Combat": {
+                "vanilla target": "Broken Stairs Access Tunnel Highway Tunnel Combat"
             }
         },
         "locations": {
@@ -34,13 +36,11 @@
     },
     "Broken Stairs Access Tunnel Lower Level": {
         "entrances": {
-            "Broken Stairs Access Tunnel Lower Level to 2": {
-                "vanilla target": "Broken Stairs Access Tunnel 2",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Lower Level to Highway Tunnel": {
+                "vanilla target": "Broken Stairs Access Tunnel Highway Tunnel"
             },
             "Broken Stairs Access Tunnel Lower Level Combat": {
-                "vanilla target": "Broken Stairs Access Tunnel Lower Level Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level Combat"
             }
         },
         "locations": {
@@ -50,36 +50,35 @@
             }
         }
     },
-    "Broken Stairs Access Tunnel 3": {
+    "Broken Stairs Access Tunnel Gauntlet": {
         "entrances": {
-            "Broken Stairs Access Tunnel 3 to Lower Level": {
-                "vanilla target": "Broken Stairs Access Tunnel Lower Level",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Gauntlet to Highway Tunnel": {
+                "vanilla target": "Broken Stairs Access Tunnel Highway Tunnel"
             },
-            "Broken Stairs Access Tunnel 3 Combat": {
-                "vanilla target": "Broken Stairs Access Tunnel 3 Combat",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Gauntlet to Lower Level": {
+                "vanilla target": "Broken Stairs Access Tunnel Lower Level"
+            },
+            "Broken Stairs Access Tunnel Gauntlet Combat to Broken Stairs": {
+                "vanilla target": "Broken Stairs Main Area"
+            },
+            "Broken Stairs Access Tunnel Gauntlet Combat": {
+                "vanilla target": "Broken Stairs Access Tunnel Gauntlet Combat"
             }
         }
     },
     "Broken Stairs Main Area": {
         "entrances": {
             "Broken Stairs Main Area to Highway": {
-                "vanilla target": "Broken Stairs Y Shaped Highway",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Y Shaped Highway"
             },
             "Broken Stairs Main Area to Subway Underwater Cave": {
-                "vanilla target": "Broken Stairs Subway Underwater Cave",
-                "entrance type": 2
-            },
                 "vanilla target": "Broken Stairs Subway Underwater Cave"
             },
             "Broken Stairs to Vulgrim": {
                 "vanilla target": "Vulgrim"
             },
             "Broken Stairs Main Area Combat": {
-                "vanilla target": "Broken Stairs Main Area Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Main Area Combat"
             }
         },
         "locations": {
@@ -98,6 +97,11 @@
         }
     },
     "Broken Stairs Subway Underwater Cave": {
+        "entrances": {
+            "Broken Stairs Subway Underwater Cave to Main Area": {
+                "vanilla target": "Broken Stairs Main Area"
+            }
+        },
         "locations": {
             "Broken Stairs Chest after Waterway": {
                 "ID": 4005,
@@ -108,16 +112,13 @@
     "Broken Stairs Y Shaped Highway": {
         "entrances": {
             "Broken Stairs Highway to Main Area": {
-                "vanilla target": "Broken Stairs Main Area",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Main Area"
             },
             "Broken Stairs Highway to Middle Highway Platforms": {
-                "vanilla target": "Broken Stairs Middle Highway Platforms",
-                "entrance type": 2
+                "vanilla target": "Broken Stairs Middle Highway Platforms"
             },
             "Broken Stairs Y Shaped Highway Combat": {
-                "vanilla target": "Broken Stairs Y Shaped Highway Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Y Shaped Highway Combat"
             }
         },
         "locations": {
@@ -129,21 +130,27 @@
     },
     "Broken Stairs Middle Highway Platforms": {
         "entrances": {
+            "Broken Stairs Middle Highway Platforms to Highway": {
+                "vanilla target": "Broken Stairs Y Shaped Highway"
+            },
+            "Broken Stairs Middle Highway Platforms to Rooftops": {
+                "vanilla target": "Broken Stairs Rooftops"
+            },
             "Broken Stairs Highway to Middle Highway Platforms Combat": {
-                "vanilla target": "Broken Stairs Middle Highway Platforms Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Middle Highway Platforms Combat"
             }
         }
     },
     "Broken Stairs Rooftops": {
         "entrances": {
+            "Broken Stairs Rooftops to Middle Highway Platforms": {
+                "vanilla target": "Broken Stairs Middle Highway Platforms"
+            },
             "Broken Stairs Rooftops to East Building": {
-                "vanilla target": "Broken Stairs East Building Top Floor",
-                "entrance type": 2
+                "vanilla target": "Broken Stairs East Building Top Floor"
             },
             "Broken Stairs Rooftops to Middle Highway Platforms Combat": {
-                "vanilla target": "Broken Stairs Middle Highway Platforms Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs Middle Highway Platforms Combat"
             }
         },
         "locations": {
@@ -155,29 +162,30 @@
     },
     "Broken Stairs East Building Top Floor": {
         "entrances": {
+            "Broken Stairs East Building to Rooftops": {
+                "vanilla target": "Broken Stairs Rooftops"
+            },
             "Broken Stairs East Building Top Floor to Rooftop": {
-                "vanilla target": "Broken Stairs East Building Rooftop",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs East Building Rooftop"
             },
             "Broken Stairs East Building Top Floor to Middle Floor": {
-                "vanilla target": "Broken Stairs East Building Middle Floor",
-                "entrance type": 2
+                "vanilla target": "Broken Stairs East Building Middle Floor"
             },
             "Broken Stairs East Building Top Floor Combat": {
-                "vanilla target": "Broken Stairs East Building Top Floor Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs East Building Top Floor Combat"
             }
         }
     },
     "Broken Stairs East Building Middle Floor": {
         "entrances": {
+            "Broken Stairs East Building Middle Floor to Top Floor": {
+                "vanilla target": "Broken Stairs East Building Top Floor"
+            },
             "Broken Stairs East Building Middle Floor to Bottom Floor": {
-                "vanilla target": "Broken Stairs East Building Bottom Floor",
-                "entrance type": 2
+                "vanilla target": "Broken Stairs East Building Bottom Floor"
             },
             "Broken Stairs East Building Middle Floor Combat": {
-                "vanilla target": "Broken Stairs East Building Middle Floor Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs East Building Middle Floor Combat"
             }
         },
         "locations": {
@@ -189,9 +197,11 @@
     },
     "Broken Stairs East Building Bottom Floor": {
         "entrances": {
+            "Broken Stairs East Building Bottom Floor to Middle Floor": {
+                "vanilla target": "Broken Stairs East Building Middle Floor"
+            },
             "Broken Stairs East Building Bottom Floor Combat": {
-                "vanilla target": "Broken Stairs East Building Bottom Floor Combat",
-                "entrance type": 1
+                "vanilla target": "Broken Stairs East Building Bottom Floor Combat"
             }
         },
         "locations": {
@@ -204,8 +214,12 @@
     "Broken Stairs East Building Rooftop": {
         "entrances": {
             "Broken Stairs to Twilight Cathedral": {
-                "vanilla target": "Twilight Cathedral Exterior Main Area",
-                "entrance type": 1
+                "vanilla target": "Twilight Cathedral Exterior Main Area"
+            }
+        },
+        "events": {
+            "Broken Stairs Armageddon Anvil": {
+                "item": "Armageddon Anvil"
             }
         },
         "locations": {
@@ -215,95 +229,75 @@
             }
         }
     },
-    "Broken Stairs Access Tunnel 2 Combat": {
+    "Broken Stairs Access Tunnel Highway Tunnel Combat": {
         "entrances": {
-            "Broken Stairs Access Tunnel 2 Duskwing": {
-                "vanilla target": "Duskwing",
-                "entrance type": 1
+            "Broken Stairs Access Tunnel Highway Tunnel Duskwing": {
+                "vanilla target": "Duskwing"
             }
         }
     },
     "Broken Stairs Access Tunnel Lower Level Combat": {
         "entrances": {
             "Broken Stairs Access Tunnel Lower Level Duskwing": {
-                "vanilla target": "Duskwing",
-                "entrance type": 1
+                "vanilla target": "Duskwing"
             }
         }
     },
-    "Broken Stairs Access Tunnel 3 Combat": {
+    "Broken Stairs Access Tunnel Gauntlet Combat": {
         "entrances": {
-            "Broken Stairs Access Tunnel 3 Combat to Broken Stairs": {
-                "vanilla target": "Broken Stairs Main Area",
-                "entrance type": 2
-            },
             "Broken Stairs Access Tunnel 3 Undead": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Phantom Guard"
             }
         }
     },
     "Broken Stairs Main Area Combat": {
         "entrances": {
             "Broken Stairs Main Area Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             },
             "Broken Stairs Main Area Duskwing": {
-                "vanilla target": "Duskwing",
-                "entrance type": 1
+                "vanilla target": "Duskwing"
             },
             "Broken Stairs Main Area Phantom Guard": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Phantom Guard"
             }
         }
     },
     "Broken Stairs Y Shaped Highway Combat": {
         "entrances": {
             "Broken Stairs Y Shaped Highway Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             },
             "Broken Stairs Y Shaped Highway Duskwing": {
-                "vanilla target": "Duskwing",
-                "entrance type": 1
+                "vanilla target": "Duskwing"
             }
         }
     },
     "Broken Stairs Middle Highway Platforms Combat": {
         "entrances": {
             "Broken Stairs Middle Highway Platforms Trauma": {
-                "vanilla target": "Trauma",
-                "entrance type": 1
-            },
-            "Broken Stairs Middle Highway Platforms to Rooftops": {
-                "vanilla target": "Broken Stairs Rooftops",
-                "entrance type": 1
+                "vanilla target": "Trauma"
             }
         }
     },
     "Broken Stairs East Building Top Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Top Floor Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             }
         }
     },
     "Broken Stairs East Building Middle Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Middle Floor Wicked": {
-                "vanilla target": "Wicked",
-                "entrance type": 1
+                "vanilla target": "Wicked"
             }
         }
     },
     "Broken Stairs East Building Bottom Floor Combat": {
         "entrances": {
             "Broken Stairs East Building Bottom Floor Phantom Guard": {
-                "vanilla target": "Phantom Guard",
-                "entrance type": 1
+                "vanilla target": "Phantom Guard"
             }
         }
     }
