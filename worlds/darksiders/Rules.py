@@ -45,8 +45,8 @@ CAN_THROW = True_()
 def set_entrance_rule(world: DSWorld, entrance_name: str, rule: Rule[Any]):
     world.set_rule(world.get_entrance(entrance_name), rule)
 
-def set_entrance_key_rule(world: DSWorld, entrance_name: str, item_name: str, count: int):
-    world.set_rule(world.get_entrance(entrance_name), Has(item_name, count, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has(item_name, count, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
+def set_entrance_key_rule(world: DSWorld, entrance_name: str, item_name: str, count: int, rule: Rule[Any] = True_()):
+    world.set_rule(world.get_entrance(entrance_name), Has(item_name, count, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has(item_name, count, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True) & rule)
 
 def set_location_rule(world: DSWorld, location_name: str, rule: Rule[Any]):
     world.set_rule(world.get_location(location_name), rule)
@@ -63,8 +63,6 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(anvil_ford_to_anvil_ford_challenge_area, HAS_CHAOS_FORM | HAS_GAUNTLET)
     anvil_ford_challenge_area_to_hollows_access_tunnel = world.get_entrance("Anvil's Ford Challenge Area to Hollows Access Tunnel")
     world.set_rule(anvil_ford_challenge_area_to_hollows_access_tunnel, HAS_CROSSBLADE)
-    anvil_ford_access_tunnel_to_sh = world.get_entrance("Anvil's Ford Access Tunnel to Serpent Holes")
-    world.set_rule(anvil_ford_access_tunnel_to_sh, HAS_SERPENT_HOLES)
 
     ashlands_1_to_ashlands_2 = world.get_entrance("Ashlands Central Tower Area to West Tower Area")
     world.set_rule(ashlands_1_to_ashlands_2, CAN_SLOW_TIME_FROM_AFAR & CAN_GLIDE)
@@ -94,8 +92,6 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(ashlands_access_tunnel_to_desert, HAS_RUIN)
     ashlands_access_tunnel_to_ashlands = world.get_entrance("Ashlands Access Tunnel to Central Tower Area")
     world.set_rule(ashlands_access_tunnel_to_ashlands, CAN_SLOW_TIME_FROM_AFAR)
-    ashlands_access_tunnel_to_sh = world.get_entrance("Ashlands Access Tunnel to Serpent Holes")
-    world.set_rule(ashlands_access_tunnel_to_sh, HAS_SERPENT_HOLES)
  
     black_throne_first_to_end = world.get_entrance("Black Throne East Path to End of First Room")
     world.set_rule(black_throne_first_to_end, HAS_CROSSBLADE)
@@ -124,59 +120,89 @@ def set_all_entrance_rules(world: DSWorld) -> None:
 
     """Broken Stairs Entrances"""
 
-    set_entrance_rule(world, "Broken Stairs Access Tunnel 1 to 2", CAN_LEDGE_GRAB)
-    set_entrance_rule(world, "Broken Stairs Access Tunnel 2 to 3", CAN_GLIDE)
-    set_entrance_rule(world, "Broken Stairs Access Tunnel 3 Combat to Broken Stairs", CAN_FIGHT)
-    set_entrance_rule(world, "Broken Stairs Access Tunnel Lower Level to 2", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel from Choking Grounds to Highway Tunnel", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel Highway Tunnel to Choking Grounds", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel Highway Tunnel to Gauntlet", CAN_GLIDE)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel Gauntlet to Highway Tunnel", CAN_FIGHT)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel Gauntlet Combat to Broken Stairs", CAN_FIGHT)
+    set_entrance_rule(world, "Broken Stairs Access Tunnel Lower Level to Highway Tunnel", CAN_DOUBLE_JUMP | CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Broken Stairs Main Area to Subway Underwater Cave", CAN_SWIM)
+    set_entrance_rule(world, "Broken Stairs Subway Underwater Cave to Main Area", CAN_SWIM)
     set_entrance_rule(world, "Broken Stairs Main Area to Highway", CAN_GLIDE)
     set_entrance_rule(world, "Broken Stairs Highway to Middle Highway Platforms", CAN_GLIDE)
+    set_entrance_rule(world, "Broken Stairs Middle Highway Platforms to Highway", CAN_GLIDE)
     set_entrance_rule(world, "Broken Stairs Middle Highway Platforms to Rooftops", CAN_FIGHT & CAN_GLIDE)
-    set_entrance_rule(world, "Broken Stairs Rooftops to Middle Highway Platforms Combat", CAN_GLIDE)
+    set_entrance_rule(world, "Broken Stairs Rooftops to Middle Highway Platforms", CAN_GLIDE)
+    set_entrance_rule(world, "Broken Stairs Rooftops to East Building", CAN_GLIDE)
+    set_entrance_rule(world, "Broken Stairs East Building to Rooftops", CAN_GLIDE)
     set_entrance_key_rule(world, "Broken Stairs East Building Top Floor to Rooftop", "Broken Stairs Beholder Key", 1)
-    set_entrance_rule(world, "Broken Stairs to Serpent Holes", HAS_SERPENT_HOLES)
 
     """Choking Grounds Entrances"""
 
+    set_entrance_rule(world, "Choking Grounds Access Tunnel to Scalding Gallow", CAN_GLIDE)
     set_entrance_rule(world, "Choking Grounds to Broken Stairs", CAN_LEDGE_GRAB & HAS_EARTHCALLER)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Lava River Bed to Lower Area", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Lower Area to Demonic Growth", CAN_CLIMB_DEMONIC_GROWTH & CAN_GLIDE & CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Demonic Growth to Middle Area", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
+    set_entrance_rule(world, "Choking Grounds Access Tunnel Middle Area to Demonic Growth", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Middle Area to Portal Chest Area", HAS_VOIDWALKER)
+    set_entrance_rule(world, "Choking Grounds Access Tunnel Portal Chest Area to Middle Area", HAS_VOIDWALKER)
+    set_entrance_rule(world, "Choking Grounds Access Tunnel Middle Area to Upper Area", CAN_GLIDE)
     set_entrance_rule(world, "Choking Grounds Access Tunnel Upper Area to Middle Area", CAN_GLIDE)
-    set_entrance_rule(world, "Choking Grounds Access Tunnel Upper Area to Choking Grounds", CAN_GLIDE & CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Choking Grounds Access Tunnel Upper Area to Choking Grounds", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Choking Grounds to Under Sarcophagus", CAN_DRAG)
     set_entrance_rule(world, "Choking Grounds North Building Bottom Floor to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
     set_entrance_rule(world, "Choking Grounds North Building Bottom Floor to 2nd Floor", CAN_GLIDE)
     set_entrance_rule(world, "Choking Grounds North Building 2nd Floor to 3rd Floor", HAS_CROSSBLADE)
     set_entrance_rule(world, "Choking Grounds North Building 3rd Floor to 4th Floor", HAS_ABYSSAL_CHAIN)
     set_entrance_rule(world, "Choking Grounds North Building 4th Floor to Top Floor", CAN_GLIDE & HAS_MASK)
-    set_entrance_rule(world, "Choking Grounds to Serpent Holes", HAS_SERPENT_HOLES)
 
     """Crossroads Entrances"""
 
     set_entrance_rule(world, "Crossroads to Library", HAS_EARTHCALLER)
     set_entrance_rule(world, "Crossroads South Crater to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
     set_entrance_rule(world, "Crossroads Subway Station to Demonic Growth", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
+    set_entrance_rule(world, "Crossroads Demonic Growth to Subway Station", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
+    set_entrance_rule(world, "Crossroads Demonic Growth to Subway Station's End", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
+    set_entrance_rule(world, "Crossroads Subway Station's End to Demonic Growth", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
     set_entrance_rule(world, "Crossroads Subway Station to Underground Lake", CAN_SWIM)
+    set_entrance_rule(world, "Crossroads Underground Lake to Subway Station", CAN_CLIMB_DEMONIC_GROWTH)
     set_entrance_rule(world, "Crossroads Subway Station's End to Underground Lake", CAN_SWIM)
-    set_entrance_rule(world, "Crossroads Main Area to Behind Crystal Wall", HAS_GAUNTLET)
     set_entrance_rule(world, "Crossroads East Crater to Main Area", CAN_CLIMB_DEMONIC_GROWTH)
     set_entrance_rule(world, "Crossroads Main Area to Seraphim Hotel Canopy", HAS_ABYSSAL_CHAIN & HAS_MASK & CAN_GLIDE)
-    set_entrance_rule(world, "Crossroads Demonic Growth to Subway Station's End", CAN_CLIMB_DEMONIC_GROWTH & HAS_ANY_SWORD)
-    set_entrance_rule(world, "Crossroads to Serpent Holes", HAS_SERPENT_HOLES)
 
-    drowned_pass_to_anvil_ford_access_tunnel = world.get_entrance("Drowned Pass to Anvil's Ford Access Tunnel")
-    world.set_rule(drowned_pass_to_anvil_ford_access_tunnel, HAS_EARTHCALLER)
-    drowned_pass_to_sh = world.get_entrance("Drowned Pass Access Tunnel to Serpent Holes")
-    world.set_rule(drowned_pass_to_sh, HAS_SERPENT_HOLES)
+    """Drowned Pass Entrances"""
 
+    set_entrance_rule(world, "Drowned Pass Access Tunnel to Big Fan", CAN_FIGHT)
+    set_entrance_rule(world, "Drowned Pass Big Fan to Access Tunnel", CAN_DOUBLE_JUMP & CAN_FIGHT)
+    set_entrance_rule(world, "Drowned Pass Access Tunnel Big Fan to Control Room", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Drowned Pass Access Tunnel Control Room to Big Fan", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Drowned Pass Access Tunnel Big Fan to Down and Over Passage", CAN_GLIDE & HAS_ABYSSAL_CHAIN & Has("Drowned Pass Access Tunnel Rotating Blades"))
+    set_entrance_rule(world, "Drowned Pass Down and Over Passage to Under Portal", CAN_GLIDE & HAS_VOIDWALKER & Has("Drowned Pass Access Tunnel Portal Placed"))
+    set_entrance_rule(world, "Drowned Pass Access Tunnel Big Fan to West Passage", Has("Drowned Pass Access Tunnel Rotating Blades"))
+    set_entrance_rule(world, "Drowned Pass Access Tunnel West Passage to Big Fan", Has("Drowned Pass Access Tunnel Rotating Blades"))
+    set_entrance_rule(world, "Drowned Pass Access Tunnel Under Portal to Access Tunnel", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Drowned Pass to West Alcove", HAS_ABYSSAL_CHAIN)
+    set_entrance_rule(world, "Drowned Pass West Alcove to Drowned Pass", HAS_ABYSSAL_CHAIN)
+    set_entrance_rule(world, "Drowned Pass to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass Lake to NW Cavern", HAS_GAUNTLET)
+    set_entrance_rule(world, "Drowned Pass West Alcove to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass Under Waterfall to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass NE Cavern to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass NW Cavern to Lake", CAN_SWIM & HAS_GAUNTLET)
+    set_entrance_rule(world, "Drowned Pass Lake to Semi Submerged Buildings", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Drowned Pass Semi Submerged Buildings to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass SE Cavern to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass South Beach to Lake", CAN_SWIM)
+    set_entrance_rule(world, "Drowned Pass to Anvil's Ford Access Tunnel", HAS_EARTHCALLER)
+
+    """Dry Road Entrances"""
+
+    set_entrance_rule(world, "Dry Road Access Tunnel 1 to Scalding Gallow", HAS_GAUNTLET)
     dry_road_to_ashlands = world.get_entrance("Dry Road to Ashlands")
     world.set_rule(dry_road_to_ashlands, CAN_HURT_GOREMAW & CAN_GLIDE)
-    dry_road_to_sh = world.get_entrance("Dry Road to Serpent Holes")
-    world.set_rule(dry_road_to_sh, HAS_SERPENT_HOLES & CAN_GLIDE)
-    dry_road_to_vulgrim = world.get_entrance("Dry Road to Vulgrim's Shop")
-    world.set_rule(dry_road_to_vulgrim, CAN_GLIDE)
+    #dry_road_to_vulgrim = world.get_entrance("Dry Road to Vulgrim's Shop")
+    #world.set_rule(dry_road_to_vulgrim, CAN_GLIDE)
     dry_road_access_tunnel_1_to_2 = world.get_entrance("Dry Road Access Tunnel 1 to 2")
     world.set_rule(dry_road_access_tunnel_1_to_2, HAS_CHRONOMANCER & HAS_GAUNTLET)
 
@@ -231,8 +257,6 @@ def set_all_entrance_rules(world: DSWorld) -> None:
 
     leviathan_drift_to_upper = world.get_entrance("Leviathan's Drift to Upper Area")
     world.set_rule(leviathan_drift_to_upper, HAS_MASK & CAN_GLIDE)
-    leviathan_drift_to_sh = world.get_entrance("Leviathan's Drift to Serpent Holes")
-    world.set_rule(leviathan_drift_to_sh, HAS_SERPENT_HOLES)
     #leviathan_drift_to_eden = world.get_entrance("Leviathan's Drift to Eden")
     #world.set_rule(leviathan_drift_to_eden, HAS_RUIN & HAS_MASK & CAN_GLIDE)
 
@@ -243,22 +267,26 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Library Collapsed Floor to South of Collapsed Floor", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Library Collapsed Floor to North of Collapsed Floor", CAN_CLIMB_DEMONIC_GROWTH)
     set_entrance_rule(world, "Library Collapsed Floor to Submarine Cave", CAN_SWIM)
-    set_entrance_rule(world, "Library Submarine Cave to Collapsed Floor", CAN_DOUBLE_JUMP)
-    set_entrance_rule(world, "Library East Elevated Walkway to West Elevated Walkway", CAN_DOUBLE_JUMP & CAN_GLIDE)
+    set_entrance_rule(world, "Library Submarine Cave to Collapsed Floor", CAN_DOUBLE_JUMP & CAN_SWIM)
+    set_entrance_rule(world, "Library East Elevated Walkway to West Elevated Walkway", CAN_GLIDE)
+    set_entrance_rule(world, "Library West Elevated Walkway to East Elevated Walkway", CAN_GLIDE)
     set_entrance_rule(world, "Library East Elevated Walkway to North Elevated Walkway", HAS_ABYSSAL_CHAIN)
+    set_entrance_rule(world, "Library North Elevated Walkway to East Elevated Walkway", HAS_ABYSSAL_CHAIN)
 
     """Scalding Gallow Entrances"""
 
     set_entrance_rule(world, "Scalding Gallow Main Area to 2nd Floor Near Library", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Scalding Gallow Main Area to Up the Bombable Pillar", CAN_DETONATE_BOMBS)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Mini Boss", CAN_FIGHT)
     set_entrance_rule(world, "Scalding Gallow Mini Boss to Samael's Prison", CAN_DRAG)
     set_entrance_rule(world, "Scalding Gallow Main Area to East Platform", CAN_GLIDE)
+    set_entrance_rule(world, "Scalding Gallow East Platform to Main Area", CAN_GLIDE)
     set_entrance_rule(world, "Scalding East Platform to Choking Grounds", CAN_GLIDE)
     set_entrance_rule(world, "Scalding Gallow Main Area to Above Vulgrim", CAN_CLIMB_DEMONIC_GROWTH)
-    set_entrance_rule(world, "Scalding Gallow Main Area to Under Samael's Prison", CAN_DOUBLE_JUMP & CAN_GLIDE)
+    set_entrance_rule(world, "Scalding Gallow Main Area to Under Samael's Prison", CAN_GLIDE)
+    set_entrance_rule(world, "Scalding Gallow Under Samael's Prison to Main Area", CAN_GLIDE)
     set_entrance_rule(world, "Scalding Gallow Main Area to Drowned Pass", HAS_CROSSBLADE)
     set_entrance_rule(world, "Scalding Gallow Main Area to Dry Road", HAS_GAUNTLET)
-    set_entrance_rule(world, "Scalding Gallow to Serpent Holes", HAS_SERPENT_HOLES)
     set_entrance_rule(world, "Scalding Gallow Main Area to Black Throne", Has("Guardian defeated", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "ne")], filtered_resolution = True) & Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "eq")], filtered_resolution = True))
 
     serpent_hole_to_ashlands = world.get_entrance("Serpent Holes to Ashlands")
@@ -270,19 +298,22 @@ def set_all_entrance_rules(world: DSWorld) -> None:
 
     set_entrance_rule(world, "Twilight Cathedral Exterior South Edge to Main Area", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral Exterior Main Area to North Edge", HAS_ABYSSAL_CHAIN)
-    set_entrance_rule(world, "Twilight Cathedral South Wing Combat", CAN_FIGHT)
-    set_entrance_key_rule(world, "Twilight Cathedral South Wing to Conscript Room", "Twilight Cathedral Beholder Key", 1)
+    set_entrance_rule(world, "Twilight Cathedral Exterior North Edge to Main Area", HAS_ABYSSAL_CHAIN)
+    set_entrance_rule(world, "Twilight Cathedral South Wing to Main Hub", CAN_FIGHT)
+    set_entrance_key_rule(world, "Twilight Cathedral South Wing to Conscript Room", "Twilight Cathedral Beholder Key", 1, CAN_FIGHT)
+    set_entrance_rule(world, "Twilight Cathedral South Wing to Southernmost Room", CAN_FIGHT)
+    set_entrance_rule(world, "Twilight Cathedral Southernmost Room to South Wing", CAN_FIGHT)
     set_entrance_rule(world, "Twilight Cathedral Southernmost Room to Lava 1F", CAN_THROW)
     set_entrance_rule(world, "Twilight Cathedral Southernmost Lava Room 1F to 2F", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral South Wing East Balcony to West Balcony", CAN_DETONATE_BOMBS & CAN_GLIDE & CAN_LEDGE_GRAB)
-    set_entrance_rule(world, "Twilight Cathedral South Wing to Tunnel", Has("Twilight Cathedral South Wing Drop Statue"))
-    set_entrance_rule(world, "Twilight Cathedral Tunnel to South Wing", Has("Twilight Cathedral South Wing Drop Statue") & CAN_CLIMB_DEMONIC_GROWTH)
+    set_entrance_rule(world, "Twilight Cathedral South Wing to Tunnel", CAN_FIGHT & Has("Twilight Cathedral South Wing Drop Statue"))
+    set_entrance_rule(world, "Twilight Cathedral Tunnel to South Wing", CAN_CLIMB_DEMONIC_GROWTH & CAN_FIGHT & Has("Twilight Cathedral South Wing Drop Statue"))
     set_entrance_rule(world, "Twilight Cathedral South Wing Tunnel to Middle Area", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral South Wing Middle Area to Tunnel", CAN_CLIMB_DEMONIC_GROWTH & CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral South Wing Tunnel to 2B East Corridor", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral Door to Conscript Room", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Twilight Cathedral Conscript Room to Door", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Twilight Cathedral Main Hub to North Wing", Has("Twilight Cathedral South Wing Crystal Blade"))
-    set_entrance_rule(world, "Twilight Cathedral North Wing Combat", CAN_FIGHT)
     set_entrance_rule(world, "Twilight Cathedral North Wing to West Half of Northernmost Room 1F", Has("Twilight Cathedral North Wing Crystal Blade"))
     set_entrance_rule(world, "Twilight Cathedral North Wing West Half of Northernmost Room 1F to 2F", CAN_GLIDE)
     set_entrance_rule(world, "Twilight Cathedral North Wing 2F NW Balcony to SW Balcony", CAN_LEDGE_GRAB)
@@ -314,16 +345,21 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Twilight Cathedral North Blade Platform Room Second Zip Line", CAN_LEDGE_GRAB & Has("Twilight Cathedral North Blade East Switch"))
     set_entrance_rule(world, "Twilight Cathedral North Crystal Blade to Platform Room", CAN_LEDGE_GRAB & HAS_CROSSBLADE)
     set_entrance_rule(world, "Twilight Cathedral South Blade Northern to Western Platform", CAN_LEDGE_GRAB)
+    set_entrance_rule(world, "Twilight Cathedral South Blade Western to Northern Platform", CAN_LEDGE_GRAB)
     set_entrance_rule(world, "Twilight Cathedral 2B South Blade West Room to 3B", Has("Twilight Cathedral 2B South Blade West Room Gauntlet"))
     set_entrance_rule(world, "Twilight Cathedral 3B South Blade West Room to South Alcove", HAS_CROSSBLADE & Has("Twilight Cathedral 3B South Blade West Room Bomb"))
     set_entrance_rule(world, "Twilight Cathedral 3B South Blade West Room South Alcove to North Alcove", CAN_DOUBLE_JUMP)
+    set_entrance_rule(world, "Twilight Cathedral 3B South Blade West Room North Alcove to South Alcove", CAN_DOUBLE_JUMP)
     set_entrance_rule(world, "Twilight Cathedral 3B South Blade West Room to East Alcove", HAS_CROSSBLADE & Has("Twilight Cathedral 3B South Blade West Room Bomb"))
     set_entrance_rule(world, "Twilight Cathedral South Blade Western to Eastern Platform", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB & Has("Twilight Cathedral South Blade Cranks"))
     set_entrance_rule(world, "Twilight Cathedral South Blade Western Platform Combat", Has("Twilight Cathedral South Blade Cranks"))
     set_entrance_rule(world, "Twilight Cathedral South Wing 2B East Corridor to East Room", HAS_CROSSBLADE & Has("Twilight Cathedral South Blade Cranks"))
     set_entrance_rule(world, "Twilight Cathedral South Wing 2B East Room to East Corridor", Has("Twilight Cathedral South Wing 2B East Room Gauntlet"))
     set_entrance_rule(world, "Twilight Cathedral North Wing to Boss Room", HasAll("Twilight Cathedral West Crystal Blade", "Twilight Cathedral North Crystal Blade", "Twilight Cathedral South Crystal Blade"))
-    set_entrance_rule(world, "Twilight Cathedral to Serpent Holes", HAS_SERPENT_HOLES)
+
+    """Vulgrim Entrances"""
+
+    set_entrance_rule(world, "Vulgrim to Serpent Holes", HAS_SERPENT_HOLES)
 
     """Bosses Entrances"""
 
@@ -349,6 +385,17 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Twilight Cathedral Wicked K", CAN_FIGHT)
 
 def set_all_location_rules(world: DSWorld) -> None:
+
+    """Corrupted Anvils"""
+    
+    if world.options.sword != "vanilla" :
+        set_location_rule(world, "Ashlands Armageddon Blade Shard", HAS_ABYSSAL_CHAIN & HAS_MASK)
+        set_location_rule(world, "Broken Stairs Armageddon Blade Shard", HAS_MASK)
+        set_location_rule(world, "Choking Grounds Armageddon Blade Shard", HAS_MASK)
+        set_location_rule(world, "Crossroads Armageddon Blade Shard", HAS_MASK)
+        set_location_rule(world, "Drowned Pass Armageddon Blade Shard", HAS_ABYSSAL_CHAIN & HAS_MASK)
+        set_location_rule(world, "Dry Road Armageddon Blade Shard", HAS_MASK)
+        set_location_rule(world, "Leviathan's Drift Armageddon Blade Shard", HAS_MASK)
 
     anvil_ford_ulthane_outscored = world.get_location("Anvil's Ford Challenge Area Ulthane outscored")
     world.set_rule(anvil_ford_ulthane_outscored, CanReachRegion("Ulthane"))
@@ -382,9 +429,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     if world.options.artifacts != "vanilla" :
         ashlands_chest_drill_artifact = world.get_location("Ashlands West Tower under North Drill Artifact")
         world.set_rule(ashlands_chest_drill_artifact, CAN_SLOW_TIME_FROM_AFAR & HAS_ABYSSAL_CHAIN)
-    if world.options.sword != "vanilla" :
-        ashlands_blade_shard = world.get_location("Ashlands Armageddon Blade Shard")
-        world.set_rule(ashlands_blade_shard, HAS_ABYSSAL_CHAIN & HAS_MASK)
 
     black_throne_north_central = world.get_location("Black Throne North Path Central Platform Chest")
     world.set_rule(black_throne_north_central, Has("North Beam") & HAS_ABYSSAL_CHAIN)
@@ -412,48 +456,39 @@ def set_all_location_rules(world: DSWorld) -> None:
     if world.options.keys != "vanilla" :
         black_throne_last_high = world.get_location("Black Throne SW Loop High above Chest")
         world.set_rule(black_throne_last_high, HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
-        
+
+    """Broken Stairs Locations"""
+
+    set_location_rule(world, "Broken Stairs Armageddon Anvil", HAS_MASK)
     if world.options.artifacts != "vanilla" :
         broken_stairs_artifact = world.get_location("Broken Stairs Artifact")
         world.set_rule(broken_stairs_artifact, CAN_GLIDE)
         set_location_rule(world, "Broken Stairs Artifact Blocked by Ice", HAS_GAUNTLET)
-    if world.options.sword != "vanilla" :
-        broken_stairs_blade_shard = world.get_location("Broken Stairs Armageddon Blade Shard")
-        world.set_rule(broken_stairs_blade_shard, HAS_MASK)
 
-    choking_grounds_aerial_brawl = world.get_location("Choking Grounds Aerial Brawl Reward")
-    world.set_rule(choking_grounds_aerial_brawl, HAS_MASK)
-    choking_grounds_speed_brawl = world.get_location("Choking Grounds Speed Brawl Reward")
-    world.set_rule(choking_grounds_speed_brawl, HAS_MASK)
-    choking_grounds_gory_end = world.get_location("Choking Grounds The Gory End Reward")
-    world.set_rule(choking_grounds_gory_end, HAS_MASK)
-    choking_grounds_venomous = world.get_location("Choking Grounds Venomous Reward")
-    world.set_rule(choking_grounds_venomous, HAS_MASK)
+    """Choking Grounds Locations"""
 
-    drowned_pass_world_of_pain = world.get_location("Drowned Pass World of Pain Reward")
-    world.set_rule(drowned_pass_world_of_pain, HAS_MASK)
-    drowned_pass_defender = world.get_location("Drowned Pass Defender Reward")
-    world.set_rule(drowned_pass_defender, HAS_MASK)
-    drowned_pass_wrath_of_war = world.get_location("Drowned Pass Wrath of War Reward")
-    world.set_rule(drowned_pass_wrath_of_war, HAS_MASK)
-    drowned_pass_counter_killer = world.get_location("Drowned Pass Counter Killer Reward")
-    world.set_rule(drowned_pass_counter_killer, HAS_BLOCK_COUNTER & HAS_MASK)
-    drowned_pass_chest_blocked_by_ice = world.get_location("Drowned Pass Chest Blocked by Ice")
-    world.set_rule(drowned_pass_chest_blocked_by_ice, HAS_GAUNTLET)
-    drowned_pass_access_tunnel_first_chest = world.get_location("Drowned Pass Access Tunnel First Chest")
-    world.set_rule(drowned_pass_access_tunnel_first_chest, HAS_ABYSSAL_CHAIN & CAN_GLIDE & HAS_VOIDWALKER)
-    if world.options.artifacts != "vanilla" :
-        drowned_pass_access_tunnel_artifact = world.get_location("Drowned Pass Access Tunnel Artifact")
-        world.set_rule(drowned_pass_access_tunnel_artifact, HAS_ABYSSAL_CHAIN & CAN_GLIDE)
-    if world.options.sword != "vanilla" :
-        drowned_pass_armageddon_shard = world.get_location("Drowned Pass Armageddon Blade Shard")
-        world.set_rule(drowned_pass_armageddon_shard, HAS_ABYSSAL_CHAIN & HAS_MASK)
+    set_location_rule(world, "Choking Grounds Armageddon Anvil", HAS_MASK)
+    set_location_rule(world, "Choking Grounds Aerial Brawl Reward", HAS_MASK)
+    set_location_rule(world, "Choking Grounds Speed Brawl Reward", HAS_MASK)
+    set_location_rule(world, "Choking Grounds The Gory End Reward", HAS_MASK)
+    set_location_rule(world, "Choking Grounds Venomous Reward", HAS_MASK)
+
+    """Crossroads Locations"""
+
+    set_location_rule(world, "Crossroads Chest Behind Crystall Wall", HAS_GAUNTLET)
+    set_location_rule(world, "Crossroads Armageddon Anvil", HAS_MASK)
+
+    """Drowned Pass Locations"""
+
+    set_location_rule(world, "Drowned Pass World of Pain Reward", HAS_MASK)
+    set_location_rule(world, "Drowned Pass Defender Reward", HAS_MASK)
+    set_location_rule(world, "Drowned Pass Wrath of War Reward", HAS_MASK)
+    set_location_rule(world, "Drowned Pass Counter Killer Reward", HAS_BLOCK_COUNTER & HAS_MASK)
+    set_location_rule(world, "Drowned Pass Chest Blocked by Ice", HAS_GAUNTLET)
+    set_location_rule(world, "Drowned Pass Crystal Switch Platform Chest", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB & HAS_ANY_SWORD)
     
     dry_road_voidwalker_chest = world.get_location("Dry Road Access Tunnel above Gate Chest")
     world.set_rule(dry_road_voidwalker_chest, HAS_VOIDWALKER)
-    if world.options.sword != "vanilla" :
-        dry_road_blade_shard = world.get_location("Dry Road Armageddon Blade Shard")
-        world.set_rule(dry_road_blade_shard, HAS_MASK)
 
     eden_spawn_chest = world.get_location("Eden Spawn Chest")
     world.set_rule(eden_spawn_chest, HAS_MASK)
@@ -522,10 +557,6 @@ def set_all_location_rules(world: DSWorld) -> None:
         iron_canopy_beyond_goremaw_1 = world.get_location("Iron Canopy above Chained Cube Area First Chest beyond Goremaws")
         world.set_rule(iron_canopy_beyond_goremaw_1, HAS_ABYSSAL_CHAIN & HAS_CHRONOMANCER & CAN_GLIDE)
 
-    if world.options.sword != "vanilla" :
-        leviathan_drift_blade_shard = world.get_location("Leviathan's Drift Armageddon Blade Shard")
-        world.set_rule(leviathan_drift_blade_shard, HAS_MASK)
-
     """Scalding Gallow Locations"""
 
     if world.options.hearts != "remove":
@@ -545,6 +576,7 @@ def set_all_location_rules(world: DSWorld) -> None:
     set_location_rule(world, "Twilight Cathedral Main Hub Drop Statue", CAN_HURT_GOREMAW | (Has("Twilight Cathedral Main Hub North Balcony Bomb") & CAN_THROW))
     set_location_rule(world, "Twilight Cathedral Southernmost Lava Room 2F Chest", CAN_LEDGE_GRAB | CAN_DOUBLE_JUMP)
     set_location_rule(world, "Twilight Cathedral South Wing Drop Statue", CAN_DRAG)
+    set_location_rule(world, "Twilight Cathedral South Wing Crystal Blade", CAN_FIGHT)
     set_location_rule(world, "Twilight Cathedral North Wing Crystal Blade", CAN_HURT_GOREMAW | CAN_THROW)
     set_location_rule(world, "Twilight Cathedral North Wing Chest Under Crystal", CAN_THROW)
     set_location_rule(world, "Twilight Cathedral North Wing Statue Drop", CAN_DRAG)

@@ -1,23 +1,94 @@
 {
     "Drowned Pass Access Tunnel": {
         "entrances": {
-            "Drowned Pass Access Tunnel to Drowned Pass": {
-                "vanilla target": "Drowned Pass"
+            "Drowned Pass Access Tunnel to Big Fan": {
+                "vanilla target": "Drowned Pass Access Tunnel Big Fan"
             },
-            },
+            "Drowned Pass Access Tunnel Combat": {
+                "vanilla target": "Drowned Pass Access Tunnel Combat"
+            }
+        },
+        "events": {
+            "Drowned Pass Access Tunnel Portal Placed": {
+                "item": "Drowned Pass Access Tunnel Portal Placed"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Under Portal": {
+        "entrances": {
+            "Drowned Pass Access Tunnel Under Portal to Access Tunnel": {
+                "vanilla target": "Drowned Pass Access Tunnel"
             }
         },
         "locations": {
             "Drowned Pass Access Tunnel First Chest": {
-                "ID": 700,
+                "ID": 7000,
                 "vanilla item": "Wrath Shard"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Big Fan": {
+        "entrances": {
+            "Drowned Pass Big Fan to Access Tunnel": {
+                "vanilla target": "Drowned Pass Access Tunnel"
             },
+            "Drowned Pass Access Tunnel Big Fan to Control Room": {
+                "vanilla target": "Drowned Pass Access Tunnel Control Room"
+            },
+            "Drowned Pass Access Tunnel Big Fan to Down and Over Passage": {
+                "vanilla target": "Drowned Pass Access Tunnel Down and Over Passage"
+            },
+            "Drowned Pass Access Tunnel Big Fan to West Passage": {
+                "vanilla target": "Drowned Pass Access Tunnel West Passage"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Control Room": {
+        "entrances": {
+            "Drowned Pass Access Tunnel Control Room to Big Fan": {
+                "vanilla target": "Drowned Pass Access Tunnel Big Fan"
+            },
+            "Drowned Pass Access Tunnel Control Room Combat": {
+                "vanilla target": "Drowned Pass Access Tunnel Control Room Combat"
+            }
+        },
+        "events": {
+            "Drowned Pass Access Tunnel Rotating Blades": {
+                "item": "Drowned Pass Access Tunnel Rotating Blades"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Down and Over Passage": {
+        "entrances": {
+            "Drowned Pass Access Tunnel Down and Over Passage to Control Room": {
+                "vanilla target": "Drowned Pass Access Tunnel Control Room"
+            },
+            "Drowned Pass Down and Over Passage to Under Portal": {
+                "vanilla target": "Drowned Pass Access Tunnel Under Portal"
+            }
+        },
+        "locations": {
             "Drowned Pass Access Tunnel Artifact": {
-                "ID": 701,
+                "ID": 7001,
                 "vanilla item": "Champion Artifact"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel West Passage": {
+        "entrances": {
+            "Drowned Pass Access Tunnel West Passage to Big Fan": {
+                "vanilla target": "Drowned Pass Access Tunnel Big Fan"
             },
+            "Drowned Pass Access Tunnel to Drowned Pass": {
+                "vanilla target": "Drowned Pass"
+            },
+            "Drowned Pass Access Tunnel West Passage Combat": {
+                "vanilla target": "Drowned Pass Access Tunnel West Passage Combat"
+            }
+        },
+        "locations": {
             "Drowned Pass Access Tunnel West Nook Chest": {
-                "ID": 702,
+                "ID": 7002,
                 "vanilla item": "Currency"
             }
         }
@@ -27,70 +98,249 @@
             "Drowned Pass to Anvil's Ford Access Tunnel": {
                 "vanilla target": "Anvil's Ford Access Tunnel"
             },
+            "Drowned Pass to West Alcove": {
+                "vanilla target": "Drowned Pass West Alcove"
+            },
+            "Drowned Pass to East Nook": {
+                "vanilla target": "Drowned Pass East Nook"
+            },
+            "Drowned Pass to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            },
             "Drowned Pass to Vulgrim": {
                 "vanilla target": "Vulgrim"
             },
             "Drowned Pass Wicked K": {
-                "vanilla target": "Drowned Pass Wicked K",
-                "entrance type": 1
+                "vanilla target": "Drowned Pass Wicked K"
+            },
+            "Drowned Pass Combat": {
+                "vanilla target": "Drowned Pass Combat"
+            }
+        },
+        "events": {
+            "Droned Pass Armageddon Anvil": {
+                "item": "Armageddon Anvil"
+            }
+        },
+        "locations": {
+            "Drowned Pass Free the Tormented Warden": {
+                "ID": 7003,
+                "vanilla item": "Abyssal Armor Piece"
+            }
+        }
+    },
+    "Drowned Pass Lake": {
+        "entrances": {
+            "Drowned Pass Lake to Under Waterfall": {
+                "vanilla target": "Drowned Pass Under Waterfall"
+            },
+            "Drowned Pass Lake to NE Cavern": {
+                "vanilla target": "Drowned Pass NE Cavern"
+            },
+            "Drowned Pass Lake to NW Cavern": {
+                "vanilla target": "Drowned Pass NW Cavern"
+            },
+            "Drowned Pass Lake to East Nook": {
+                "vanilla target": "Drowned Pass East Nook"
+            },
+            "Drowned Pass Lake to Semi Submerged Buildings": {
+                "vanilla target": "Drowned Pass Semi Submerged Buildings"
+            },
+            "Drowned Pass Lake to SE Cavern": {
+                "vanilla target": "Drowned Pass SE Cavern"
+            },
+            "Drowned Pass Lake to South Beach": {
+                "vanilla target": "Drowned Pass South Beach"
+            },
+            "Drowned Pass Lake Combat": {
+                "vanilla target": "Drowned Pass Lake Combat"
+            }
+        },
+        "locations": {
+            "Drowned Pass Crystal Switch Platform Chest": {
+                "ID": 7004,
+                "vanilla item": "Lifestone Shard"
+            },
+            "Drowned Pass Semi Submerged Building Artifact": {
+                "ID": 7005,
+                "vanilla item": "Soldier Artifact"
+            },
+            "Drowned Pass Semi Submerged Building Chest": {
+                "ID": 7006,
+                "vanilla item": "Currency"
+            }
+        }
+    },
+    "Drowned Pass Under Waterfall": {
+        "entrances": {
+            "Drowned Pass Under Waterfall to Lake": {
+                "vanilla target": "Drowned Pass Lake"
             }
         },
         "locations": {
             "Drowned Pass Cave Under Waterfall Artifact": {
-                "ID": 703,
+                "ID": 7007,
                 "vanilla item": "Soldier Artifact"
-            },
+            }
+        }
+    },
+    "Drowned Pass NE Cavern": {
+        "entrances": {
+            "Drowned Pass NE Cavern to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
             "Drowned Pass Submerged Cave Abyssal Chest": {
-                "ID": 704,
+                "ID": 7008,
                 "vanilla item": "Abyssal Armor Piece"
             },
             "Drowned Pass Submerged Cave Chest": {
-                "ID": 705,
+                "ID": 7009,
                 "vanilla item": "Currency"
             },
             "Drowned Pass World of Pain Reward": {
-                "ID": 706
-            },
+                "ID": 7010
+            }
+        }
+    },
+    "Drowned Pass NW Cavern": {
+        "entrances": {
+            "Drowned Pass NW Cavern to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
             "Drowned Pass Chest Blocked by Ice": {
-                "ID": 707,
+                "ID": 7011,
                 "vanilla item": "Wrath Shard"
+            }
+        }
+    },
+    "Drowned Pass West Alcove": {
+        "entrances": {
+            "Drowned Pass West Alcove to Drowned Pass": {
+                "vanilla target": "Drowned Pass"
             },
+            "Drowned Pass West Alcove to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
+            "Drowned Pass Crystal West Alcove Chest": {
+                "ID": 7012,
+                "vanilla item": "Lifestone Shard"
+            }
+        }
+    },
+    "Drowned Pass East Nook": {
+        "entrances": {
+            "Drowned Pass East Nook to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
             "Drowned Pass Defender Reward": {
-                "ID": 708
+                "ID": 7013
             },
             "Drowned Pass Defender 3/6 Skeletons Survive Reward": {
-                "ID": 709,
+                "ID": 7014,
                 "vanilla item": "Empty Vessel"
-            },
-            "Drowned Pass Crystal Switch Platform Chest": {
-                "ID": 710,
-                "vanilla item": "Lifestone Shard"
-            },
-            "Drowned Pass Semi Submerged Building Artifact": {
-                "ID": 711,
-                "vanilla item": "Soldier Artifact"
-            },
-            "Drowned Pass Semi Submerged Building Chest": {
-                "ID": 712,
-                "vanilla item": "Currency"
-            },
+            }
+        }
+    },
+    "Drowned Pass Semi Submerged Buildings": {
+        "entrances": {
+            "Drowned Pass Semi Submerged Buildings to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
             "Drowned Pass Wrath of War Reward": {
-                "ID": 713
+                "ID": 7015
             },
             "Drowned Pass Armageddon Blade Shard": {
-                "ID": 714,
+                "ID": 7016,
                 "vanilla item": "Armageddon Blade Shard"
-            },
-            "Drowned Pass Crystal Elevated Cliff Chest": {
-                "ID": 715,
-                "vanilla item": "Lifestone Shard"
-            },
+            }
+        }
+    },
+    "Drowned Pass SE Cavern": {
+        "entrances": {
+            "Drowned Pass SE Cavern to Lake": {
+                "vanilla target": "Drowned Pass Lake"
+            }
+        },
+        "locations": {
             "Drowned Pass Counter Killer Reward": {
-                "ID": 716
+                "ID": 7017
+            }
+        }
+    },
+    "Drowned Pass South Beach": {
+        "entrances": {
+            "Drowned Pass South Beach to Lake": {
+                "vanilla target": "Drowned Pass Lake"
             },
-            "Drowned Pass Free the Tormented Warden": {
-                "ID": 717,
-                "vanilla item": "Abyssal Armor Piece"
+            "Drowned Pass South Beach Combat": {
+                "vanilla target": "Drowned Pass South Beach Combat"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Combat": {
+        "entrances": {
+            "Drowned Pass Access Tunnel to Phantom Guard": {
+                "vanilla target": "Phantom Guard"
+            },
+            "Drowned Pass Access Tunnel to Ravenous": {
+                "vanilla target": "Ravenous"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel Control Room Combat": {
+        "entrances": {
+            "Drowned Pass Access Tunnel Control Room to Phantom Guard": {
+                "vanilla target": "Phantom Guard"
+            }
+        }
+    },
+    "Drowned Pass Access Tunnel West Passage Combat": {
+        "entrances": {
+            "Drowned Pass Access Tunnel West Passage to Phantom Guard": {
+                "vanilla target": "Phantom Guard"
+            },
+            "Drowned Pass Access Tunnel West Passage to Ravenous": {
+                "vanilla target": "Ravenous"
+            }
+        }
+    },
+    "Drowned Pass Combat": {
+        "entrances": {
+            "Drowned Pass to Crow": {
+                "vanilla target": "Crow"
+            },
+            "Drowned Pass to Phantom Guard": {
+                "vanilla target": "Phantom Guard"
+            },
+            "Drowned Pass to Ravenous": {
+                "vanilla target": "Ravenous"
+            }
+        }
+    },
+    "Drowned Pass Lake Combat": {
+        "entrances": {
+            "Drowned Pass Lake to Deep Lurker": {
+                "vanilla target": "Deep Lurker"
+            }
+        }
+    },
+    "Drowned Pass South Beach Combat": {
+        "entrances": {
+            "Drowned Pass South Beach to Minion": {
+                "vanilla target": "Minion"
+            },
+            "Drowned Pass South Beach to Armored Phantom Guard": {
+                "vanilla target": "Armored Phantom Guard"
             }
         }
     }
