@@ -386,7 +386,30 @@ def set_all_entrance_rules(world: DSWorld) -> None:
 
 def set_all_location_rules(world: DSWorld) -> None:
 
-    """Corrupted Anvils"""
+    """Armor Locations"""
+
+    if world.options.artifacts != "vanilla" :
+        set_location_rule(world, "Black Throne SW Loop West Alcove Chest", HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
+
+    """Artifacts Locations"""
+
+    if world.options.artifacts != "vanilla" :
+        set_location_rule(world, "Ashlands West Tower under North Drill Artifact", CAN_SLOW_TIME_FROM_AFAR & HAS_ABYSSAL_CHAIN)
+        set_location_rule(world, "Black Throne SW Loop Artifact", CAN_GLIDE & HAS_VOIDWALKER)
+        set_location_rule(world, "Broken Stairs Artifact", CAN_GLIDE)
+        set_location_rule(world, "Broken Stairs Artifact", CAN_GLIDE)
+        set_location_rule(world, "Hollows Pipe Leading North Artifact", Has("Stalactite Fell"))
+        set_location_rule(world, "Hollows Machinery Room South of Platforms Artifact", CAN_GLIDE)
+        set_location_rule(world, "Iron Canopy Webbed Floor Building Top Floors Artifact", HAS_ABYSSAL_CHAIN)
+        set_location_rule(world, "Twilight Cathedral South Wing Artifact", CAN_CLIMB_DEMONIC_GROWTH)
+        set_location_rule(world, "Twilight Cathedral North Wing Artifact", CAN_GLIDE)
+        
+    if world.options.artifacts == "artisanity" :
+        set_location_rule(world, "Trade All Soldier Artifacts", Has("Soldier Artifact", count = world.options.soldier_artifacts.value))
+        set_location_rule(world, "Trade All Champion Artifacts", Has("Champion Artifact", count = world.options.soldier_artifacts.value))
+        set_location_rule(world, "Trade Overlord Artifact", Has("Overlord Artifact"))
+
+    """Corrupted Anvils Locations"""
     
     if world.options.sword != "vanilla" :
         set_location_rule(world, "Ashlands Armageddon Blade Shard", HAS_ABYSSAL_CHAIN & HAS_MASK)
@@ -396,6 +419,35 @@ def set_all_location_rules(world: DSWorld) -> None:
         set_location_rule(world, "Drowned Pass Armageddon Blade Shard", HAS_ABYSSAL_CHAIN & HAS_MASK)
         set_location_rule(world, "Dry Road Armageddon Blade Shard", HAS_MASK)
         set_location_rule(world, "Leviathan's Drift Armageddon Blade Shard", HAS_MASK)
+
+    if world.options.sword == "shards" :
+        anvil_ford_reforge = world.get_location("Anvil's Ford Reforge the Blade")
+        world.set_rule(anvil_ford_reforge, Has("Armageddon Blade Shard", count = world.options.armageddon.value, options = [OptionFilter(ShuffleSword, "vanilla", "eq")], filtered_resolution = True) & Has("Armageddon Blade Shard", count = world.options.armageddon.value, options = [OptionFilter(ShuffleSword, "shards", "eq")], filtered_resolution = True) & HAS_GAUNTLET)
+
+    """Dungeon Items Locations"""
+
+    if world.options.dungeon_items != "vanilla" :
+        set_location_rule(world, "Black Throne East Path above Entrance Chest", HAS_CROSSBLADE & HAS_VOIDWALKER)
+        set_location_rule(world, "Black Throne North Guardian Alcove Blocked by Ice Chest", HAS_GAUNTLET)
+        set_location_rule(world, "Hollows across the Flooded Hole Chest", HAS_GAUNTLET)
+        set_location_rule(world, "Iron Canopy West Building Left Chest", HAS_ABYSSAL_CHAIN)
+
+    """Heart of the Chosen Locations"""
+
+    if world.options.hearts != "remove":
+        set_location_rule(world, "Scalding Gallow Trade First Heart of the Chosen", Has("Guardian defeated", count = 1))
+        set_location_rule(world, "Scalding Gallow Trade Second Heart of the Chosen", Has("Guardian defeated", count = 2))
+        set_location_rule(world, "Scalding Gallow Trade Third Heart of the Chosen", Has("Guardian defeated", count = 3))
+        set_location_rule(world, "Scalding Gallow Trade Fourth Heart of the Chosen", Has("Guardian defeated", count = 4))
+
+    """Keys Locations"""
+
+    if world.options.keys != "vanilla" :
+        set_location_rule(world, "Black Throne SW Loop High above Chest", HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
+        set_location_rule(world, "Hollows Flooded Room Chest", Has("Stalactite Fell"))
+        set_location_rule(world, "Iron Canopy Infested Building Top Floor Chest", CAN_SLOW_TIME_FROM_AFAR)
+        set_location_rule(world, "Iron Canopy above Chained Cube Area First Chest beyond Goremaws", HAS_ABYSSAL_CHAIN & HAS_CHRONOMANCER & CAN_GLIDE)
+        set_location_rule(world, "Twilight Cathedral Three Blades East Room East Chest", Has("Twilight Cathedral Three Blades East Room Gauntlet"))
 
     anvil_ford_ulthane_outscored = world.get_location("Anvil's Ford Challenge Area Ulthane outscored")
     world.set_rule(anvil_ford_ulthane_outscored, CanReachRegion("Ulthane"))
@@ -407,10 +459,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(anvil_ford_chest_ice_uriel, HAS_GAUNTLET)
     anvil_ford_access_tunnel_chest_ice = world.get_location("Anvil's Ford Access Tunnel Chest Blocked by Ice")
     world.set_rule(anvil_ford_access_tunnel_chest_ice, HAS_GAUNTLET)
-
-    if world.options.sword == "shards" :
-        anvil_ford_reforge = world.get_location("Anvil's Ford Reforge the Blade")
-        world.set_rule(anvil_ford_reforge, Has("Armageddon Blade Shard", count = 7, options = [OptionFilter(ShuffleSword, "vanilla", "eq")], filtered_resolution = True) & Has("Armageddon Blade Shard", count = world.options.armageddon.value, options = [OptionFilter(ShuffleSword, "shards", "eq")], filtered_resolution = True) & HAS_GAUNTLET)
 
     ashlands_chest_by_goremaw = world.get_location("Ashlands Access Tunnel Chest by Goremaw")
     world.set_rule(ashlands_chest_by_goremaw, CAN_HURT_GOREMAW & CAN_GLIDE)
@@ -426,9 +474,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(ashlands_chest_blocked_by_ice, HAS_GAUNTLET)
     ashlands_chest_above_goremaws = world.get_location("Ashlands Access Tunnel Above Three Goremaws Chest")
     world.set_rule(ashlands_chest_above_goremaws, HAS_ABYSSAL_CHAIN)
-    if world.options.artifacts != "vanilla" :
-        ashlands_chest_drill_artifact = world.get_location("Ashlands West Tower under North Drill Artifact")
-        world.set_rule(ashlands_chest_drill_artifact, CAN_SLOW_TIME_FROM_AFAR & HAS_ABYSSAL_CHAIN)
 
     black_throne_north_central = world.get_location("Black Throne North Path Central Platform Chest")
     world.set_rule(black_throne_north_central, Has("North Beam") & HAS_ABYSSAL_CHAIN)
@@ -442,32 +487,9 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(black_throne_west_gauntlet, CAN_GLIDE & HAS_VOIDWALKER)
     black_throne_south_gauntlet = world.get_location("Black Throne Last Path South Chest above Gauntlet")
     world.set_rule(black_throne_south_gauntlet, CAN_GLIDE)
-    if world.options.armor != "vanilla" :
-        black_throne_west_alcove = world.get_location("Black Throne SW Loop West Alcove Chest")
-        world.set_rule(black_throne_west_alcove, HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
-    if world.options.artifacts != "vanilla" :
-        black_throne_last_artifact = world.get_location("Black Throne SW Loop Artifact")
-        world.set_rule(black_throne_last_artifact, CAN_GLIDE & HAS_VOIDWALKER)
-    if world.options.dungeon_items != "vanilla" :
-        black_throne_map_chest = world.get_location("Black Throne East Path above Entrance Chest")
-        world.set_rule(black_throne_map_chest, HAS_CROSSBLADE & HAS_VOIDWALKER)
-        black_throne_north_ice_alcove = world.get_location("Black Throne North Guardian Alcove Blocked by Ice Chest")
-        world.set_rule(black_throne_north_ice_alcove, HAS_GAUNTLET)
-    if world.options.keys != "vanilla" :
-        black_throne_last_high = world.get_location("Black Throne SW Loop High above Chest")
-        world.set_rule(black_throne_last_high, HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
-
-    """Broken Stairs Locations"""
-
-    set_location_rule(world, "Broken Stairs Armageddon Anvil", HAS_MASK)
-    if world.options.artifacts != "vanilla" :
-        broken_stairs_artifact = world.get_location("Broken Stairs Artifact")
-        world.set_rule(broken_stairs_artifact, CAN_GLIDE)
-        set_location_rule(world, "Broken Stairs Artifact Blocked by Ice", HAS_GAUNTLET)
 
     """Choking Grounds Locations"""
 
-    set_location_rule(world, "Choking Grounds Armageddon Anvil", HAS_MASK)
     set_location_rule(world, "Choking Grounds Aerial Brawl Reward", HAS_MASK)
     set_location_rule(world, "Choking Grounds Speed Brawl Reward", HAS_MASK)
     set_location_rule(world, "Choking Grounds The Gory End Reward", HAS_MASK)
@@ -501,17 +523,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(hollows_chest_under_goremaw, CAN_HURT_GOREMAW)
     hollows_stalactite = world.get_location("Hollows Stalactite Fell")
     world.set_rule(hollows_stalactite, HAS_CROSSBLADE & HAS_GAUNTLET)
-    if world.options.artifacts != "vanilla" :
-        hollows_locust_room_artifact = world.get_location("Hollows Pipe Leading North Artifact")
-        world.set_rule(hollows_locust_room_artifact, Has("Stalactite Fell"))
-        hollows_across_flooded_room_chest = world.get_location("Hollows Machinery Room South of Platforms Artifact")
-        world.set_rule(hollows_across_flooded_room_chest, CAN_GLIDE)
-    if world.options.dungeon_items != "vanilla" :
-        hollows_across_flooded_room_chest = world.get_location("Hollows across the Flooded Hole Chest")
-        world.set_rule(hollows_across_flooded_room_chest, HAS_GAUNTLET)
-    if world.options.keys != "vanilla" :
-        hollows_flooded_room_chest = world.get_location("Hollows Flooded Room Chest")
-        world.set_rule(hollows_flooded_room_chest, Has("Stalactite Fell"))
 
     iron_canopy_left = world.get_location("Iron Canopy Cocoon Area South Platform Left Chest")
     world.set_rule(iron_canopy_left, HAS_ABYSSAL_CHAIN)
@@ -545,25 +556,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(iron_canopy_chained_cube_spider, HAS_ABYSSAL_CHAIN)
     iron_canopy_silitha_chest = world.get_location("Iron Canopy Silitha's Loom Chest before Boss Fight")
     world.set_rule(iron_canopy_silitha_chest, HAS_ABYSSAL_CHAIN)
-    if world.options.artifacts != "vanilla" :
-        iron_canopy_top_floor_artifact = world.get_location("Iron Canopy Webbed Floor Building Top Floors Artifact")
-        world.set_rule(iron_canopy_top_floor_artifact, HAS_ABYSSAL_CHAIN)
-    if world.options.dungeon_items != "vanilla" :
-        iron_canopy_south_left = world.get_location("Iron Canopy West Building Left Chest")
-        world.set_rule(iron_canopy_south_left, HAS_ABYSSAL_CHAIN)
-    if world.options.keys != "vanilla" :
-        iron_canopy_top_floor = world.get_location("Iron Canopy Infested Building Top Floor Chest")
-        world.set_rule(iron_canopy_top_floor, CAN_SLOW_TIME_FROM_AFAR)
-        iron_canopy_beyond_goremaw_1 = world.get_location("Iron Canopy above Chained Cube Area First Chest beyond Goremaws")
-        world.set_rule(iron_canopy_beyond_goremaw_1, HAS_ABYSSAL_CHAIN & HAS_CHRONOMANCER & CAN_GLIDE)
-
-    """Scalding Gallow Locations"""
-
-    if world.options.hearts != "remove":
-        set_location_rule(world, "Scalding Gallow Trade First Heart of the Chosen", Has("Guardian defeated", count = 1))
-        set_location_rule(world, "Scalding Gallow Trade Second Heart of the Chosen", Has("Guardian defeated", count = 2))
-        set_location_rule(world, "Scalding Gallow Trade Third Heart of the Chosen", Has("Guardian defeated", count = 3))
-        set_location_rule(world, "Scalding Gallow Trade Fourth Heart of the Chosen", Has("Guardian defeated", count = 4))
 
     serpent_hole_to_anvil_ford_chest = world.get_location("Serpent Hole to Anvil's Ford Chest")
     world.set_rule(serpent_hole_to_anvil_ford_chest, HAS_ABYSSAL_CHAIN)
@@ -598,8 +590,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     set_location_rule(world, "Twilight Cathedral North Blade Bomb", CAN_THROW & Has("Twilight Cathedral North Blade West Switch"))
     set_location_rule(world, "Twilight Cathedral North Blade East Switch", HAS_CROSSBLADE)
     set_location_rule(world, "Twilight Cathedral Three Blades East Room Gauntlet", CAN_FIGHT)
-    if world.options.keys != "vanilla" :
-        set_location_rule(world, "Twilight Cathedral Three Blades East Room East Chest", Has("Twilight Cathedral Three Blades East Room Gauntlet"))
     set_location_rule(world, "Twilight Cathedral Three Blades East Room North Chest", Has("Twilight Cathedral Three Blades East Room Gauntlet"))
     set_location_rule(world, "Twilight Cathedral 2B South Blade West Room Gauntlet", CAN_FIGHT & HAS_CROSSBLADE)
     set_location_rule(world, "Twilight Cathedral 3B South Blade West Room Bomb", CAN_THROW)
@@ -608,17 +598,7 @@ def set_all_location_rules(world: DSWorld) -> None:
     set_location_rule(world, "Twilight Cathedral 3B South Blade West Room East Alcove Crank", HAS_CROSSBLADE & Has("Twilight Cathedral 3B South Blade West Room Bomb"))
     set_location_rule(world, "Twilight Cathedral South Blade Cranks", Has("Twilight Cathedral 3B South Blade West Room East Alcove Crank"))
     set_location_rule(world, "Twilight Cathedral South Wing 2B East Room Gauntlet", CAN_FIGHT)
-    if world.options.artifacts != "vanilla" :
-        set_location_rule(world, "Twilight Cathedral South Wing Artifact", CAN_CLIMB_DEMONIC_GROWTH)
-        set_location_rule(world, "Twilight Cathedral North Wing Artifact", CAN_GLIDE)
 
-    if world.options.artifacts == "artisanity" :
-        vulgrim_shop_soldier_artifact = world.get_location("Trade All Soldier Artifacts")
-        world.set_rule(vulgrim_shop_soldier_artifact, Has("Soldier Artifact", count = world.options.soldier_artifacts.value))
-        vulgrim_shop_champion_artifact = world.get_location("Trade All Champion Artifacts")
-        world.set_rule(vulgrim_shop_champion_artifact, Has("Champion Artifact", count = world.options.champion_artifacts.value))
-        vulgrim_shop_overlord_artifact = world.get_location("Trade Overlord Artifact")
-        world.set_rule(vulgrim_shop_overlord_artifact, Has("Overlord Artifact"))
 
     """Ennemies Locations"""
 
