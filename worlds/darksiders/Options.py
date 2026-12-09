@@ -116,7 +116,7 @@ class ShuffleMapHoardseeker(Choice):
     Remove : The Map and Hoardseeker are removed from the item pool. Their location are added to the pool.
     Vanilla : The Map and Hoardseeker remain at their vanilla locations.
     Start With : The Map and Hoardseeker are available from the start. Their location are added to the pool.
-    Region : The Map and Hoardseeker are shuffled into their relevant region (Ashlands, Black Throne, Hollows, Iron Canopy and Twilight Cathedral). Their location are added to the pool.
+    Region : The Map and Hoardseeker are shuffled into their relevant region (Black Throne, Hollows, Iron Canopy and Twilight Cathedral). Their location are added to the pool.
     Anywhere : The Map and Hoardseeker are shuffled anywhere in the multiworld. Their location are added to the pool.
     """
 
