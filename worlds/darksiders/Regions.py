@@ -52,8 +52,8 @@ def create_all_regions(world: DSWorld) -> None:
     create_regions_from_json(world, "Library.json")
     create_regions_from_json(world, "Menu.json")
     create_regions_from_json(world, "Scalding Gallow.json")
-    create_regions_from_json(world, "Serpent Holes.json")
     create_regions_from_json(world, "Twilight Cathedral.json")
+    create_regions_from_json(world, "Vulgrim.json")
     create_regions_from_json(world, "Ennemies.json")
     create_regions_from_json(world, "Bosses.json")
 
@@ -74,7 +74,7 @@ def connect_regions(world: DSWorld) -> None:
     create_entrances_from_json(world, "Library.json")
     create_entrances_from_json(world, "Menu.json")
     create_entrances_from_json(world, "Scalding Gallow.json")
-    create_entrances_from_json(world, "Serpent Holes.json")
     create_entrances_from_json(world, "Twilight Cathedral.json")
+    create_entrances_from_json(world, "Vulgrim.json")
     create_entrances_from_json(world, "Ennemies.json")
     create_entrances_from_json(world, "Bosses.json")
