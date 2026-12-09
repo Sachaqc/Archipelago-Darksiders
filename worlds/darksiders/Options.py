@@ -1,7 +1,7 @@
 from __future__ import annotations
 from dataclasses import dataclass
 
-from Options import Choice, Range, Toggle, OptionGroup, PerGameCommonOptions, Visibility, StartInventoryPool
+from Options import Choice, DeathLink, OptionGroup, PerGameCommonOptions, Range, StartInventoryPool, Toggle, Visibility
 
 class DifficultyLevel(Choice):
     """Difficulty level for Darksiders Warmastered Edition."""
@@ -302,6 +302,7 @@ class WrathShards(Choice):
 @dataclass
 class DSOptions(PerGameCommonOptions):
     start_inventory_from_pool: StartInventoryPool
+    death_link: DeathLink
     difficulty_level: DifficultyLevel
     logic_rules: LogicRules
     armor: ShuffleArmor
