@@ -332,6 +332,27 @@ option_groups = [
         ],
     ),
     OptionGroup(
+        "Armor Options", [
+            ShuffleArmor,
+            ShuffleArmorPieces,
+        ],
+    ),
+    OptionGroup(
+        "Artifacts Options", [
+            ShuffleArtifacts,
+            ShuffleSoldierArtifacts,
+            ShuffleChampionArtifacts,
+        ],
+    ),
+    OptionGroup(
+        "Dungeons Items Options", [
+            ShuffleMapHoardseeker,
+            ShuffleHearts,
+            BlackThroneAccess,
+            ShuffleKeys,
+        ],
+    ),
+    OptionGroup(
         "Weapons and Combat Options", [
             ShuffleWeapons,
             ShuffleSword,
@@ -340,17 +361,8 @@ option_groups = [
         ],
     ),
     OptionGroup(
-        "Item & Location Options", [
-            ShuffleArmor,
-            ShuffleArmorPieces,
-            ShuffleArtifacts,
-            ShuffleSoldierArtifacts,
-            ShuffleChampionArtifacts,
+        "Inventory, Health and Wrath Options", [
             Containers,
-            ShuffleMapHoardseeker,
-            ShuffleHearts,
-            BlackThroneAccess,
-            ShuffleKeys,
             Lifestones,
             LifestonesShards,
             WrathCores,
@@ -405,7 +417,7 @@ option_presets = {
         "wrath_cores": 8,
         "wrath_shards": WrathShards.option_none
     },
-    "Yes": {
+    "Hard": {
         "difficulty_level": DifficultyLevel.option_apocalyptic,
         "logic_rules": LogicRules.option_glitched,
         "armor": ShuffleArmor.option_armorsanity_pieces,
