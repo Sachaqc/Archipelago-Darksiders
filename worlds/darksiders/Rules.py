@@ -385,7 +385,7 @@ def set_all_location_rules(world: DSWorld) -> None:
 
     """Armor Locations"""
 
-    if world.options.artifacts != "vanilla" :
+    if world.options.armor != "vanilla" :
         set_location_rule(world, "Black Throne SW Loop West Alcove Chest", HAS_ABYSSAL_CHAIN & HAS_VOIDWALKER)
 
     """Artifacts Locations"""
@@ -403,7 +403,7 @@ def set_all_location_rules(world: DSWorld) -> None:
         
     if world.options.artifacts == "artisanity" :
         set_location_rule(world, "Trade All Soldier Artifacts", Has("Soldier Artifact", count = world.options.soldier_artifacts.value))
-        set_location_rule(world, "Trade All Champion Artifacts", Has("Champion Artifact", count = world.options.soldier_artifacts.value))
+        set_location_rule(world, "Trade All Champion Artifacts", Has("Champion Artifact", count = world.options.champion_artifacts.value))
         set_location_rule(world, "Trade Overlord Artifact", Has("Overlord Artifact"))
 
     """Corrupted Anvils Locations"""
