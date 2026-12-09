@@ -289,11 +289,6 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     set_entrance_rule(world, "Scalding Gallow Main Area to Dry Road", HAS_GAUNTLET)
     set_entrance_rule(world, "Scalding Gallow Main Area to Black Throne", Has("Guardian defeated", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "ne")], filtered_resolution = True) & Has("Heart of the Chosen", count = 4, options = [OptionFilter(ShuffleHearts, "heartsanity", "eq")], filtered_resolution = True))
 
-    """Serpent Holes Entrances"""
-
-    set_entrance_rule(world, "Serpent Holes to Ashlands", CAN_GLIDE)
-    set_entrance_rule(world, "Serpent Holes to Dry Road to Dry Road", CAN_GLIDE)
-
     """Twilight Cathedral Entrances"""
 
     set_entrance_rule(world, "Twilight Cathedral Exterior South Edge to Main Area", CAN_LEDGE_GRAB)
@@ -360,6 +355,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     """Vulgrim Entrances"""
 
     set_entrance_rule(world, "Vulgrim to Serpent Holes", HAS_SERPENT_HOLES)
+    set_entrance_rule(world, "Serpent Holes to Ashlands", CAN_GLIDE)
+    set_entrance_rule(world, "Serpent Holes to Dry Road to Dry Road", CAN_GLIDE)
 
     """Bosses Entrances"""
 
