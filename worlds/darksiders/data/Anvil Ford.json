@@ -18,12 +18,10 @@
     "Anvil's Ford": {
         "entrances": {
             "Anvil's Ford to Anvil's Ford Challenge Area": {
-                "vanilla target": "Anvil's Ford Challenge Area",
-                "entrance type": 2
+                "vanilla target": "Anvil's Ford Challenge Area"
             },
             "Anvil's Ford Ulthane": {
-                "vanilla target": "Ulthane",
-                "entrance type": 1
+                "vanilla target": "Ulthane"
             }
         },
         "locations": {
