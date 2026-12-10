@@ -59,10 +59,14 @@ def set_all_rules(world: DSWorld) -> None:
 
 def set_all_entrance_rules(world: DSWorld) -> None:
 
+    """Anvil Ford's Entrances"""
+
     anvil_ford_to_anvil_ford_challenge_area = world.get_entrance("Anvil's Ford to Anvil's Ford Challenge Area")
     world.set_rule(anvil_ford_to_anvil_ford_challenge_area, HAS_CHAOS_FORM | HAS_GAUNTLET)
     anvil_ford_challenge_area_to_hollows_access_tunnel = world.get_entrance("Anvil's Ford Challenge Area to Hollows Access Tunnel")
     world.set_rule(anvil_ford_challenge_area_to_hollows_access_tunnel, HAS_CROSSBLADE)
+
+    """Ashlands Entrances"""
 
     ashlands_1_to_ashlands_2 = world.get_entrance("Ashlands Central Tower Area to West Tower Area")
     world.set_rule(ashlands_1_to_ashlands_2, CAN_SLOW_TIME_FROM_AFAR & CAN_GLIDE)
@@ -92,6 +96,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(ashlands_access_tunnel_to_desert, HAS_RUIN)
     ashlands_access_tunnel_to_ashlands = world.get_entrance("Ashlands Access Tunnel to Central Tower Area")
     world.set_rule(ashlands_access_tunnel_to_ashlands, CAN_SLOW_TIME_FROM_AFAR)
+
+    """Black Throne Entrances"""
  
     black_throne_first_to_end = world.get_entrance("Black Throne East Path to End of First Room")
     world.set_rule(black_throne_first_to_end, HAS_CROSSBLADE)
@@ -206,8 +212,12 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     dry_road_access_tunnel_1_to_2 = world.get_entrance("Dry Road Access Tunnel 1 to 2")
     world.set_rule(dry_road_access_tunnel_1_to_2, HAS_CHRONOMANCER & HAS_GAUNTLET)
 
+    """Eden Entrances"""
+
     eden_to_tree = world.get_entrance("Eden to Tree of Knowledge")
     world.set_rule(eden_to_tree, HAS_MASK)
+
+    """Hollows Entrances"""
 
     hollows_water_room_to_maintenance = world.get_entrance("Hollows Water Room to Maintenance Area")
     world.set_rule(hollows_water_room_to_maintenance, HAS_CROSSBLADE)
@@ -229,6 +239,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(hollows_2_to_hollows_3, Has("Hollows Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Hollows Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
     hollows_5_to_hollows_9 = world.get_entrance("Hollows Train Wreck Area to Griever Tunnel")
     world.set_rule(hollows_5_to_hollows_9, Has("Hollows Beholder Key", count = 3, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Hollows Beholder Key", count = 3, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
+
+    """Iron Canopy Entrances"""
 
     iron_canopy_cocoon_to_past_spider = world.get_entrance("Iron Canopy Cocoon Area to Past the Spider Area")
     world.set_rule(iron_canopy_cocoon_to_past_spider, (CAN_SLOW_TIME_FROM_AFAR & HAS_GAUNTLET) | HAS_ABYSSAL_CHAIN)
@@ -254,6 +266,8 @@ def set_all_entrance_rules(world: DSWorld) -> None:
     world.set_rule(iron_canopy_above_to_top_floor, Has("Iron Canopy Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Iron Canopy Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
     iron_canopy_top_floor_to_above = world.get_entrance("Iron Canopy Webbed Floor Building Top Floors to above Chained Cube Area")
     world.set_rule(iron_canopy_top_floor_to_above, Has("Iron Canopy Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "region", "eq")], filtered_resolution = True) & Has("Iron Canopy Beholder Key", count = 2, options = [OptionFilter(ShuffleKeys, "keysanity", "eq")], filtered_resolution = True))
+
+    """Leviathan's Drift Entrances"""
 
     leviathan_drift_to_upper = world.get_entrance("Leviathan's Drift to Upper Area")
     world.set_rule(leviathan_drift_to_upper, HAS_MASK & CAN_GLIDE)
@@ -418,8 +432,7 @@ def set_all_location_rules(world: DSWorld) -> None:
         set_location_rule(world, "Leviathan's Drift Armageddon Blade Shard", HAS_MASK)
 
     if world.options.sword == "shards" :
-        anvil_ford_reforge = world.get_location("Anvil's Ford Reforge the Blade")
-        world.set_rule(anvil_ford_reforge, Has("Armageddon Blade Shard", count = world.options.armageddon.value, options = [OptionFilter(ShuffleSword, "vanilla", "eq")], filtered_resolution = True) & Has("Armageddon Blade Shard", count = world.options.armageddon.value, options = [OptionFilter(ShuffleSword, "shards", "eq")], filtered_resolution = True) & HAS_GAUNTLET)
+        set_location_rule(world, "Anvil's Ford Reforge the Blade", HAS_GAUNTLET & Has("Armageddon Blade Shard", count = world.options.armageddon.value))
 
     """Dungeon Items Locations"""
 
@@ -446,6 +459,10 @@ def set_all_location_rules(world: DSWorld) -> None:
         set_location_rule(world, "Iron Canopy above Chained Cube Area First Chest beyond Goremaws", HAS_ABYSSAL_CHAIN & HAS_CHRONOMANCER & CAN_GLIDE)
         set_location_rule(world, "Twilight Cathedral Three Blades East Room East Chest", Has("Twilight Cathedral Three Blades East Room Gauntlet"))
 
+    """Chest Locations"""
+
+    """Anvil Ford's Locations"""
+
     anvil_ford_ulthane_outscored = world.get_location("Anvil's Ford Challenge Area Ulthane outscored")
     world.set_rule(anvil_ford_ulthane_outscored, CanReachRegion("Ulthane"))
     anvil_ford_chest_ice_entrance = world.get_location("Anvil's Ford Challenge Area Chest Blocked by Ice near Entrance")
@@ -456,6 +473,8 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(anvil_ford_chest_ice_uriel, HAS_GAUNTLET)
     anvil_ford_access_tunnel_chest_ice = world.get_location("Anvil's Ford Access Tunnel Chest Blocked by Ice")
     world.set_rule(anvil_ford_access_tunnel_chest_ice, HAS_GAUNTLET)
+
+    """Ahslands Locations"""
 
     ashlands_chest_by_goremaw = world.get_location("Ashlands Access Tunnel Chest by Goremaw")
     world.set_rule(ashlands_chest_by_goremaw, CAN_HURT_GOREMAW & CAN_GLIDE)
@@ -471,6 +490,8 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(ashlands_chest_blocked_by_ice, HAS_GAUNTLET)
     ashlands_chest_above_goremaws = world.get_location("Ashlands Access Tunnel Above Three Goremaws Chest")
     world.set_rule(ashlands_chest_above_goremaws, HAS_ABYSSAL_CHAIN)
+
+    """Black Throne Locations"""
 
     black_throne_north_central = world.get_location("Black Throne North Path Central Platform Chest")
     world.set_rule(black_throne_north_central, Has("North Beam") & HAS_ABYSSAL_CHAIN)
@@ -505,9 +526,13 @@ def set_all_location_rules(world: DSWorld) -> None:
     set_location_rule(world, "Drowned Pass Counter Killer Reward", HAS_BLOCK_COUNTER & HAS_MASK)
     set_location_rule(world, "Drowned Pass Chest Blocked by Ice", HAS_GAUNTLET)
     set_location_rule(world, "Drowned Pass Crystal Switch Platform Chest", CAN_DOUBLE_JUMP & CAN_LEDGE_GRAB & HAS_ANY_SWORD)
+
+    """Dry Road Locations"""
     
     dry_road_voidwalker_chest = world.get_location("Dry Road Access Tunnel above Gate Chest")
     world.set_rule(dry_road_voidwalker_chest, HAS_VOIDWALKER)
+
+    """Eden Locations"""
 
     eden_spawn_chest = world.get_location("Eden Spawn Chest")
     world.set_rule(eden_spawn_chest, HAS_MASK)
@@ -516,10 +541,14 @@ def set_all_location_rules(world: DSWorld) -> None:
     tree_behind_head = world.get_location("Tree of Knowledge Eastmost Chest")
     world.set_rule(tree_behind_head, HAS_MASK)
 
+    """Hollows Locations"""
+
     hollows_chest_under_goremaw = world.get_location("Hollows Chest under Goremaw")
     world.set_rule(hollows_chest_under_goremaw, CAN_HURT_GOREMAW)
     hollows_stalactite = world.get_location("Hollows Stalactite Fell")
     world.set_rule(hollows_stalactite, HAS_CROSSBLADE & HAS_GAUNTLET)
+
+    """Iron Canopy Locations"""
 
     iron_canopy_left = world.get_location("Iron Canopy Cocoon Area South Platform Left Chest")
     world.set_rule(iron_canopy_left, HAS_ABYSSAL_CHAIN)
@@ -553,11 +582,6 @@ def set_all_location_rules(world: DSWorld) -> None:
     world.set_rule(iron_canopy_chained_cube_spider, HAS_ABYSSAL_CHAIN)
     iron_canopy_silitha_chest = world.get_location("Iron Canopy Silitha's Loom Chest before Boss Fight")
     world.set_rule(iron_canopy_silitha_chest, HAS_ABYSSAL_CHAIN)
-
-    serpent_hole_to_anvil_ford_chest = world.get_location("Serpent Hole to Anvil's Ford Chest")
-    world.set_rule(serpent_hole_to_anvil_ford_chest, HAS_ABYSSAL_CHAIN)
-    serpent_hole_to_twilight_cathedral_chest = world.get_location("Serpent Hole to Twilight Cathedral Chest")
-    world.set_rule(serpent_hole_to_twilight_cathedral_chest, CAN_GLIDE & HAS_MASK)
 
     """Twilight Cathedral Locations"""
 
@@ -596,6 +620,10 @@ def set_all_location_rules(world: DSWorld) -> None:
     set_location_rule(world, "Twilight Cathedral South Blade Cranks", Has("Twilight Cathedral 3B South Blade West Room East Alcove Crank"))
     set_location_rule(world, "Twilight Cathedral South Wing 2B East Room Gauntlet", CAN_FIGHT)
 
+    """Vulgrim Locations"""
+
+    set_location_rule(world, "Serpent Hole to Anvil's Ford Chest", HAS_ABYSSAL_CHAIN)
+    set_location_rule(world, "Serpent Hole to Twilight Cathedral Chest", CAN_GLIDE & HAS_MASK)
 
     """Ennemies Locations"""
 
